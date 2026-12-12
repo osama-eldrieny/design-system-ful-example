@@ -27,12 +27,14 @@
   "anatomy": [
     {
       "name": "Key",
-      "description": "A key cap."
+      "description": "A key cap.",
+      "selector": ".ds-kbd__key"
     },
     {
       "name": "Plus",
       "description": "Joins keys of a combination.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-kbd__plus"
     }
   ],
   "options": [

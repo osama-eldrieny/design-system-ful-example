@@ -37,21 +37,25 @@
   "anatomy": [
     {
       "name": "Box",
-      "description": "Ticked, empty or showing a dash (indeterminate)."
+      "description": "Ticked, empty or showing a dash (indeterminate).",
+      "selector": ".ds-checkbox__box"
     },
     {
       "name": "Label",
-      "description": "Clicking it toggles the box."
+      "description": "Clicking it toggles the box.",
+      "selector": ".ds-checkbox__label"
     },
     {
       "name": "Description",
       "description": "Extra detail.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-checkbox__description"
     },
     {
       "name": "Error",
       "description": "For a single checkbox; groups show one error for all.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-checkbox__error"
     }
   ],
   "options": [

@@ -36,17 +36,20 @@
   "anatomy": [
     {
       "name": "Slide",
-      "description": "The content currently shown."
+      "description": "The content currently shown.",
+      "selector": ".ds-carousel__slide"
     },
     {
       "name": "Previous / next",
       "description": "Arrow buttons at each side.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-carousel__controls .ds-button"
     },
     {
       "name": "Dots",
       "description": "One per slide; the current one is filled.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-carousel__dots"
     }
   ],
   "options": [

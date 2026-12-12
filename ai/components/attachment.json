@@ -28,26 +28,31 @@
   "anatomy": [
     {
       "name": "Icon",
-      "description": "A tile showing the file type."
+      "description": "A tile showing the file type.",
+      "selector": ".ds-attachment__icon"
     },
     {
       "name": "Name",
-      "description": "The file name; a download link when href is set."
+      "description": "The file name; a download link when href is set.",
+      "selector": ".ds-attachment__name"
     },
     {
       "name": "Detail",
       "description": "Size or source, e.g. \"2.4 MB\" or \"Google Drive\".",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-attachment__detail"
     },
     {
       "name": "Actions",
       "description": "Other controls, e.g. preview.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-attachment__actions"
     },
     {
       "name": "Remove",
       "description": "Removes the file before it is sent.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-attachment__actions .ds-button"
     }
   ],
   "options": [

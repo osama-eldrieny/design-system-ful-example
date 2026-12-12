@@ -23,11 +23,30 @@ export default defineMeta({
     { text: 'For search alone.', alternative: 'SearchField' },
   ],
   anatomy: [
-    { name: 'Search', description: 'A SearchField at the start of the bar.', optional: true },
-    { name: 'Trigger', description: 'Opens a filter’s menu; shows how many values are chosen.' },
+    {
+      name: 'Search',
+      selector: '.ds-filter-bar__search',
+      description: 'A SearchField at the start of the bar.',
+      optional: true,
+    },
+    {
+      name: 'Trigger',
+      selector: '.ds-filter-bar__trigger',
+      description: 'Opens a filter’s menu; shows how many values are chosen.',
+    },
     { name: 'Menu', description: 'Checkable options for one filter (a DropdownMenu).' },
-    { name: 'End', description: 'A result count or sort menu at the end.', optional: true },
-    { name: 'Chips', description: 'One removable Tag per chosen value, then Clear all.', optional: true },
+    {
+      name: 'End',
+      selector: '.ds-filter-bar__end',
+      description: 'A result count or sort menu at the end.',
+      optional: true,
+    },
+    {
+      name: 'Chips',
+      selector: '.ds-filter-bar__chips',
+      description: 'One removable Tag per chosen value, then Clear all.',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -43,11 +62,22 @@ export default defineMeta({
     { name: 'Default', meaning: 'No values chosen for the filter.', trigger: '—' },
     { name: 'Hover', meaning: 'The trigger responds to the pointer.', trigger: ':hover.' },
     { name: 'Focus', meaning: 'Shows keyboard focus on a trigger.', trigger: ':focus-visible.' },
-    { name: 'Open', meaning: 'The filter’s menu is open; the chevron flips.', trigger: 'Click or Enter.' },
-    { name: 'Active', meaning: 'The filter has chosen values; tinted with a count.', trigger: 'value has entries.' },
+    {
+      name: 'Open',
+      meaning: 'The filter’s menu is open; the chevron flips.',
+      trigger: 'Click or Enter.',
+    },
+    {
+      name: 'Active',
+      meaning: 'The filter has chosen values; tinted with a count.',
+      trigger: 'value has entries.',
+    },
   ],
   behavior: [
-    { topic: 'Choosing', text: 'Menus stay open while options are checked, so several values can be chosen at once.' },
+    {
+      topic: 'Choosing',
+      text: 'Menus stay open while options are checked, so several values can be chosen at once.',
+    },
     {
       topic: 'Controlled or not',
       text: 'Pass value and onValueChange to control the filters (e.g. to sync with the URL), or defaultValue.',
@@ -93,7 +123,10 @@ export default defineMeta({
     ],
     focus: 'Triggers show a focus ring; focus returns to the trigger when its menu closes.',
     wcag: [
-      { criterion: '1.3.1 Info and Relationships', how: 'Counts are announced with the trigger name, e.g. "Status, 2 selected".' },
+      {
+        criterion: '1.3.1 Info and Relationships',
+        how: 'Counts are announced with the trigger name, e.g. "Status, 2 selected".',
+      },
       { criterion: '2.1.1 Keyboard', how: 'Menus and chips work fully from the keyboard.' },
       { criterion: '4.1.2 Name, Role, Value', how: 'Options expose their checked state.' },
     ],

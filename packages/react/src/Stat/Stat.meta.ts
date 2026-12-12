@@ -15,10 +15,20 @@ export default defineMeta({
     { text: 'For progress toward a goal.', alternative: 'Progress' },
   ],
   anatomy: [
-    { name: 'Label', description: 'What is measured.' },
-    { name: 'Value', description: 'The figure.' },
-    { name: 'Change', description: 'Arrow, change and context, as text or a badge.', optional: true },
-    { name: 'Note', description: 'A line under the figure, e.g. when it was updated.', optional: true },
+    { name: 'Label', selector: '.ds-stat__label', description: 'What is measured.' },
+    { name: 'Value', selector: '.ds-stat__value', description: 'The figure.' },
+    {
+      name: 'Change',
+      selector: '.ds-stat__change',
+      description: 'Arrow, change and context, as text or a badge.',
+      optional: true,
+    },
+    {
+      name: 'Note',
+      selector: '.ds-stat__note',
+      description: 'A line under the figure, e.g. when it was updated.',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -51,7 +61,10 @@ export default defineMeta({
       prop: 'changeAppearance',
       title: 'Change appearance',
       values: [
-        { value: 'text', meaning: 'Default. Arrow and change under the value, with the context after it.' },
+        {
+          value: 'text',
+          meaning: 'Default. Arrow and change under the value, with the context after it.',
+        },
         { value: 'badge', meaning: 'A tinted pill beside the value; the context moves under it.' },
       ],
     },
@@ -114,5 +127,6 @@ export default defineMeta({
   related: [{ id: 'card', relation: 'Put stats in cards for dashboards.' }],
   changelog: [
     { version: '1.3.0', date: '2026-10-15', changes: ['size, changeAppearance (badge), note.'] },
-    { version: '0.4.0', date: '2026-09-29', changes: ['New component.'] }],
+    { version: '0.4.0', date: '2026-09-29', changes: ['New component.'] },
+  ],
 });

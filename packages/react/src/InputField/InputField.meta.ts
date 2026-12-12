@@ -21,17 +21,28 @@ export default defineMeta({
   anatomy: [
     {
       name: 'Label',
+      selector: '.ds-input-field__label',
       description: 'Says what to enter. Always present; can be visually hidden for search boxes.',
     },
-    { name: 'Field', description: 'The bordered box that holds the text, icons and clear button.' },
+    {
+      name: 'Field',
+      selector: '.ds-input-field__control',
+      description: 'The bordered box that holds the text, icons and clear button.',
+    },
     {
       name: 'Start icon',
+      selector: '.ds-input-field__icon',
       description: 'Optional icon hinting at the content, e.g. a mail icon.',
       optional: true,
     },
-    { name: 'Input text', description: 'What the person typed, or the placeholder while empty.' },
+    {
+      name: 'Input text',
+      selector: '.ds-input-field__input',
+      description: 'What the person typed, or the placeholder while empty.',
+    },
     {
       name: 'Help text',
+      selector: '.ds-input-field__description',
       description: 'Optional hint under the field; replaced visually by error or success.',
       optional: true,
     },

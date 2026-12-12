@@ -32,26 +32,31 @@
   "anatomy": [
     {
       "name": "Label",
-      "description": "Names the control (a legend for groups)."
+      "description": "Names the control (a legend for groups).",
+      "selector": ".ds-form-field__label"
     },
     {
       "name": "Required / optional marker",
       "description": "Asterisk or “(optional)” after the label.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-form-field__required"
     },
     {
       "name": "Control",
-      "description": "Any input, or several for groups."
+      "description": "Any input, or several for groups.",
+      "selector": ".ds-switch"
     },
     {
       "name": "Description",
       "description": "Help text, announced with the control.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-form-field__description"
     },
     {
       "name": "Message",
       "description": "Error or success text, announced with the control.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-form-field__message"
     }
   ],
   "options": [

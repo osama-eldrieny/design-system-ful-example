@@ -22,10 +22,11 @@ export default defineMeta({
     { text: 'For the site’s main navigation.', alternative: 'Navbar' },
   ],
   anatomy: [
-    { name: 'Text', description: 'Says where the link goes.' },
+    { name: 'Text', selector: '.ds-link', description: 'Says where the link goes.' },
     { name: 'Underline', description: 'Always on for inline links; on hover for standalone.' },
     {
       name: 'Icon',
+      selector: '.ds-link__icon',
       description: 'Standalone links; external links get the external icon.',
       optional: true,
     },

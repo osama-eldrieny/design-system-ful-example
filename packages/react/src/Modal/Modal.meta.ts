@@ -26,10 +26,24 @@ export default defineMeta({
   ],
   anatomy: [
     { name: 'Scrim', description: 'Dims the page behind.' },
-    { name: 'Title', description: 'Names the dialog.' },
-    { name: 'Description', description: 'Describes it.', optional: true },
-    { name: 'Close button', description: 'Not shown on alert dialogs.', optional: true },
-    { name: 'Footer', description: 'Actions; the primary one last.', optional: true },
+    { name: 'Title', selector: '.ds-modal__title', description: 'Names the dialog.' },
+    {
+      name: 'Description',
+      selector: '.ds-modal__description',
+      description: 'Describes it.',
+      optional: true,
+    },
+    {
+      name: 'Close button',
+      description: 'Not shown on alert dialogs.',
+      optional: true,
+    },
+    {
+      name: 'Footer',
+      selector: '.ds-modal__footer',
+      description: 'Actions; the primary one last.',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -78,7 +92,10 @@ export default defineMeta({
       title: 'Placement',
       values: [
         { value: 'false', meaning: 'Default. Opens over the page with a scrim and a focus trap.' },
-        { value: 'true', meaning: 'Drawn in place, for previews, docs and static mockups. Not for real dialogs.' },
+        {
+          value: 'true',
+          meaning: 'Drawn in place, for previews, docs and static mockups. Not for real dialogs.',
+        },
       ],
     },
   ],
@@ -196,7 +213,11 @@ export default defineMeta({
     { id: 'toast', relation: 'For brief confirmations.' },
   ],
   changelog: [
-    { version: '1.3.0', date: '2026-10-15', changes: ['inline: draws the dialog in place for previews.'] },
+    {
+      version: '1.3.0',
+      date: '2026-10-15',
+      changes: ['inline: draws the dialog in place for previews.'],
+    },
     { version: '0.4.0', date: '2026-09-29', changes: ['New component.'] },
     {
       version: '1.1.0',

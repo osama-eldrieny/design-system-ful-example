@@ -18,12 +18,33 @@ export default defineMeta({
     { text: 'For a plan or price.', alternative: 'PricingCard' },
   ],
   anatomy: [
-    { name: 'Icon', description: 'The app’s logo or an icon.' },
-    { name: 'Name', description: 'The app name.' },
-    { name: 'Status', description: 'Connected or not connected.' },
-    { name: 'Switch', description: 'Connects or disconnects the app.' },
-    { name: 'Description', description: 'What connecting it does.' },
-    { name: 'Actions', description: 'Further actions, e.g. Configure.', optional: true },
+    {
+      name: 'Icon',
+      selector: '.ds-integration-card__icon',
+      description: 'The app’s logo or an icon.',
+    },
+    { name: 'Name', selector: '.ds-card__title', description: 'The app name.' },
+    {
+      name: 'Status',
+      selector: '.ds-integration-card__state',
+      description: 'Connected or not connected.',
+    },
+    {
+      name: 'Switch',
+      selector: '.ds-switch__track',
+      description: 'Connects or disconnects the app.',
+    },
+    {
+      name: 'Description',
+      selector: '.ds-card__description',
+      description: 'What connecting it does.',
+    },
+    {
+      name: 'Actions',
+      selector: '.ds-card__footer',
+      description: 'Further actions, e.g. Configure.',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -37,12 +58,26 @@ export default defineMeta({
   ],
   states: [
     { name: 'Not connected', meaning: 'The app is not linked.', trigger: 'connected is false.' },
-    { name: 'Connected', meaning: 'The app is linked and its status shows.', trigger: 'connected is true.' },
-    { name: 'Focus', meaning: 'Focus ring on the switch.', trigger: ':focus-visible on the switch.' },
+    {
+      name: 'Connected',
+      meaning: 'The app is linked and its status shows.',
+      trigger: 'connected is true.',
+    },
+    {
+      name: 'Focus',
+      meaning: 'Focus ring on the switch.',
+      trigger: ':focus-visible on the switch.',
+    },
   ],
   behavior: [
-    { topic: 'Connecting', text: 'Turning the switch calls onConnectedChange; your handler should start the connection and update the state.' },
-    { topic: 'Controlled', text: 'The state is controlled by connected; the card does not change it on its own.' },
+    {
+      topic: 'Connecting',
+      text: 'Turning the switch calls onConnectedChange; your handler should start the connection and update the state.',
+    },
+    {
+      topic: 'Controlled',
+      text: 'The state is controlled by connected; the card does not change it on its own.',
+    },
   ],
   content: [
     'Name the app as it is known to people, e.g. "Slack".',
@@ -74,7 +109,10 @@ export default defineMeta({
     aria: [{ attribute: 'aria-label', when: 'On the switch: "Connect {name}".' }],
     focus: 'The switch and actions show their own focus rings.',
     wcag: [
-      { criterion: '1.4.1 Use of Color', how: 'Status is written out as text, not only shown by colour.' },
+      {
+        criterion: '1.4.1 Use of Color',
+        how: 'Status is written out as text, not only shown by colour.',
+      },
       { criterion: '4.1.2 Name, Role, Value', how: 'The switch states its name and on/off value.' },
     ],
     notes: ['The app icon is decorative; the name carries the meaning.'],

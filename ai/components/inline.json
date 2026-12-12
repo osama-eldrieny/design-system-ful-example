@@ -27,7 +27,8 @@
   "anatomy": [
     {
       "name": "Children",
-      "description": "In a row; wrap when needed."
+      "description": "In a row; wrap when needed.",
+      "selector": ".ds-inline > :first-child"
     }
   ],
   "options": [

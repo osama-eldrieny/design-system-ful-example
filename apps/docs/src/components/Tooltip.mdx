@@ -11,6 +11,14 @@ import { ComponentPage } from '../blocks';
 <ComponentPage
   meta={meta}
   stories={Stories}
+  anatomy={{
+    example: (
+      // A static copy: the live tooltip renders in a portal, away from this diagram.
+      <div className="ds-tooltip" inert>
+        Save changes
+      </div>
+    ),
+  }}
   components={[Tooltip]}
   optionStories={{ side: 'Placements' }}
   behaviorStory="RightToLeft"

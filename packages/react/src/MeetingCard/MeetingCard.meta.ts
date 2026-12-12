@@ -21,11 +21,21 @@ export default defineMeta({
   anatomy: [
     {
       name: 'Accent edge',
+      selector: '.ds-meeting-card',
       description: 'Status color on the inline start (left in LTR, right in RTL).',
     },
-    { name: 'Title', description: 'Meeting name, a heading.' },
-    { name: 'Time', description: 'When it happens; a <time> element when dateTime is set.' },
-    { name: 'Attendees', description: 'AvatarGroup with a “+N” count.', optional: true },
+    { name: 'Title', selector: '.ds-meeting-card__title', description: 'Meeting name, a heading.' },
+    {
+      name: 'Time',
+      selector: '.ds-meeting-card__time',
+      description: 'When it happens; a <time> element when dateTime is set.',
+    },
+    {
+      name: 'Attendees',
+      selector: '.ds-avatar-group',
+      description: 'AvatarGroup with a “+N” count.',
+      optional: true,
+    },
   ],
   options: [
     {

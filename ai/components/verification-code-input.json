@@ -28,21 +28,25 @@
   "anatomy": [
     {
       "name": "Label",
-      "description": "Names the group, e.g. \"Verification code\"."
+      "description": "Names the group, e.g. \"Verification code\".",
+      "selector": ".ds-verification-code-input__label"
     },
     {
       "name": "Boxes",
-      "description": "One input per character."
+      "description": "One input per character.",
+      "selector": ".ds-verification-code-input__digit"
     },
     {
       "name": "Separator",
       "description": "Optional dash splitting the boxes.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-verification-code-input__separator"
     },
     {
       "name": "Description or error",
       "description": "Where the code was sent, or what went wrong.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-verification-code-input__description"
     }
   ],
   "options": [

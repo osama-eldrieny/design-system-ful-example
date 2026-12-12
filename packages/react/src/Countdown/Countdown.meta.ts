@@ -21,8 +21,16 @@ export default defineMeta({
     { text: 'For a short timeout in a form.', alternative: 'Spinner' },
   ],
   anatomy: [
-    { name: 'Units', description: 'Days, hours, minutes and seconds, each a number over its name.' },
-    { name: 'Ended message', description: 'Shown instead of the units once the time has passed.', optional: true },
+    {
+      name: 'Units',
+      selector: '.ds-countdown__units',
+      description: 'Days, hours, minutes and seconds, each a number over its name.',
+    },
+    {
+      name: 'Ended message',
+      description: 'Shown instead of the units once the time has passed.',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -37,12 +45,25 @@ export default defineMeta({
   ],
   states: [
     { name: 'Counting', meaning: 'Time remains; the units tick.', trigger: 'to is in the future.' },
-    { name: 'Ended', meaning: 'The time has passed; the ended message shows.', trigger: 'to is in the past.' },
+    {
+      name: 'Ended',
+      meaning: 'The time has passed; the ended message shows.',
+      trigger: 'to is in the past.',
+    },
   ],
   behavior: [
-    { topic: 'Ticking', text: 'The countdown updates every second using the live clock, unless a fixed now is given.' },
-    { topic: 'Announcements', text: 'The countdown is read as one sentence, not every second, so screen readers are not flooded.' },
-    { topic: 'Right-to-left', text: 'Units are laid out from the start in Arabic; numbers stay in Western digits unless you set them.' },
+    {
+      topic: 'Ticking',
+      text: 'The countdown updates every second using the live clock, unless a fixed now is given.',
+    },
+    {
+      topic: 'Announcements',
+      text: 'The countdown is read as one sentence, not every second, so screen readers are not flooded.',
+    },
+    {
+      topic: 'Right-to-left',
+      text: 'Units are laid out from the start in Arabic; numbers stay in Western digits unless you set them.',
+    },
   ],
   content: [
     'Name what is counted, e.g. "Launch in".',
@@ -68,13 +89,23 @@ export default defineMeta({
   accessibility: {
     role: 'section named with the full sentence, e.g. "Launch in 12 days, 8 hours, 45 minutes, 20 seconds".',
     keyboard: [{ keys: '—', action: 'No keyboard interaction; use the controls inside, if any.' }],
-    aria: [{ attribute: 'aria-label', when: 'On the section: the whole countdown as one sentence.' }],
+    aria: [
+      { attribute: 'aria-label', when: 'On the section: the whole countdown as one sentence.' },
+    ],
     focus: 'Not focusable; static display.',
     wcag: [
-      { criterion: '1.3.1 Info and Relationships', how: 'Units are a list with their names beside the numbers.' },
-      { criterion: '2.2.1 Timing Adjustable', how: 'The countdown is informational and does not end content or require a response.' },
+      {
+        criterion: '1.3.1 Info and Relationships',
+        how: 'Units are a list with their names beside the numbers.',
+      },
+      {
+        criterion: '2.2.1 Timing Adjustable',
+        how: 'The countdown is informational and does not end content or require a response.',
+      },
     ],
-    notes: ['The visible units are hidden from assistive technology; the section label reads them once.'],
+    notes: [
+      'The visible units are hidden from assistive technology; the section label reads them once.',
+    ],
   },
   examples: [
     {

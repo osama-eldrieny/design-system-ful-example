@@ -31,21 +31,25 @@
   "anatomy": [
     {
       "name": "Avatar",
-      "description": "Extra-large Avatar; decorative, since the name is next to it."
+      "description": "Extra-large Avatar; decorative, since the name is next to it.",
+      "selector": ".ds-avatar"
     },
     {
       "name": "Name",
-      "description": "The person’s name."
+      "description": "The person’s name.",
+      "selector": ".ds-header__name"
     },
     {
       "name": "Job title",
       "description": "Their role.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-header__role"
     },
     {
       "name": "Heading",
       "description": "The page heading (h1 by default).",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-header__title"
     }
   ],
   "options": [

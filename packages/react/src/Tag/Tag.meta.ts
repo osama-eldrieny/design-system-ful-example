@@ -19,10 +19,15 @@ export default defineMeta({
     { text: 'To pick values inside a form field.', alternative: 'Combobox with multiple' },
   ],
   anatomy: [
-    { name: 'Container', description: 'Rounded by the radius theme.' },
-    { name: 'Icon', description: 'Decorative.', optional: true },
+    { name: 'Container', selector: '.ds-tag', description: 'Rounded by the radius theme.' },
+    { name: 'Icon', selector: '.ds-tag__icon', description: 'Decorative.', optional: true },
     { name: 'Text', description: 'The keyword.' },
-    { name: 'Remove button', description: '“Remove {text}”.', optional: true },
+    {
+      name: 'Remove button',
+      selector: '.ds-tag__remove',
+      description: '“Remove {text}”.',
+      optional: true,
+    },
   ],
   options: [
     {

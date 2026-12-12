@@ -18,10 +18,26 @@ export default defineMeta({
     { text: 'To collect card details.', alternative: 'InputField' },
   ],
   anatomy: [
-    { name: 'Brand', description: 'The card network or issuer name.' },
-    { name: 'Chip and contactless', description: 'Decorative card features.' },
-    { name: 'Number', description: 'The last four digits only.' },
-    { name: 'Holder and expiry', description: 'The name on the card and its expiry.' },
+    {
+      name: 'Brand',
+      selector: '.ds-payment-card__brand',
+      description: 'The card network or issuer name.',
+    },
+    {
+      name: 'Chip and contactless',
+      selector: '.ds-payment-card__chip',
+      description: 'Decorative card features.',
+    },
+    {
+      name: 'Number',
+      selector: '.ds-payment-card__number',
+      description: 'The last four digits only.',
+    },
+    {
+      name: 'Holder and expiry',
+      selector: '.ds-payment-card__holder',
+      description: 'The name on the card and its expiry.',
+    },
   ],
   options: [
     {
@@ -42,10 +58,18 @@ export default defineMeta({
       ],
     },
   ],
-  states: [{ name: 'Static', meaning: 'A picture of a card; it is not interactive.', trigger: '—' }],
+  states: [
+    { name: 'Static', meaning: 'A picture of a card; it is not interactive.', trigger: '—' },
+  ],
   behavior: [
-    { topic: 'Privacy', text: 'Only the last four digits are shown; the rest of the number is never rendered.' },
-    { topic: 'Read-out', text: 'The whole card reads as one image: brand, last four digits, holder and expiry.' },
+    {
+      topic: 'Privacy',
+      text: 'Only the last four digits are shown; the rest of the number is never rendered.',
+    },
+    {
+      topic: 'Read-out',
+      text: 'The whole card reads as one image: brand, last four digits, holder and expiry.',
+    },
   ],
   content: [
     'Show the card network and the last four digits, e.g. "Visa ending in 1234".',
@@ -71,13 +95,20 @@ export default defineMeta({
   accessibility: {
     role: 'img with a label describing the card.',
     keyboard: [{ keys: '—', action: 'No keyboard interaction; use the controls inside, if any.' }],
-    aria: [{ attribute: 'aria-label', when: 'Names the card: brand, last four digits, holder and expiry.' }],
+    aria: [
+      {
+        attribute: 'aria-label',
+        when: 'Names the card: brand, last four digits, holder and expiry.',
+      },
+    ],
     focus: 'Not focusable; the actions beside it take focus.',
     wcag: [
       { criterion: '1.1.1 Non-text Content', how: 'The card is an image with a full text label.' },
       { criterion: '1.4.3 Contrast', how: 'Card text passes AA on every colour in every theme.' },
     ],
-    notes: ['The visible text inside the card is hidden from assistive technology to avoid repeating the label.'],
+    notes: [
+      'The visible text inside the card is hidden from assistive technology to avoid repeating the label.',
+    ],
   },
   examples: [
     {

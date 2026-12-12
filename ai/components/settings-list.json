@@ -32,16 +32,19 @@
   "anatomy": [
     {
       "name": "Title",
-      "description": "The setting, e.g. \"Two-factor authentication\"."
+      "description": "The setting, e.g. \"Two-factor authentication\".",
+      "selector": ".ds-settings-list__title"
     },
     {
       "name": "Description",
       "description": "Current state or detail.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-settings-list__description"
     },
     {
       "name": "Control",
-      "description": "A Switch, Button or Select at the end of the row."
+      "description": "A Switch, Button or Select at the end of the row.",
+      "selector": ".ds-settings-list__control"
     }
   ],
   "options": [

@@ -40,25 +40,30 @@
   "anatomy": [
     {
       "name": "Trigger",
-      "description": "Button showing the date or range."
+      "description": "Button showing the date or range.",
+      "selector": ".ds-button"
     },
     {
       "name": "Month header",
-      "description": "Month name and previous/next buttons."
+      "description": "Month name and previous/next buttons.",
+      "selector": ".ds-calendar__header"
     },
     {
       "name": "Day grid",
-      "description": "Weekday headings and days."
+      "description": "Weekday headings and days.",
+      "selector": ".ds-calendar__grid"
     },
     {
       "name": "Presets",
       "description": "Quick ranges (range picker).",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-date-picker__presets"
     },
     {
       "name": "Footer",
       "description": "Selected range, Cancel and Apply (range picker).",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-date-picker__footer"
     }
   ],
   "options": [

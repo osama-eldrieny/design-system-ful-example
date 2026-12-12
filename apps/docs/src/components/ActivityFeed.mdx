@@ -13,12 +13,6 @@ import { ComponentPage } from '../blocks';
   stories={Stories}
   components={[ActivityFeed]}
   anatomy={{
-    targets: [
-      '.ds-activity-feed__marker',
-      '.ds-activity-feed__title',
-      '.ds-activity-feed__time',
-      '.ds-activity-feed__content',
-    ],
     example: (
       <ActivityFeed
         aria-label="Example"
@@ -29,6 +23,13 @@ import { ComponentPage } from '../blocks';
             title: 'Olivia Rhye commented',
             time: '2 min ago',
             content: 'Looks great!',
+            unread: true,
+          },
+          {
+            id: 2,
+            avatar: { name: 'Phoenix Baker' },
+            title: 'Phoenix Baker approved',
+            time: '1 hour ago',
           },
         ]}
       />

@@ -31,16 +31,19 @@
   "anatomy": [
     {
       "name": "Indicator",
-      "description": "Number, tick (complete) or cross (error)."
+      "description": "Number, tick (complete) or cross (error).",
+      "selector": ".ds-stepper__indicator"
     },
     {
       "name": "Label",
-      "description": "Step name; bold when current."
+      "description": "Step name; bold when current.",
+      "selector": ".ds-stepper__label"
     },
     {
       "name": "Description",
       "description": "Short detail.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-stepper__description"
     },
     {
       "name": "Connector",

@@ -28,15 +28,18 @@
   "anatomy": [
     {
       "name": "Search field",
-      "description": "Filters the results as you type."
+      "description": "Filters the results as you type.",
+      "selector": ".ds-command-menu__search"
     },
     {
       "name": "Group label",
-      "description": "E.g. \"Pages\", \"Actions\"."
+      "description": "E.g. \"Pages\", \"Actions\".",
+      "selector": ".ds-command-menu__group-label"
     },
     {
       "name": "Item",
-      "description": "Icon, label, description and shortcut hint."
+      "description": "Icon, label, description and shortcut hint.",
+      "selector": ".ds-command-menu__item"
     },
     {
       "name": "Empty state",
@@ -46,7 +49,8 @@
     {
       "name": "Footer",
       "description": "Key hints.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-command-menu__footer"
     }
   ],
   "options": [

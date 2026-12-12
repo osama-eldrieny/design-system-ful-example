@@ -13,12 +13,6 @@ import { ComponentPage } from '../blocks';
   stories={TabsStories}
   components={[Tabs, TabList, Tab, TabPanel]}
   anatomy={{
-    targets: [
-      { selector: '.ds-tabs__list', at: 'start' },
-      '.ds-tabs__tab[data-state="active"]',
-      '.ds-tabs__tab[data-state="inactive"]',
-      '.ds-tabs__panel',
-    ],
     example: (
       <Tabs defaultValue="overview">
         <TabList label="Project">

@@ -31,20 +31,24 @@
   "anatomy": [
     {
       "name": "Caption",
-      "description": "Names the table (can be visually hidden)."
+      "description": "Names the table (can be visually hidden).",
+      "selector": ".ds-table__caption"
     },
     {
       "name": "Header",
-      "description": "Column headings; sortable ones are buttons."
+      "description": "Column headings; sortable ones are buttons.",
+      "selector": ".ds-table thead"
     },
     {
       "name": "Select column",
       "description": "Row checkboxes and select-all.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-table__select"
     },
     {
       "name": "Rows",
-      "description": "Hover and selected tints."
+      "description": "Hover and selected tints.",
+      "selector": ".ds-table__row"
     }
   ],
   "options": [

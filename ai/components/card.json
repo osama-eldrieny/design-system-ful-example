@@ -56,36 +56,43 @@
   "anatomy": [
     {
       "name": "Container",
-      "description": "Background, corners (radius theme) and shadow (shadow theme)."
+      "description": "Background, corners (radius theme) and shadow (shadow theme).",
+      "selector": ".ds-card"
     },
     {
       "name": "Media",
       "description": "Optional image; the theme’s placeholder shows without one.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-card__media"
     },
     {
       "name": "Header",
       "description": "Optional CardHeader: title and description with actions or a menu at the end.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-card__header"
     },
     {
       "name": "Title",
-      "description": "Names the subject; becomes the link in a clickable card."
+      "description": "Names the subject; becomes the link in a clickable card.",
+      "selector": ".ds-card__title"
     },
     {
       "name": "Description",
       "description": "Optional supporting text.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-card__description"
     },
     {
       "name": "Ribbon",
       "description": "Optional corner band flagging the card, e.g. \"New\"; set with ribbon and ribbonTone.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-card__ribbon"
     },
     {
       "name": "Footer",
       "description": "Optional actions or metadata; `divided` adds a line above and aligns actions to the end.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-card__footer"
     }
   ],
   "options": [

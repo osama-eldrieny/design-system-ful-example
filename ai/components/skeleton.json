@@ -27,15 +27,18 @@
   "anatomy": [
     {
       "name": "Text lines",
-      "description": "The last line is shorter."
+      "description": "The last line is shorter.",
+      "selector": ".ds-skeleton__line"
     },
     {
       "name": "Rect",
-      "description": "Images and media."
+      "description": "Images and media.",
+      "selector": ".ds-skeleton--rect"
     },
     {
       "name": "Circle",
-      "description": "Avatars."
+      "description": "Avatars.",
+      "selector": ".ds-skeleton--circle"
     }
   ],
   "options": [

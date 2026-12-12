@@ -29,27 +29,42 @@ export default defineMeta({
   anatomy: [
     {
       name: 'Container',
+      selector: '.ds-card',
       description: 'Background, corners (radius theme) and shadow (shadow theme).',
     },
     {
       name: 'Media',
+      selector: '.ds-card__media',
       description: 'Optional image; the theme’s placeholder shows without one.',
       optional: true,
     },
     {
       name: 'Header',
+      selector: '.ds-card__header',
       description: 'Optional CardHeader: title and description with actions or a menu at the end.',
       optional: true,
     },
-    { name: 'Title', description: 'Names the subject; becomes the link in a clickable card.' },
-    { name: 'Description', description: 'Optional supporting text.', optional: true },
+    {
+      name: 'Title',
+      selector: '.ds-card__title',
+      description: 'Names the subject; becomes the link in a clickable card.',
+    },
+    {
+      name: 'Description',
+      selector: '.ds-card__description',
+      description: 'Optional supporting text.',
+      optional: true,
+    },
     {
       name: 'Ribbon',
-      description: 'Optional corner band flagging the card, e.g. "New"; set with ribbon and ribbonTone.',
+      selector: '.ds-card__ribbon',
+      description:
+        'Optional corner band flagging the card, e.g. "New"; set with ribbon and ribbonTone.',
       optional: true,
     },
     {
       name: 'Footer',
+      selector: '.ds-card__footer',
       description:
         'Optional actions or metadata; `divided` adds a line above and aligns actions to the end.',
       optional: true,

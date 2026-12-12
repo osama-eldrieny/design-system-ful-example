@@ -48,19 +48,23 @@
   "anatomy": [
     {
       "name": "Tab list",
-      "description": "The row of tabs; enclosed tabs sit in a tinted container."
+      "description": "The row of tabs; enclosed tabs sit in a tinted container.",
+      "selector": ".ds-tabs__list"
     },
     {
       "name": "Selected tab",
-      "description": "The tab whose panel is showing."
+      "description": "The tab whose panel is showing.",
+      "selector": ".ds-tabs__tab[data-state=\"active\"]"
     },
     {
       "name": "Tab",
-      "description": "A label, optionally with an icon."
+      "description": "A label, optionally with an icon.",
+      "selector": ".ds-tabs__tab[data-state=\"inactive\"]"
     },
     {
       "name": "Panel",
-      "description": "The content for the selected tab."
+      "description": "The content for the selected tab.",
+      "selector": ".ds-tabs__panel"
     }
   ],
   "options": [

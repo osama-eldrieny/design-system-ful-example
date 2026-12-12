@@ -11,6 +11,7 @@ import { ComponentPage } from '../blocks';
 <ComponentPage
   meta={meta}
   stories={Stories}
+  anatomy={{ story: 'Playground' }}
   components={[KanbanBoard]}
   optionStories={{ compact: 'Compact' }}
   extras={[{ title: 'Empty columns', story: 'Empty' }]}
@@ -19,7 +20,11 @@ import { ComponentPage } from '../blocks';
     <KanbanBoard
       label="Task board"
       columns={[
-        { id: 'todo', title: 'To do', items: [{ id: '1', title: 'Write brief', description: 'Due Friday.' }] },
+        {
+          id: 'todo',
+          title: 'To do',
+          items: [{ id: '1', title: 'Write brief', description: 'Due Friday.' }],
+        },
         { id: 'done', title: 'Done', items: [{ id: '2', title: 'Design assets' }] },
       ]}
     />

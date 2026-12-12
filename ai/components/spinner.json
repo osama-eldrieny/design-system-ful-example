@@ -27,7 +27,8 @@
   "anatomy": [
     {
       "name": "Circle",
-      "description": "Track with a turning arc."
+      "description": "Track with a turning arc.",
+      "selector": ".ds-spinner__circle"
     },
     {
       "name": "Label",

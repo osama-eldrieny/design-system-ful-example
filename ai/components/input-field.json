@@ -32,25 +32,30 @@
   "anatomy": [
     {
       "name": "Label",
-      "description": "Says what to enter. Always present; can be visually hidden for search boxes."
+      "description": "Says what to enter. Always present; can be visually hidden for search boxes.",
+      "selector": ".ds-input-field__label"
     },
     {
       "name": "Field",
-      "description": "The bordered box that holds the text, icons and clear button."
+      "description": "The bordered box that holds the text, icons and clear button.",
+      "selector": ".ds-input-field__control"
     },
     {
       "name": "Start icon",
       "description": "Optional icon hinting at the content, e.g. a mail icon.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-input-field__icon"
     },
     {
       "name": "Input text",
-      "description": "What the person typed, or the placeholder while empty."
+      "description": "What the person typed, or the placeholder while empty.",
+      "selector": ".ds-input-field__input"
     },
     {
       "name": "Help text",
       "description": "Optional hint under the field; replaced visually by error or success.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-input-field__description"
     }
   ],
   "options": [

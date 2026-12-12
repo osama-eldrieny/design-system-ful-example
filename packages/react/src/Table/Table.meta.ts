@@ -18,10 +18,23 @@ export default defineMeta({
     { text: 'For a simple list with one or two attributes.', alternative: 'List' },
   ],
   anatomy: [
-    { name: 'Caption', description: 'Names the table (can be visually hidden).' },
-    { name: 'Header', description: 'Column headings; sortable ones are buttons.' },
-    { name: 'Select column', description: 'Row checkboxes and select-all.', optional: true },
-    { name: 'Rows', description: 'Hover and selected tints.' },
+    {
+      name: 'Caption',
+      selector: '.ds-table__caption',
+      description: 'Names the table (can be visually hidden).',
+    },
+    {
+      name: 'Header',
+      selector: '.ds-table thead',
+      description: 'Column headings; sortable ones are buttons.',
+    },
+    {
+      name: 'Select column',
+      selector: '.ds-table__select',
+      description: 'Row checkboxes and select-all.',
+      optional: true,
+    },
+    { name: 'Rows', selector: '.ds-table__row', description: 'Hover and selected tints.' },
   ],
   options: [
     {

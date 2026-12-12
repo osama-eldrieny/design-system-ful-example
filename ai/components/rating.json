@@ -32,12 +32,14 @@
   "anatomy": [
     {
       "name": "Stars",
-      "description": "One star per score; filled stars show the rating."
+      "description": "One star per score; filled stars show the rating.",
+      "selector": ".ds-rating__stars"
     },
     {
       "name": "Value",
       "description": "The number after the stars, e.g. \"4.5\".",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-rating__value"
     }
   ],
   "options": [

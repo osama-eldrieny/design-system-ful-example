@@ -32,16 +32,19 @@
   "anatomy": [
     {
       "name": "Legend",
-      "description": "Names what the color is for."
+      "description": "Names what the color is for.",
+      "selector": ".ds-color-picker__legend"
     },
     {
       "name": "Swatch",
-      "description": "One color; the chosen one gets a ring and a check mark."
+      "description": "One color; the chosen one gets a ring and a check mark.",
+      "selector": ".ds-color-picker__swatch"
     },
     {
       "name": "Custom swatch",
       "description": "Opens the system color picker.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-color-picker__swatch--custom"
     }
   ],
   "options": [

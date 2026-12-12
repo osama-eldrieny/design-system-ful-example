@@ -11,10 +11,16 @@ import { ComponentPage } from '../blocks';
 <ComponentPage
   meta={meta}
   stories={Stories}
+  anatomy={{ story: 'Playground' }}
   components={[IntegrationCard]}
   optionStories={{ connected: 'States' }}
   behaviorStory="RightToLeft"
   matrix={
-    <IntegrationCard name="Slack" description="Post updates to a channel." icon={<span aria-hidden="true">S</span>} connected />
+    <IntegrationCard
+      name="Slack"
+      description="Post updates to a channel."
+      icon={<span aria-hidden="true">S</span>}
+      connected
+    />
   }
 />

@@ -11,6 +11,7 @@ import { ComponentPage } from '../blocks';
 <ComponentPage
   meta={meta}
   stories={Stories}
+  anatomy={{ story: 'Playground' }}
   components={[FilterBar]}
   optionStories={{ showChips: 'Chips' }}
   behaviorStory="RightToLeft"
@@ -19,7 +20,14 @@ import { ComponentPage } from '../blocks';
       label="Filter"
       defaultValue={{ status: ['paid'] }}
       filters={[
-        { id: 'status', label: 'Status', options: [{ value: 'paid', label: 'Paid' }, { value: 'due', label: 'Due' }] },
+        {
+          id: 'status',
+          label: 'Status',
+          options: [
+            { value: 'paid', label: 'Paid' },
+            { value: 'due', label: 'Due' },
+          ],
+        },
         { id: 'owner', label: 'Owner', options: [{ value: 'lana', label: 'Lana' }] },
       ]}
     />

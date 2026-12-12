@@ -32,7 +32,8 @@
   "anatomy": [
     {
       "name": "Frame",
-      "description": "The shape that holds the video at a set aspect ratio."
+      "description": "The shape that holds the video at a set aspect ratio.",
+      "selector": ".ds-video-player"
     },
     {
       "name": "Video",
@@ -41,7 +42,8 @@
     {
       "name": "Placeholder",
       "description": "A frame with a play button, when there is no source yet.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-video-player__placeholder"
     }
   ],
   "options": [

@@ -1,5 +1,6 @@
 import { Meta } from '@storybook/addon-docs/blocks';
-import { ToastProvider } from '@ds/react';
+import { CircleCheck, Info, X } from 'lucide-react';
+import { Avatar, ToastProvider } from '@ds/react';
 import * as Stories from '../../../../packages/react/src/Toast/Toast.stories';
 import meta from '../../../../packages/react/src/Toast/Toast.meta';
 import { ComponentPage } from '../blocks';
@@ -11,6 +12,40 @@ import { ComponentPage } from '../blocks';
 <ComponentPage
   meta={meta}
   stories={Stories}
+  anatomy={{
+    example: (
+      // Static copies: live toasts render in a viewport fixed to the screen corner.
+      <div style={{ display: 'grid', gap: 20, inlineSize: 420 }} inert>
+        <div className="ds-toast ds-toast--success">
+          <span className="ds-toast__icon">
+            <CircleCheck aria-hidden="true" />
+          </span>
+          <div className="ds-toast__text">
+            <div className="ds-toast__title">Project deleted</div>
+            <div className="ds-toast__description">It moved to Trash.</div>
+          </div>
+          <button type="button" className="ds-toast__action">
+            Undo
+          </button>
+          <button type="button" className="ds-toast__close" aria-label="Dismiss">
+            <X aria-hidden="true" />
+          </button>
+        </div>
+        <div className="ds-toast ds-toast--primary">
+          <Avatar name="Olivia Rhye" size="small" decorative className="ds-toast__avatar" />
+          <div className="ds-toast__text">
+            <div className="ds-toast__title">Olivia uploaded a file</div>
+            <div className="ds-toast__description">hero-image.png · 840 KB</div>
+          </div>
+          <img
+            className="ds-toast__image"
+            alt=""
+            src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' fill='%2393c5fd'/><path d='M0 32l12-12 10 10 6-6 12 12v4H0z' fill='%233b82f6'/></svg>"
+          />
+        </div>
+      </div>
+    ),
+  }}
   components={[ToastProvider]}
   optionStories={{ tone: 'Tones', media: 'Media' }}
   behaviorStory="RightToLeft"

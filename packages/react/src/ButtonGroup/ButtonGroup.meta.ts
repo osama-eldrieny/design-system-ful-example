@@ -22,9 +22,10 @@ export default defineMeta({
     { text: 'For many actions.', alternative: 'DropdownMenu' },
   ],
   anatomy: [
-    { name: 'Group', description: 'Named by aria-label.' },
+    { name: 'Group', selector: '.ds-button-group', description: 'Named by aria-label.' },
     {
       name: 'Buttons',
+      selector: '.ds-button-group > :first-child',
       description: 'Regular Buttons, each with its own action.',
     },
   ],

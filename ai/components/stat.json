@@ -27,21 +27,25 @@
   "anatomy": [
     {
       "name": "Label",
-      "description": "What is measured."
+      "description": "What is measured.",
+      "selector": ".ds-stat__label"
     },
     {
       "name": "Value",
-      "description": "The figure."
+      "description": "The figure.",
+      "selector": ".ds-stat__value"
     },
     {
       "name": "Change",
       "description": "Arrow, change and context, as text or a badge.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-stat__change"
     },
     {
       "name": "Note",
       "description": "A line under the figure, e.g. when it was updated.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-stat__note"
     }
   ],
   "options": [

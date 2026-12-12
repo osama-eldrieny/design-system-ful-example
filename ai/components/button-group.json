@@ -35,11 +35,13 @@
   "anatomy": [
     {
       "name": "Group",
-      "description": "Named by aria-label."
+      "description": "Named by aria-label.",
+      "selector": ".ds-button-group"
     },
     {
       "name": "Buttons",
-      "description": "Regular Buttons, each with its own action."
+      "description": "Regular Buttons, each with its own action.",
+      "selector": ".ds-button-group > :first-child"
     }
   ],
   "options": [

@@ -19,8 +19,17 @@ export default defineMeta({
     { text: 'To show progress toward a goal.', alternative: 'ProgressBar' },
   ],
   anatomy: [
-    { name: 'Stars', description: 'One star per score; filled stars show the rating.' },
-    { name: 'Value', description: 'The number after the stars, e.g. "4.5".', optional: true },
+    {
+      name: 'Stars',
+      selector: '.ds-rating__stars',
+      description: 'One star per score; filled stars show the rating.',
+    },
+    {
+      name: 'Value',
+      selector: '.ds-rating__value',
+      description: 'The number after the stars, e.g. "4.5".',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -37,7 +46,10 @@ export default defineMeta({
       title: 'Read only',
       values: [
         { value: 'false', meaning: 'Default. People choose a score.' },
-        { value: 'true', meaning: 'Shows a score, including halves, without letting people change it.' },
+        {
+          value: 'true',
+          meaning: 'Shows a score, including halves, without letting people change it.',
+        },
       ],
     },
     {
@@ -50,20 +62,45 @@ export default defineMeta({
     },
   ],
   states: [
-    { name: 'Not rated', meaning: 'No score chosen yet; all stars are empty.', trigger: 'value is 0.' },
+    {
+      name: 'Not rated',
+      meaning: 'No score chosen yet; all stars are empty.',
+      trigger: 'value is 0.',
+    },
     { name: 'Rated', meaning: 'Stars up to the score are filled.', trigger: 'value is 1 to max.' },
-    { name: 'Hover', meaning: 'Previews the score up to the star under the pointer.', trigger: ':hover.' },
-    { name: 'Focus', meaning: 'Shows keyboard focus on the current star.', trigger: ':focus-visible.' },
-    { name: 'Read only', meaning: 'Shows a score that cannot be changed.', trigger: 'readOnly prop.' },
+    {
+      name: 'Hover',
+      meaning: 'Previews the score up to the star under the pointer.',
+      trigger: ':hover.',
+    },
+    {
+      name: 'Focus',
+      meaning: 'Shows keyboard focus on the current star.',
+      trigger: ':focus-visible.',
+    },
+    {
+      name: 'Read only',
+      meaning: 'Shows a score that cannot be changed.',
+      trigger: 'readOnly prop.',
+    },
   ],
   behavior: [
-    { topic: 'Choosing', text: 'Clicking a star sets the score to it. Arrow keys move the score up and down.' },
+    {
+      topic: 'Choosing',
+      text: 'Clicking a star sets the score to it. Arrow keys move the score up and down.',
+    },
     {
       topic: 'Controlled or not',
       text: 'Pass value and onValueChange to control it, or defaultValue to let it manage its own state.',
     },
-    { topic: 'Halves', text: 'Read-only ratings fill stars partly, so 4.5 shows four and a half stars.' },
-    { topic: 'Right-to-left', text: 'Stars run from the right in Arabic, and partial stars fill from the right.' },
+    {
+      topic: 'Halves',
+      text: 'Read-only ratings fill stars partly, so 4.5 shows four and a half stars.',
+    },
+    {
+      topic: 'Right-to-left',
+      text: 'Stars run from the right in Arabic, and partial stars fill from the right.',
+    },
   ],
   content: [
     'Name what is rated in the label: "Rate this template", not "Rating".',
@@ -99,9 +136,18 @@ export default defineMeta({
     ],
     focus: 'A focus ring appears around the focused star.',
     wcag: [
-      { criterion: '1.1.1 Non-text Content', how: 'Read-only stars have a text summary of the score.' },
-      { criterion: '2.1.1 Keyboard', how: 'Native radio inputs: Tab to the group, arrows to change.' },
-      { criterion: '4.1.2 Name, Role, Value', how: 'A named radio group whose checked star is the value.' },
+      {
+        criterion: '1.1.1 Non-text Content',
+        how: 'Read-only stars have a text summary of the score.',
+      },
+      {
+        criterion: '2.1.1 Keyboard',
+        how: 'Native radio inputs: Tab to the group, arrows to change.',
+      },
+      {
+        criterion: '4.1.2 Name, Role, Value',
+        how: 'A named radio group whose checked star is the value.',
+      },
     ],
     notes: ['Filled and empty stars differ in shape fill as well as color.'],
   },

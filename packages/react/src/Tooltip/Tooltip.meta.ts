@@ -20,7 +20,13 @@ export default defineMeta({
     },
     { text: 'For interactive content.', alternative: 'Popover' },
   ],
-  anatomy: [{ name: 'Bubble', description: 'Inverted colors, next to the control.' }],
+  anatomy: [
+    {
+      name: 'Bubble',
+      selector: '.ds-tooltip',
+      description: 'Inverted colors, next to the control.',
+    },
+  ],
   options: [
     {
       prop: 'side',

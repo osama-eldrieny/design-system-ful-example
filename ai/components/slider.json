@@ -28,24 +28,29 @@
   "anatomy": [
     {
       "name": "Label and value",
-      "description": "From FormField; the value shows with showValue."
+      "description": "From FormField; the value shows with showValue.",
+      "selector": ".ds-slider__value"
     },
     {
       "name": "Track",
-      "description": "The full range."
+      "description": "The full range.",
+      "selector": ".ds-slider__track"
     },
     {
       "name": "Range",
-      "description": "The filled part up to (or between) the thumbs."
+      "description": "The filled part up to (or between) the thumbs.",
+      "selector": ".ds-slider__range"
     },
     {
       "name": "Thumb",
-      "description": "Drag or focus and use arrow keys; two for a range."
+      "description": "Drag or focus and use arrow keys; two for a range.",
+      "selector": ".ds-slider__thumb"
     },
     {
       "name": "Marks",
       "description": "Labelled positions under the track.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-slider__mark"
     }
   ],
   "options": [

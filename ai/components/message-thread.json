@@ -33,25 +33,30 @@
     {
       "name": "Avatar",
       "description": "Who wrote the messages; once per group.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-message-thread__avatar"
     },
     {
       "name": "Author",
-      "description": "The name above someone else’s group of messages."
+      "description": "The name above someone else’s group of messages.",
+      "selector": ".ds-message-thread__author"
     },
     {
       "name": "Bubble",
-      "description": "One message; the last in a group has a smaller corner pointing at the author."
+      "description": "One message; the last in a group has a smaller corner pointing at the author.",
+      "selector": ".ds-message-thread__bubble"
     },
     {
       "name": "Meta",
       "description": "Time and delivery status under a message.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-message-thread__meta"
     },
     {
       "name": "Typing indicator",
       "description": "Three pulsing dots while someone writes.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-message-thread__typing"
     }
   ],
   "options": [

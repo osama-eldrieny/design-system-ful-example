@@ -13,13 +13,11 @@ import { ComponentPage } from '../blocks';
   stories={Stories}
   components={[Code, CodeTabs]}
   anatomy={{
-    targets: [
-      '.ds-code-block__language',
-      '.ds-code-block__copy',
-      { selector: '.ds-code-block__pre', at: 'center' },
-    ],
     example: (
-      <div style={{ inlineSize: 360 }}>
+      <div style={{ inlineSize: 360, display: 'grid', gap: 12 }}>
+        <p style={{ margin: 0 }}>
+          Install with <Code>npm</Code>:
+        </p>
         <Code block language="bash">
           npm install @ds/react
         </Code>

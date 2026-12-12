@@ -22,9 +22,19 @@ export default defineMeta({
     { text: 'For switching between views of the same content.', alternative: 'Tabs' },
   ],
   anatomy: [
-    { name: 'Slide', description: 'The content currently shown.' },
-    { name: 'Previous / next', description: 'Arrow buttons at each side.', optional: true },
-    { name: 'Dots', description: 'One per slide; the current one is filled.', optional: true },
+    { name: 'Slide', selector: '.ds-carousel__slide', description: 'The content currently shown.' },
+    {
+      name: 'Previous / next',
+      selector: '.ds-carousel__controls .ds-button',
+      description: 'Arrow buttons at each side.',
+      optional: true,
+    },
+    {
+      name: 'Dots',
+      selector: '.ds-carousel__dots',
+      description: 'One per slide; the current one is filled.',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -39,13 +49,23 @@ export default defineMeta({
   ],
   states: [
     { name: 'Current', meaning: 'The slide on show; its dot is filled.', trigger: 'index.' },
-    { name: 'Focus', meaning: 'A focus ring on the carousel or a control.', trigger: ':focus-visible.' },
+    {
+      name: 'Focus',
+      meaning: 'A focus ring on the carousel or a control.',
+      trigger: ':focus-visible.',
+    },
   ],
   behavior: [
-    { topic: 'Keyboard', text: 'The arrows and dots are buttons in the tab order; Enter or Space moves to a slide.' },
+    {
+      topic: 'Keyboard',
+      text: 'The arrows and dots are buttons in the tab order; Enter or Space moves to a slide.',
+    },
     { topic: 'Wrapping', text: 'Moving past the last slide returns to the first, and back.' },
     { topic: 'Announcements', text: 'Each slide is announced as “n of total” when it changes.' },
-    { topic: 'Right-to-left', text: 'Previous and next swap sides in Arabic, and the arrow keys follow.' },
+    {
+      topic: 'Right-to-left',
+      text: 'Previous and next swap sides in Arabic, and the arrow keys follow.',
+    },
   ],
   content: [
     'Keep each slide’s message to one idea.',
@@ -81,8 +101,14 @@ export default defineMeta({
     ],
     focus: 'The carousel and each control show a focus ring.',
     wcag: [
-      { criterion: '2.1.1 Keyboard', how: 'Slides move with the arrow keys and every control is reachable by Tab.' },
-      { criterion: '4.1.3 Status Messages', how: 'Slide changes are announced politely without moving focus.' },
+      {
+        criterion: '2.1.1 Keyboard',
+        how: 'Slides move with the arrow keys and every control is reachable by Tab.',
+      },
+      {
+        criterion: '4.1.3 Status Messages',
+        how: 'Slide changes are announced politely without moving focus.',
+      },
     ],
     notes: ['Only the current slide is shown, so non-current slides are not read out.'],
   },

@@ -11,6 +11,7 @@ import { ComponentPage } from '../blocks';
 <ComponentPage
   meta={meta}
   stories={Stories}
+  anatomy={{ story: 'Typing' }}
   components={[MessageThread]}
   optionStories={{ density: 'Density' }}
   extras={[{ title: 'Typing', story: 'Typing' }]}
@@ -20,8 +21,20 @@ import { ComponentPage } from '../blocks';
       <MessageThread
         label="Conversation"
         messages={[
-          { id: '1', author: { name: 'Lana Steiner' }, content: 'Is the report ready?', time: '9:40' },
-          { id: '2', author: { name: 'You' }, own: true, content: 'Sending it now.', time: '9:41', status: 'Read' },
+          {
+            id: '1',
+            author: { name: 'Lana Steiner' },
+            content: 'Is the report ready?',
+            time: '9:40',
+          },
+          {
+            id: '2',
+            author: { name: 'You' },
+            own: true,
+            content: 'Sending it now.',
+            time: '9:41',
+            status: 'Read',
+          },
         ]}
       />
     </div>

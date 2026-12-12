@@ -28,12 +28,14 @@
   "anatomy": [
     {
       "name": "Line",
-      "description": "A hairline in the border color."
+      "description": "A hairline in the border color.",
+      "selector": ".ds-divider"
     },
     {
       "name": "Label",
       "description": "Short centered text.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-divider--label"
     }
   ],
   "options": [

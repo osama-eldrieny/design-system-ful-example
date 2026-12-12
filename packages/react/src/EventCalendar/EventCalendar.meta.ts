@@ -22,11 +22,33 @@ export default defineMeta({
     { text: 'For tasks grouped by stage.', alternative: 'KanbanBoard' },
   ],
   anatomy: [
-    { name: 'Header', description: 'The month name and previous / next buttons.' },
-    { name: 'Weekdays', description: 'Short day names across the top.' },
-    { name: 'Day', description: 'A button with the date; shows today and the selected day.' },
-    { name: 'Event chip', description: 'An event on its day, coloured by tone.', optional: true },
-    { name: 'Agenda', description: 'The day view: the events of one day, with times.', optional: true },
+    {
+      name: 'Header',
+      selector: '.ds-event-calendar__header',
+      description: 'The month name and previous / next buttons.',
+    },
+    {
+      name: 'Weekdays',
+      selector: '.ds-event-calendar__row--head',
+      description: 'Short day names across the top.',
+    },
+    {
+      name: 'Day',
+      selector:
+        '.ds-event-calendar__row:nth-child(2) .ds-event-calendar__cell:first-child .ds-event-calendar__day',
+      description: 'A button with the date; shows today and the selected day.',
+    },
+    {
+      name: 'Event chip',
+      selector: '.ds-event-calendar__event',
+      description: 'An event on its day, coloured by tone.',
+      optional: true,
+    },
+    {
+      name: 'Agenda',
+      description: 'The day view: the events of one day, with times.',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -34,7 +56,11 @@ export default defineMeta({
       title: 'View',
       values: [
         { value: 'month', meaning: 'Default. The whole month, with up to two events per day.' },
-        { value: 'week', meaning: 'The seven days of the week that holds the selected day, with every event and its time.' },
+        {
+          value: 'week',
+          meaning:
+            'The seven days of the week that holds the selected day, with every event and its time.',
+        },
         { value: 'day', meaning: 'An agenda of the selected day.' },
       ],
     },
@@ -59,16 +85,29 @@ export default defineMeta({
     { name: 'Default', meaning: 'A day with no selection.', trigger: '—' },
     { name: 'Today', meaning: 'Today’s date in bold.', trigger: 'The current date.' },
     { name: 'Selected', meaning: 'The chosen day, filled.', trigger: 'Pressing a day.' },
-    { name: 'Outside', meaning: 'Days from the previous or next month.', trigger: 'Days outside the shown month.' },
+    {
+      name: 'Outside',
+      meaning: 'Days from the previous or next month.',
+      trigger: 'Days outside the shown month.',
+    },
     { name: 'Focus', meaning: 'A ring on the focused day.', trigger: ':focus-visible.' },
   ],
   behavior: [
-    { topic: 'Selecting', text: 'Pressing a day calls onSelectDate; the day is announced with its events.' },
+    {
+      topic: 'Selecting',
+      text: 'Pressing a day calls onSelectDate; the day is announced with its events.',
+    },
     { topic: 'Months', text: 'The arrows call onMonthChange with the first day of the new month.' },
     { topic: 'Events', text: 'Up to two events show on a day; the rest show as a count.' },
     { topic: 'Multi-day events', text: 'An event with an end date shows on every day it covers.' },
-    { topic: 'Opening events', text: 'With onSelectEvent, each event is a button; pressing it calls the handler with the event.' },
-    { topic: 'Week start', text: 'Choose the first day of the week with weekStartsOn (Monday by default).' },
+    {
+      topic: 'Opening events',
+      text: 'With onSelectEvent, each event is a button; pressing it calls the handler with the event.',
+    },
+    {
+      topic: 'Week start',
+      text: 'Choose the first day of the week with weekStartsOn (Monday by default).',
+    },
   ],
   content: [
     'Name each event in a few words, e.g. "Design review".',
@@ -103,9 +142,15 @@ export default defineMeta({
     ],
     focus: 'The focused day shows a focus ring.',
     wcag: [
-      { criterion: '1.3.1 Info and Relationships', how: 'Weekdays are column headers; days are grid cells.' },
+      {
+        criterion: '1.3.1 Info and Relationships',
+        how: 'Weekdays are column headers; days are grid cells.',
+      },
       { criterion: '2.4.7 Focus Visible', how: 'Focus is shown on every day and button.' },
-      { criterion: '4.1.2 Name, Role, Value', how: 'Each day is named by its date and event count.' },
+      {
+        criterion: '4.1.2 Name, Role, Value',
+        how: 'Each day is named by its date and event count.',
+      },
     ],
     notes: ['Event chips are hidden from assistive technology; the day’s label gives their count.'],
   },
@@ -148,7 +193,9 @@ export default defineMeta({
     {
       version: '1.3.0',
       date: '2026-10-15',
-      changes: ['New component: month view; week and day views; multi-day events; onSelectEvent; header.'],
+      changes: [
+        'New component: month view; week and day views; multi-day events; onSelectEvent; header.',
+      ],
     },
   ],
 });

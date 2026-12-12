@@ -40,20 +40,24 @@
   "anatomy": [
     {
       "name": "Group label",
-      "description": "Names the choice, e.g. \"Time period\"; announced with the group."
+      "description": "Names the choice, e.g. \"Time period\"; announced with the group.",
+      "selector": ".ds-radio-group__label"
     },
     {
       "name": "Control",
-      "description": "Circle that fills with the brand accent when selected."
+      "description": "Circle that fills with the brand accent when selected.",
+      "selector": ".ds-radio__control"
     },
     {
       "name": "Option label",
-      "description": "Names the option; clicking it selects the option."
+      "description": "Names the option; clicking it selects the option.",
+      "selector": ".ds-radio__label"
     },
     {
       "name": "Description",
       "description": "Optional detail under an option.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-radio__description"
     }
   ],
   "options": [

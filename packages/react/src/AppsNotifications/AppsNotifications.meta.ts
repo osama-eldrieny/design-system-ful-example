@@ -21,10 +21,22 @@ export default defineMeta({
     },
   ],
   anatomy: [
-    { name: 'Panel', description: 'A Card, named by its heading.' },
-    { name: 'Heading', description: 'Says what the switches control.' },
-    { name: 'App row', description: 'Icon and name; the name labels the switch.' },
-    { name: 'Switch', description: 'On or off for that app.' },
+    {
+      name: 'Panel',
+      selector: '.ds-apps-notifications',
+      description: 'A Card, named by its heading.',
+    },
+    {
+      name: 'Heading',
+      selector: '.ds-card__title',
+      description: 'Says what the switches control.',
+    },
+    {
+      name: 'App row',
+      selector: '.ds-apps-notifications__app',
+      description: 'Icon and name; the name labels the switch.',
+    },
+    { name: 'Switch', selector: '.ds-switch__track', description: 'On or off for that app.' },
   ],
   options: [
     {

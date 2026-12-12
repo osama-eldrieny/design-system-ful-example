@@ -28,14 +28,27 @@ export default defineMeta({
     { text: 'For more than six parts of a whole.', alternative: 'BarChart (horizontal)' },
   ],
   anatomy: [
-    { name: 'Title and description', description: 'Name the chart and say what it shows.' },
-    { name: 'Plot', description: 'Gridlines, axes and marks (lines, areas, bars, slices).' },
+    {
+      name: 'Title and description',
+      selector: '.ds-chart__caption',
+      description: 'Name the chart and say what it shows.',
+    },
+    {
+      name: 'Plot',
+      selector: '.ds-chart__plot',
+      description: 'Gridlines, axes and marks (lines, areas, bars, slices).',
+    },
     {
       name: 'Tooltip',
       description: 'Values at the hovered or keyboard-selected point.',
       optional: true,
     },
-    { name: 'Legend', description: 'Series colors and names.', optional: true },
+    {
+      name: 'Legend',
+      selector: '.ds-chart__legend',
+      description: 'Series colors and names.',
+      optional: true,
+    },
     { name: 'Data table', description: 'Hidden table with every value, for screen readers.' },
   ],
   options: [

@@ -25,10 +25,26 @@ export default defineMeta({
     { text: 'To choose a form value.', alternative: 'RadioGroup' },
   ],
   anatomy: [
-    { name: 'Tab list', description: 'The row of tabs; enclosed tabs sit in a tinted container.' },
-    { name: 'Selected tab', description: 'The tab whose panel is showing.' },
-    { name: 'Tab', description: 'A label, optionally with an icon.' },
-    { name: 'Panel', description: 'The content for the selected tab.' },
+    {
+      name: 'Tab list',
+      selector: '.ds-tabs__list',
+      description: 'The row of tabs; enclosed tabs sit in a tinted container.',
+    },
+    {
+      name: 'Selected tab',
+      selector: '.ds-tabs__tab[data-state="active"]',
+      description: 'The tab whose panel is showing.',
+    },
+    {
+      name: 'Tab',
+      selector: '.ds-tabs__tab[data-state="inactive"]',
+      description: 'A label, optionally with an icon.',
+    },
+    {
+      name: 'Panel',
+      selector: '.ds-tabs__panel',
+      description: 'The content for the selected tab.',
+    },
   ],
   options: [
     {

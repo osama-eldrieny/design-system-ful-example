@@ -21,10 +21,14 @@ export default defineMeta({
     { text: 'For steps people move through.', alternative: 'Stepper' },
   ],
   anatomy: [
-    { name: 'Label', description: 'Names the bar.' },
-    { name: 'Value', description: '“45%”.', optional: true },
-    { name: 'Track', description: 'The full length.' },
-    { name: 'Bar', description: 'The completed part in the tone color.' },
+    { name: 'Label', selector: '.ds-progress__label', description: 'Names the bar.' },
+    { name: 'Value', selector: '.ds-progress__value', description: '“45%”.', optional: true },
+    { name: 'Track', selector: '.ds-progress__track', description: 'The full length.' },
+    {
+      name: 'Bar',
+      selector: '.ds-progress__bar',
+      description: 'The completed part in the tone color.',
+    },
   ],
   options: [
     {

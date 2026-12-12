@@ -15,10 +15,16 @@ export default defineMeta({
     { text: 'For the end of an article or card.', alternative: 'CardFooter' },
   ],
   anatomy: [
-    { name: 'Surface', description: 'Follows the section tokens.' },
-    { name: 'Text', description: 'The copyright or company line.', optional: true },
+    { name: 'Surface', selector: '.ds-footer', description: 'Follows the section tokens.' },
+    {
+      name: 'Text',
+      selector: '.ds-footer__text',
+      description: 'The copyright or company line.',
+      optional: true,
+    },
     {
       name: 'Links',
+      selector: '.ds-footer__links',
       description: 'A labelled navigation list of secondary links.',
       optional: true,
     },

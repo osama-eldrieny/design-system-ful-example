@@ -13,7 +13,6 @@ import { ComponentPage } from '../blocks';
   stories={Stories}
   components={[Stat]}
   anatomy={{
-    targets: ['.ds-stat__label', '.ds-stat__value', '.ds-stat__change'],
     example: (
       <Stat
         label="Total revenue"
@@ -21,6 +20,7 @@ import { ComponentPage } from '../blocks';
         change="+12.5%"
         trend="up"
         help="vs last month"
+        note="Updated daily"
       />
     ),
   }}

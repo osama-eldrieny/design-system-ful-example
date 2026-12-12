@@ -28,7 +28,8 @@
   "anatomy": [
     {
       "name": "Bubble",
-      "description": "Inverted colors, next to the control."
+      "description": "Inverted colors, next to the control.",
+      "selector": ".ds-tooltip"
     }
   ],
   "options": [

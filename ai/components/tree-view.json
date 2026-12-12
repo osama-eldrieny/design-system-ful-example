@@ -36,21 +36,25 @@
   "anatomy": [
     {
       "name": "Row",
-      "description": "One item: chevron, optional icon and label, indented by level."
+      "description": "One item: chevron, optional icon and label, indented by level.",
+      "selector": ".ds-tree-view__row"
     },
     {
       "name": "Chevron",
-      "description": "Shows whether a branch is open; only on items with children."
+      "description": "Shows whether a branch is open; only on items with children.",
+      "selector": ".ds-tree-view__chevron"
     },
     {
       "name": "Icon",
       "description": "Identifies the kind of item, e.g. folder or file.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-tree-view__icon"
     },
     {
       "name": "Guide",
       "description": "Lines connecting children to their parent.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-tree-view__group"
     }
   ],
   "options": [

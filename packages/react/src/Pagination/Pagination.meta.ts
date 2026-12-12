@@ -21,15 +21,32 @@ export default defineMeta({
     { text: 'For steps in a process.', alternative: 'Stepper' },
   ],
   anatomy: [
-    { name: 'Previous button', description: 'Goes back one page; disabled on the first page.' },
-    { name: 'Page number', description: 'Jumps to that page.' },
-    { name: 'Current page', description: 'Filled, and announced as the current page.' },
+    {
+      name: 'Previous button',
+      selector: 'li:first-child .ds-pagination__item',
+      description: 'Goes back one page; disabled on the first page.',
+    },
+    {
+      name: 'Page number',
+      selector: 'li:nth-child(2) .ds-pagination__item',
+      description: 'Jumps to that page.',
+    },
+    {
+      name: 'Current page',
+      selector: '[aria-current="page"]',
+      description: 'Filled, and announced as the current page.',
+    },
     {
       name: 'Ellipsis',
+      selector: '.ds-pagination__ellipsis',
       description: 'Stands in for skipped pages in long ranges.',
       optional: true,
     },
-    { name: 'Next button', description: 'Goes forward one page; disabled on the last page.' },
+    {
+      name: 'Next button',
+      selector: 'li:last-child .ds-pagination__item',
+      description: 'Goes forward one page; disabled on the last page.',
+    },
   ],
   options: [
     {

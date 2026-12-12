@@ -11,13 +11,18 @@ import { ComponentPage } from '../blocks';
 <ComponentPage
   meta={meta}
   stories={Stories}
+  anatomy={{ story: 'Playground' }}
   components={[SettingsList]}
   optionStories={{ framed: 'Framed' }}
   behaviorStory="RightToLeft"
   matrix={
     <SettingsList
       items={[
-        { id: '2fa', title: 'Two-factor authentication', control: <Switch aria-label="Two-factor authentication" defaultChecked /> },
+        {
+          id: '2fa',
+          title: 'Two-factor authentication',
+          control: <Switch aria-label="Two-factor authentication" defaultChecked />,
+        },
       ]}
     />
   }

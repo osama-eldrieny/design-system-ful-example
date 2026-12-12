@@ -41,25 +41,30 @@
   "anatomy": [
     {
       "name": "Container",
-      "description": "The clickable area. Its fill, outline and corner radius come from the variant, appearance and radius theme."
+      "description": "The clickable area. Its fill, outline and corner radius come from the variant, appearance and radius theme.",
+      "selector": ".ds-button"
     },
     {
       "name": "Start icon",
       "description": "Optional icon before the label; replaced by the spinner while loading.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-button__icon:first-child"
     },
     {
       "name": "Label",
-      "description": "Short verb or verb phrase that says what happens."
+      "description": "Short verb or verb phrase that says what happens.",
+      "selector": ".ds-button__label"
     },
     {
       "name": "End icon",
       "description": "Optional icon after the label, often a chevron or external-link arrow.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-button__icon:last-child"
     },
     {
       "name": "Focus ring",
-      "description": "Outline shown when the button is reached with the keyboard."
+      "description": "Outline shown when the button is reached with the keyboard.",
+      "selector": ".ds-button"
     }
   ],
   "options": [

@@ -13,26 +13,20 @@ import { ComponentPage } from '../blocks';
   stories={Stories}
   components={[Modal, ModalContent]}
   anatomy={{
-    targets: [
-      '.ds-modal__title',
-      '.ds-modal__close',
-      '.ds-modal__description',
-      '.ds-modal__footer',
-    ],
     example: (
-      <Modal defaultOpen modal={false}>
-        <ModalContent
-          title="Rename file"
-          description="Names must be unique."
-          style={{ position: 'static', translate: 'none', inlineSize: 360 }}
-        >
-          <ModalFooter>
-            <Button>Save</Button>
-          </ModalFooter>
-        </ModalContent>
-      </Modal>
+      <ModalContent inline title="Rename file" description="Names must be unique." size="small">
+        <ModalFooter>
+          <Button>Save</Button>
+        </ModalFooter>
+      </ModalContent>
     ),
   }}
-  optionStories={{ size: 'Sizes', role: 'ConfirmDelete', align: 'WithIcon', iconTone: 'IconTones', inline: 'Inline' }}
+  optionStories={{
+    size: 'Sizes',
+    role: 'ConfirmDelete',
+    align: 'WithIcon',
+    iconTone: 'IconTones',
+    inline: 'Inline',
+  }}
   behaviorStory="RightToLeft"
 />

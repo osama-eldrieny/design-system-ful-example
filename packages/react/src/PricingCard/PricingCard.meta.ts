@@ -18,12 +18,38 @@ export default defineMeta({
     { text: 'For choosing a payment method.', alternative: 'PaymentCard' },
   ],
   anatomy: [
-    { name: 'Name', description: 'The plan name.' },
-    { name: 'Badge', description: 'A label such as "Most popular".', optional: true },
-    { name: 'Price', description: 'The amount and billing period.' },
-    { name: 'Description', description: 'Who the plan is for.', optional: true },
-    { name: 'Features', description: 'What is included, one per line.' },
-    { name: 'Action', description: 'The call to action, usually a Button.' },
+    {
+      name: 'Name',
+      selector: '.ds-pricing-card--featured .ds-card__title',
+      description: 'The plan name.',
+    },
+    {
+      name: 'Badge',
+      selector: '.ds-pricing-card--featured .ds-card__actions',
+      description: 'A label such as "Most popular".',
+      optional: true,
+    },
+    {
+      name: 'Price',
+      selector: '.ds-pricing-card--featured .ds-pricing-card__price',
+      description: 'The amount and billing period.',
+    },
+    {
+      name: 'Description',
+      selector: '.ds-pricing-card--featured .ds-pricing-card__description',
+      description: 'Who the plan is for.',
+      optional: true,
+    },
+    {
+      name: 'Features',
+      selector: '.ds-pricing-card--featured .ds-pricing-card__features',
+      description: 'What is included, one per line.',
+    },
+    {
+      name: 'Action',
+      selector: '.ds-pricing-card--featured .ds-card__footer .ds-button',
+      description: 'The call to action, usually a Button.',
+    },
   ],
   options: [
     {
@@ -37,10 +63,17 @@ export default defineMeta({
   ],
   states: [
     { name: 'Default', meaning: 'A regular plan.', trigger: '—' },
-    { name: 'Featured', meaning: 'The highlighted plan with a brand border.', trigger: 'featured is true.' },
+    {
+      name: 'Featured',
+      meaning: 'The highlighted plan with a brand border.',
+      trigger: 'featured is true.',
+    },
   ],
   behavior: [
-    { topic: 'Comparison', text: 'Keep the same feature order on every plan so the cards compare line by line.' },
+    {
+      topic: 'Comparison',
+      text: 'Keep the same feature order on every plan so the cards compare line by line.',
+    },
     { topic: 'Right-to-left', text: 'Check marks and text align to the start in Arabic.' },
   ],
   content: [
@@ -70,10 +103,18 @@ export default defineMeta({
     aria: [{ attribute: 'aria-hidden', when: 'On the check marks, which are decorative.' }],
     focus: 'The action button shows its own focus ring.',
     wcag: [
-      { criterion: '1.3.1 Info and Relationships', how: 'The plan name is a heading; features are a list.' },
-      { criterion: '1.4.1 Use of Color', how: 'The featured plan is also marked by its label, not only by its border.' },
+      {
+        criterion: '1.3.1 Info and Relationships',
+        how: 'The plan name is a heading; features are a list.',
+      },
+      {
+        criterion: '1.4.1 Use of Color',
+        how: 'The featured plan is also marked by its label, not only by its border.',
+      },
     ],
-    notes: ['Price and period are read together so the amount is never separated from its billing period.'],
+    notes: [
+      'Price and period are read together so the amount is never separated from its billing period.',
+    ],
   },
   examples: [
     {

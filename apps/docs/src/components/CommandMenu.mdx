@@ -1,5 +1,6 @@
 import { Meta } from '@storybook/addon-docs/blocks';
-import { CommandMenu } from '@ds/react';
+import { Search, FileText, Settings } from 'lucide-react';
+import { CommandMenu, Kbd } from '@ds/react';
 import * as Stories from '../../../../packages/react/src/CommandMenu/CommandMenu.stories';
 import meta from '../../../../packages/react/src/CommandMenu/CommandMenu.meta';
 import { ComponentPage } from '../blocks';
@@ -11,6 +12,46 @@ import { ComponentPage } from '../blocks';
 <ComponentPage
   meta={meta}
   stories={Stories}
+  anatomy={{
+    example: (
+      // A static copy: the live menu opens as a dialog fixed to the top of the screen.
+      <div
+        className="ds-command-menu"
+        style={{ position: 'static', inlineSize: 440, marginInline: 0 }}
+        inert
+      >
+        <div className="ds-command-menu__search">
+          <Search className="ds-command-menu__icon" aria-hidden="true" />
+          <input className="ds-command-menu__input" placeholder="Search…" aria-label="Search" />
+        </div>
+        <div className="ds-command-menu__list">
+          <div className="ds-command-menu__group-label">Pages</div>
+          <div className="ds-command-menu__item" data-active="">
+            <span className="ds-command-menu__icon">
+              <FileText aria-hidden="true" />
+            </span>
+            <span className="ds-command-menu__label">Invoices</span>
+            <span className="ds-command-menu__description">Billing</span>
+          </div>
+          <div className="ds-command-menu__item">
+            <span className="ds-command-menu__icon">
+              <Settings aria-hidden="true" />
+            </span>
+            <span className="ds-command-menu__label">Settings</span>
+            <Kbd keys={['⌘', ',']} className="ds-command-menu__shortcut" />
+          </div>
+        </div>
+        <div className="ds-command-menu__footer">
+          <span>
+            <Kbd>↑</Kbd> <Kbd>↓</Kbd> to move
+          </span>
+          <span>
+            <Kbd>↵</Kbd> to select
+          </span>
+        </div>
+      </div>
+    ),
+  }}
   components={[CommandMenu]}
   optionStories={{ hotkey: 'WithTrigger' }}
   behaviorStory="RightToLeft"

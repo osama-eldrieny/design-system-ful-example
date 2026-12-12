@@ -33,7 +33,19 @@ export const componentMetaSchema = z.object({
   whenNotToUse: z.array(z.object({ text, alternative: text.optional() })).min(1),
   /** Named parts, numbered in the anatomy diagram in this order. */
   anatomy: z
-    .array(z.object({ name: text, description: text, optional: z.boolean().optional() }))
+    .array(
+      z.object({
+        name: text,
+        description: text,
+        optional: z.boolean().optional(),
+        /**
+         * CSS selector of this part inside the docs page's live example. The anatomy diagram
+         * numbers the matched element. Leave it out for a part the example can't show (a
+         * scrim, a hover-only layer): the table still lists it, marked "not shown".
+         */
+        selector: z.string().min(1).optional(),
+      }),
+    )
     .min(1),
   /** Each enumerated prop and what every value means. */
   options: z

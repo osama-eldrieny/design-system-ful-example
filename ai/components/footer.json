@@ -27,17 +27,20 @@
   "anatomy": [
     {
       "name": "Surface",
-      "description": "Follows the section tokens."
+      "description": "Follows the section tokens.",
+      "selector": ".ds-footer"
     },
     {
       "name": "Text",
       "description": "The copyright or company line.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-footer__text"
     },
     {
       "name": "Links",
       "description": "A labelled navigation list of secondary links.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-footer__links"
     }
   ],
   "options": [

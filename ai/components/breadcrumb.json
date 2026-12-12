@@ -31,20 +31,24 @@
   "anatomy": [
     {
       "name": "Links",
-      "description": "Each level above the current page."
+      "description": "Each level above the current page.",
+      "selector": ".ds-breadcrumb__link"
     },
     {
       "name": "Separator",
-      "description": "Chevron; flips in RTL; hidden from screen readers."
+      "description": "Chevron; flips in RTL; hidden from screen readers.",
+      "selector": ".ds-breadcrumb__separator"
     },
     {
       "name": "“…” button",
       "description": "Expands collapsed levels.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-breadcrumb__more"
     },
     {
       "name": "Current page",
-      "description": "Last; not a link; aria-current=\"page\"."
+      "description": "Last; not a link; aria-current=\"page\".",
+      "selector": ".ds-breadcrumb__current"
     }
   ],
   "options": [

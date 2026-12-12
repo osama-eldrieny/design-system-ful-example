@@ -24,9 +24,13 @@ export default defineMeta({
     { text: 'For content most people need.', alternative: 'Show it directly' },
   ],
   anatomy: [
-    { name: 'Heading button', description: 'A real heading containing the toggle button.' },
-    { name: 'Chevron', description: 'Flips when open.' },
-    { name: 'Content', description: 'Shown when open.' },
+    {
+      name: 'Heading button',
+      selector: '.ds-accordion__trigger',
+      description: 'A real heading containing the toggle button.',
+    },
+    { name: 'Chevron', selector: '.ds-accordion__icon', description: 'Flips when open.' },
+    { name: 'Content', selector: '.ds-accordion__body', description: 'Shown when open.' },
   ],
   options: [
     {

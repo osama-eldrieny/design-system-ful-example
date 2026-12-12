@@ -36,20 +36,24 @@
   "anatomy": [
     {
       "name": "Header",
-      "description": "The month name and previous / next buttons."
+      "description": "The month name and previous / next buttons.",
+      "selector": ".ds-event-calendar__header"
     },
     {
       "name": "Weekdays",
-      "description": "Short day names across the top."
+      "description": "Short day names across the top.",
+      "selector": ".ds-event-calendar__row--head"
     },
     {
       "name": "Day",
-      "description": "A button with the date; shows today and the selected day."
+      "description": "A button with the date; shows today and the selected day.",
+      "selector": ".ds-event-calendar__row:nth-child(2) .ds-event-calendar__cell:first-child .ds-event-calendar__day"
     },
     {
       "name": "Event chip",
       "description": "An event on its day, coloured by tone.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-event-calendar__event"
     },
     {
       "name": "Agenda",

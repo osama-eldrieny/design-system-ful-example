@@ -28,19 +28,23 @@
   "anatomy": [
     {
       "name": "Panel",
-      "description": "A Card, named by its heading."
+      "description": "A Card, named by its heading.",
+      "selector": ".ds-apps-notifications"
     },
     {
       "name": "Heading",
-      "description": "Says what the switches control."
+      "description": "Says what the switches control.",
+      "selector": ".ds-card__title"
     },
     {
       "name": "App row",
-      "description": "Icon and name; the name labels the switch."
+      "description": "Icon and name; the name labels the switch.",
+      "selector": ".ds-apps-notifications__app"
     },
     {
       "name": "Switch",
-      "description": "On or off for that app."
+      "description": "On or off for that app.",
+      "selector": ".ds-switch__track"
     }
   ],
   "options": [

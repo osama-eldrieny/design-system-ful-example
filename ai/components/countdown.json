@@ -32,7 +32,8 @@
   "anatomy": [
     {
       "name": "Units",
-      "description": "Days, hours, minutes and seconds, each a number over its name."
+      "description": "Days, hours, minutes and seconds, each a number over its name.",
+      "selector": ".ds-countdown__units"
     },
     {
       "name": "Ended message",

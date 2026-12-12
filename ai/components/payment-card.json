@@ -28,19 +28,23 @@
   "anatomy": [
     {
       "name": "Brand",
-      "description": "The card network or issuer name."
+      "description": "The card network or issuer name.",
+      "selector": ".ds-payment-card__brand"
     },
     {
       "name": "Chip and contactless",
-      "description": "Decorative card features."
+      "description": "Decorative card features.",
+      "selector": ".ds-payment-card__chip"
     },
     {
       "name": "Number",
-      "description": "The last four digits only."
+      "description": "The last four digits only.",
+      "selector": ".ds-payment-card__number"
     },
     {
       "name": "Holder and expiry",
-      "description": "The name on the card and its expiry."
+      "description": "The name on the card and its expiry.",
+      "selector": ".ds-payment-card__holder"
     }
   ],
   "options": [

@@ -22,12 +22,31 @@ export default defineMeta({
   anatomy: [
     {
       name: 'Container',
+      selector: '.ds-alert',
       description: 'Background and border in the variant’s color; warning uses a dashed border.',
     },
-    { name: 'Icon', description: 'Reinforces the variant; hidden from screen readers.' },
-    { name: 'Title', description: 'The message in one short sentence.' },
-    { name: 'Description', description: 'Optional detail or next step.', optional: true },
-    { name: 'Dismiss button', description: 'Optional; removes the alert.', optional: true },
+    {
+      name: 'Icon',
+      selector: '.ds-alert__icon',
+      description: 'Reinforces the variant; hidden from screen readers.',
+    },
+    {
+      name: 'Title',
+      selector: '.ds-alert__title',
+      description: 'The message in one short sentence.',
+    },
+    {
+      name: 'Description',
+      selector: '.ds-alert__description',
+      description: 'Optional detail or next step.',
+      optional: true,
+    },
+    {
+      name: 'Dismiss button',
+      selector: '.ds-alert__dismiss',
+      description: 'Optional; removes the alert.',
+      optional: true,
+    },
   ],
   options: [
     {

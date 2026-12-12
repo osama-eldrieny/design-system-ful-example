@@ -26,11 +26,21 @@ export default defineMeta({
     },
   ],
   anatomy: [
-    { name: 'Box', description: 'Ticked, empty or showing a dash (indeterminate).' },
-    { name: 'Label', description: 'Clicking it toggles the box.' },
-    { name: 'Description', description: 'Extra detail.', optional: true },
+    {
+      name: 'Box',
+      selector: '.ds-checkbox__box',
+      description: 'Ticked, empty or showing a dash (indeterminate).',
+    },
+    { name: 'Label', selector: '.ds-checkbox__label', description: 'Clicking it toggles the box.' },
+    {
+      name: 'Description',
+      selector: '.ds-checkbox__description',
+      description: 'Extra detail.',
+      optional: true,
+    },
     {
       name: 'Error',
+      selector: '.ds-checkbox__error',
       description: 'For a single checkbox; groups show one error for all.',
       optional: true,
     },

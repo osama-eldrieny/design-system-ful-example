@@ -40,25 +40,30 @@
   "anatomy": [
     {
       "name": "Card",
-      "description": "The whole card is the radio button; its border shows the state."
+      "description": "The whole card is the radio button; its border shows the state.",
+      "selector": ".ds-choose-card"
     },
     {
       "name": "Indicator",
-      "description": "Radio circle, filled when selected."
+      "description": "Radio circle, filled when selected.",
+      "selector": ".ds-choose-card__indicator"
     },
     {
       "name": "Title",
-      "description": "Option name; names the radio."
+      "description": "Option name; names the radio.",
+      "selector": ".ds-choose-card__title"
     },
     {
       "name": "Description",
       "description": "What the option includes.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-choose-card__description"
     },
     {
       "name": "Price",
       "description": "Price or other key figure, at the end.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-choose-card__price"
     }
   ],
   "options": [

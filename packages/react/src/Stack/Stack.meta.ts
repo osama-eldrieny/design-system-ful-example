@@ -14,7 +14,13 @@ export default defineMeta({
     { text: 'For rows.', alternative: 'Inline' },
     { text: 'For columns of cards.', alternative: 'Grid' },
   ],
-  anatomy: [{ name: 'Children', description: 'Stacked top to bottom.' }],
+  anatomy: [
+    {
+      name: 'Children',
+      selector: '.ds-stack > :first-child',
+      description: 'Stacked top to bottom.',
+    },
+  ],
   options: [
     {
       prop: 'gap',

@@ -15,8 +15,13 @@ export default defineMeta({
     { text: 'For buttons people click.', alternative: 'Button' },
   ],
   anatomy: [
-    { name: 'Key', description: 'A key cap.' },
-    { name: 'Plus', description: 'Joins keys of a combination.', optional: true },
+    { name: 'Key', selector: '.ds-kbd__key', description: 'A key cap.' },
+    {
+      name: 'Plus',
+      selector: '.ds-kbd__plus',
+      description: 'Joins keys of a combination.',
+      optional: true,
+    },
   ],
   options: [
     {

@@ -6,6 +6,7 @@ import {
   CardTitle,
   CardDescription,
   CardFooter,
+  CardHeader,
   Button,
 } from '@ds/react';
 import * as CardStories from '../../../../packages/react/src/Card/Card.stories';
@@ -21,20 +22,13 @@ import { ComponentPage } from '../blocks';
   stories={CardStories}
   components={[Card, CardMedia, CardTitle]}
   anatomy={{
-    targets: [
-      { selector: '.ds-card', at: 'start' },
-      '.ds-card__media',
-      '.ds-card__title',
-      '.ds-card__description',
-      '.ds-card__footer',
-    ],
     example: (
-      <Card style={{ inlineSize: 280 }}>
+      <Card ribbon="New" style={{ inlineSize: 280 }}>
         <CardMedia alt="" />
-        <CardBody>
-          <CardTitle>Design tokens in practice</CardTitle>
-          <CardDescription>How one CSS file themes three brands.</CardDescription>
-        </CardBody>
+        <CardHeader
+          title="Design tokens in practice"
+          description="How one CSS file themes three brands."
+        />
         <CardFooter>
           <Button size="small">Read</Button>
         </CardFooter>

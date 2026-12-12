@@ -1,5 +1,6 @@
 import { Meta } from '@storybook/addon-docs/blocks';
-import { Calendar, DatePicker, DateRangePicker } from '@ds/react';
+import { CalendarDays } from 'lucide-react';
+import { Button, Calendar, DatePicker, DateRangePicker } from '@ds/react';
 import * as Stories from '../../../../packages/react/src/DatePicker/DatePicker.stories';
 import meta from '../../../../packages/react/src/DatePicker/DatePicker.meta';
 import { ComponentPage } from '../blocks';
@@ -13,8 +14,48 @@ import { ComponentPage } from '../blocks';
   stories={Stories}
   components={[DatePicker, DateRangePicker, Calendar]}
   anatomy={{
-    targets: ['.ds-calendar__header', '.ds-calendar__grid'],
-    example: <Calendar />,
+    example: (
+      // A static copy: the live panel opens in a popover, away from this diagram.
+      <div style={{ display: 'grid', gap: 8, justifyItems: 'start' }} inert>
+        <Button
+          variant="secondary"
+          appearance="outline"
+          iconStart={<CalendarDays aria-hidden="true" />}
+        >
+          Oct 8 – Oct 14, 2026
+        </Button>
+        <div className="ds-popover ds-date-picker__panel">
+          <div className="ds-date-picker">
+            <ul className="ds-date-picker__presets" aria-label="Presets">
+              <li>
+                <button type="button" className="ds-date-picker__preset">
+                  Last 7 days
+                </button>
+              </li>
+              <li>
+                <button type="button" className="ds-date-picker__preset">
+                  This month
+                </button>
+              </li>
+            </ul>
+            <div className="ds-date-picker__main">
+              <Calendar
+                mode="range"
+                defaultMonth={new Date(2026, 9, 1)}
+                range={{ start: new Date(2026, 9, 8), end: new Date(2026, 9, 14) }}
+              />
+              <div className="ds-date-picker__footer">
+                <span className="ds-date-picker__summary">Oct 8 – Oct 14</span>
+                <Button size="small" variant="secondary" appearance="outline">
+                  Cancel
+                </Button>
+                <Button size="small">Apply</Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    ),
   }}
   optionStories={{ mode: 'Calendars', months: 'Range', size: 'TriggerSizes' }}
   behaviorStory="RightToLeft"

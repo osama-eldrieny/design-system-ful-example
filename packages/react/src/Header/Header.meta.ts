@@ -18,11 +18,17 @@ export default defineMeta({
   anatomy: [
     {
       name: 'Avatar',
+      selector: '.ds-avatar',
       description: 'Extra-large Avatar; decorative, since the name is next to it.',
     },
-    { name: 'Name', description: 'The person’s name.' },
-    { name: 'Job title', description: 'Their role.', optional: true },
-    { name: 'Heading', description: 'The page heading (h1 by default).', optional: true },
+    { name: 'Name', selector: '.ds-header__name', description: 'The person’s name.' },
+    { name: 'Job title', selector: '.ds-header__role', description: 'Their role.', optional: true },
+    {
+      name: 'Heading',
+      selector: '.ds-header__title',
+      description: 'The page heading (h1 by default).',
+      optional: true,
+    },
   ],
   options: [
     {

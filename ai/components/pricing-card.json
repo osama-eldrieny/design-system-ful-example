@@ -28,29 +28,35 @@
   "anatomy": [
     {
       "name": "Name",
-      "description": "The plan name."
+      "description": "The plan name.",
+      "selector": ".ds-pricing-card--featured .ds-card__title"
     },
     {
       "name": "Badge",
       "description": "A label such as \"Most popular\".",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-pricing-card--featured .ds-card__actions"
     },
     {
       "name": "Price",
-      "description": "The amount and billing period."
+      "description": "The amount and billing period.",
+      "selector": ".ds-pricing-card--featured .ds-pricing-card__price"
     },
     {
       "name": "Description",
       "description": "Who the plan is for.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-pricing-card--featured .ds-pricing-card__description"
     },
     {
       "name": "Features",
-      "description": "What is included, one per line."
+      "description": "What is included, one per line.",
+      "selector": ".ds-pricing-card--featured .ds-pricing-card__features"
     },
     {
       "name": "Action",
-      "description": "The call to action, usually a Button."
+      "description": "The call to action, usually a Button.",
+      "selector": ".ds-pricing-card--featured .ds-card__footer .ds-button"
     }
   ],
   "options": [

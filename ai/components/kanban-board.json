@@ -40,21 +40,25 @@
   "anatomy": [
     {
       "name": "Column",
-      "description": "One stage, with its title and count."
+      "description": "One stage, with its title and count.",
+      "selector": ".ds-kanban-board__column"
     },
     {
       "name": "Card",
-      "description": "One task: title, detail, metadata and actions."
+      "description": "One task: title, detail, metadata and actions.",
+      "selector": ".ds-kanban-board__card"
     },
     {
       "name": "Metadata",
       "description": "Tags, dates and counts under the detail.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-kanban-board__card-meta"
     },
     {
       "name": "Actions",
       "description": "Controls on the card, e.g. a move menu.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-kanban-board__column:last-child .ds-kanban-board__card-head .ds-button"
     }
   ],
   "options": [

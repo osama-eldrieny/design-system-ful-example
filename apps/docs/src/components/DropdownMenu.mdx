@@ -32,30 +32,28 @@ import { ComponentPage } from '../blocks';
     DropdownMenuSubTrigger,
   ]}
   anatomy={{
-    targets: [
-      '.ds-button',
-      '.ds-menu',
-      '.ds-menu__group-label',
-      '.ds-menu__item',
-      '.ds-menu__separator',
-    ],
     example: (
-      <div style={{ minBlockSize: 220, minInlineSize: 280 }}>
-        <DropdownMenu defaultOpen modal={false}>
-          <DropdownMenuTrigger asChild>
-            <Button appearance="outline" variant="secondary">
-              Options
-            </Button>
-          </DropdownMenuTrigger>
-          <DropdownMenuContent align="start" side="right" sideOffset={40}>
-            <DropdownMenuLabel>File</DropdownMenuLabel>
-            <DropdownMenuItem icon={<Pencil />}>Rename</DropdownMenuItem>
-            <DropdownMenuSeparator />
-            <DropdownMenuItem icon={<Trash2 />} variant="danger">
-              Delete
-            </DropdownMenuItem>
-          </DropdownMenuContent>
-        </DropdownMenu>
+      // A static copy: the live menu renders in a portal, away from this diagram.
+      <div style={{ display: 'grid', gap: 8, justifyItems: 'start' }} inert>
+        <Button appearance="outline" variant="secondary">
+          Options
+        </Button>
+        <div className="ds-menu" style={{ minInlineSize: 200 }}>
+          <div className="ds-menu__group-label">File</div>
+          <div className="ds-menu__item">
+            <span className="ds-menu__icon">
+              <Pencil aria-hidden="true" />
+            </span>
+            <span className="ds-menu__label">Rename</span>
+          </div>
+          <div className="ds-menu__separator" />
+          <div className="ds-menu__item ds-menu__item--danger">
+            <span className="ds-menu__icon">
+              <Trash2 aria-hidden="true" />
+            </span>
+            <span className="ds-menu__label">Delete</span>
+          </div>
+        </div>
       </div>
     ),
   }}

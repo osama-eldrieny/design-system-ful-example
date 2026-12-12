@@ -1,5 +1,6 @@
 import {
   forwardRef,
+  useId,
   type ComponentPropsWithoutRef,
   type HTMLAttributes,
   type ReactNode,
@@ -33,6 +34,11 @@ export interface DrawerContentProps extends Omit<
   size?: 'small' | 'medium' | 'large';
   /** Accessible name of the close button. Default "Close". */
   closeLabel?: string;
+  /**
+   * Draws the drawer in place instead of sliding over the page, with no scrim or focus trap.
+   * Use it for previews, docs and static mockups; real drawers should open as a modal.
+   */
+  inline?: boolean;
 }
 
 export const DrawerContent = forwardRef<HTMLDivElement, DrawerContentProps>(
@@ -43,6 +49,7 @@ export const DrawerContent = forwardRef<HTMLDivElement, DrawerContentProps>(
       side = 'end',
       size = 'medium',
       closeLabel = 'Close',
+      inline = false,
       className,
       children,
       ...props
@@ -50,6 +57,36 @@ export const DrawerContent = forwardRef<HTMLDivElement, DrawerContentProps>(
     ref,
   ) => {
     const themeAttrs = usePortalThemeAttributes();
+    const titleId = useId();
+    if (inline)
+      return (
+        <div
+          ref={ref}
+          role="dialog"
+          aria-labelledby={titleId}
+          className={[
+            'ds-drawer',
+            'ds-drawer--inline',
+            `ds-drawer--${side}`,
+            size !== 'medium' && `ds-drawer--${size}`,
+            className,
+          ]
+            .filter(Boolean)
+            .join(' ')}
+          {...themeAttrs}
+        >
+          <div className="ds-drawer__header">
+            <h2 id={titleId} className="ds-drawer__title">
+              {title}
+            </h2>
+            <span className="ds-drawer__close" aria-hidden="true">
+              <X aria-hidden="true" />
+            </span>
+          </div>
+          {description && <p className="ds-drawer__description">{description}</p>}
+          <div className="ds-drawer__body">{children}</div>
+        </div>
+      );
     return (
       <Dialog.Portal>
         <Dialog.Overlay className="ds-drawer__scrim" {...themeAttrs} />

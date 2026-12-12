@@ -19,13 +19,28 @@ export default defineMeta({
     { text: 'For secondary links such as Privacy.', alternative: 'Footer' },
   ],
   anatomy: [
-    { name: 'Bar', description: 'The navigation landmark; surface follows the section tokens.' },
-    { name: 'Logo', description: 'Usually a Logo linking home.', optional: true },
+    {
+      name: 'Bar',
+      selector: '.ds-navbar',
+      description: 'The navigation landmark; surface follows the section tokens.',
+    },
+    {
+      name: 'Logo',
+      selector: '.ds-navbar__logo',
+      description: 'Usually a Logo linking home.',
+      optional: true,
+    },
     {
       name: 'Items',
+      selector: '.ds-navbar__item[aria-current]',
       description: 'Links to the main sections; the current one is highlighted and underlined.',
     },
-    { name: 'Actions', description: 'Search, buttons or an avatar at the end.', optional: true },
+    {
+      name: 'Actions',
+      selector: '.ds-navbar__actions',
+      description: 'Search, buttons or an avatar at the end.',
+      optional: true,
+    },
   ],
   options: [
     {

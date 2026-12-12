@@ -35,11 +35,13 @@
   "anatomy": [
     {
       "name": "Trigger",
-      "description": "A link."
+      "description": "A link.",
+      "selector": ".ds-link"
     },
     {
       "name": "Card",
-      "description": "The preview."
+      "description": "The preview.",
+      "selector": ".ds-hover-card"
     }
   ],
   "options": [

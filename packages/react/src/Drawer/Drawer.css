@@ -71,6 +71,15 @@
   animation-name: ds-drawer-from-bottom;
 }
 
+.ds-drawer--inline,
+.ds-drawer--inline:dir(rtl) {
+  position: relative;
+  inset: auto;
+  translate: none;
+  animation: none;
+  max-inline-size: 100%;
+}
+
 .ds-drawer__header {
   display: flex;
   align-items: flex-start;

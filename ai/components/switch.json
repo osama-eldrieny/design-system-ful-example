@@ -32,20 +32,24 @@
   "anatomy": [
     {
       "name": "Track",
-      "description": "The pill-shaped control; its color shows on (brand) or off (neutral)."
+      "description": "The pill-shaped control; its color shows on (brand) or off (neutral).",
+      "selector": ".ds-switch__track"
     },
     {
       "name": "Thumb",
-      "description": "Slides to the end when on, to the start when off."
+      "description": "Slides to the end when on, to the start when off.",
+      "selector": ".ds-switch__thumb"
     },
     {
       "name": "Label",
-      "description": "Says what the switch controls; clicking it toggles the switch."
+      "description": "Says what the switch controls; clicking it toggles the switch.",
+      "selector": ".ds-switch__label"
     },
     {
       "name": "Description",
       "description": "Optional detail under the label.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-switch__description"
     }
   ],
   "options": [

@@ -25,18 +25,34 @@ export default defineMeta({
     { text: 'For persistent status.', alternative: 'Alert or Badge' },
   ],
   anatomy: [
-    { name: 'Accent', description: 'Tone color on the leading edge.' },
-    { name: 'Icon', description: 'Matches the tone.' },
-    { name: 'Title', description: 'The message.' },
-    { name: 'Description', description: 'Extra detail.', optional: true },
-    { name: 'Action', description: 'One action, e.g. Undo.', optional: true },
+    { name: 'Accent', selector: '.ds-toast', description: 'Tone color on the leading edge.' },
+    { name: 'Icon', selector: '.ds-toast__icon', description: 'Matches the tone.' },
+    { name: 'Title', selector: '.ds-toast__title', description: 'The message.' },
+    {
+      name: 'Description',
+      selector: '.ds-toast__description',
+      description: 'Extra detail.',
+      optional: true,
+    },
+    {
+      name: 'Action',
+      selector: '.ds-toast__action',
+      description: 'One action, e.g. Undo.',
+      optional: true,
+    },
     {
       name: 'Avatar',
+      selector: '.ds-toast__avatar',
       description: 'A person in place of the icon, for messages from someone.',
       optional: true,
     },
-    { name: 'Image', description: 'A thumbnail after the text, e.g. an upload.', optional: true },
-    { name: 'Close', description: 'Dismisses it.' },
+    {
+      name: 'Image',
+      selector: '.ds-toast__image',
+      description: 'A thumbnail after the text, e.g. an upload.',
+      optional: true,
+    },
+    { name: 'Close', selector: '.ds-toast__close', description: 'Dismisses it.' },
   ],
   options: [
     {

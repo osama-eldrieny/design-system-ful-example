@@ -33,20 +33,24 @@
     {
       "name": "Icon",
       "description": "A tile with an icon that hints at the offer.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-inline-cta__icon"
     },
     {
       "name": "Title",
-      "description": "The offer in a few words; a real heading."
+      "description": "The offer in a few words; a real heading.",
+      "selector": ".ds-inline-cta__title"
     },
     {
       "name": "Description",
       "description": "One or two sentences on the benefit.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-inline-cta__description"
     },
     {
       "name": "Actions",
-      "description": "One primary and at most one secondary action."
+      "description": "One primary and at most one secondary action.",
+      "selector": ".ds-inline-cta__actions"
     }
   ],
   "options": [

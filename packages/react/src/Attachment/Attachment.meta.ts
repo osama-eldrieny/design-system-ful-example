@@ -18,11 +18,34 @@ export default defineMeta({
     { text: 'For a list of many files with columns.', alternative: 'Table' },
   ],
   anatomy: [
-    { name: 'Icon', description: 'A tile showing the file type.' },
-    { name: 'Name', description: 'The file name; a download link when href is set.' },
-    { name: 'Detail', description: 'Size or source, e.g. "2.4 MB" or "Google Drive".', optional: true },
-    { name: 'Actions', description: 'Other controls, e.g. preview.', optional: true },
-    { name: 'Remove', description: 'Removes the file before it is sent.', optional: true },
+    {
+      name: 'Icon',
+      selector: '.ds-attachment__icon',
+      description: 'A tile showing the file type.',
+    },
+    {
+      name: 'Name',
+      selector: '.ds-attachment__name',
+      description: 'The file name; a download link when href is set.',
+    },
+    {
+      name: 'Detail',
+      selector: '.ds-attachment__detail',
+      description: 'Size or source, e.g. "2.4 MB" or "Google Drive".',
+      optional: true,
+    },
+    {
+      name: 'Actions',
+      selector: '.ds-attachment__actions',
+      description: 'Other controls, e.g. preview.',
+      optional: true,
+    },
+    {
+      name: 'Remove',
+      selector: '.ds-attachment__actions .ds-button',
+      description: 'Removes the file before it is sent.',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -36,13 +59,30 @@ export default defineMeta({
   ],
   states: [
     { name: 'Default', meaning: 'Shows the file.', trigger: '—' },
-    { name: 'Hover', meaning: 'The name is underlined when it is a link.', trigger: ':hover on the link.' },
-    { name: 'Focus', meaning: 'Shows keyboard focus on the link or a control.', trigger: ':focus-visible.' },
+    {
+      name: 'Hover',
+      meaning: 'The name is underlined when it is a link.',
+      trigger: ':hover on the link.',
+    },
+    {
+      name: 'Focus',
+      meaning: 'Shows keyboard focus on the link or a control.',
+      trigger: ':focus-visible.',
+    },
   ],
   behavior: [
-    { topic: 'Download', text: 'With href the name downloads the file; the browser decides where it goes.' },
-    { topic: 'Removing', text: 'onRemove is called when the close button is pressed; remove the item in your handler.' },
-    { topic: 'Long names', text: 'Long names are cut with an ellipsis; the full name stays in the link.' },
+    {
+      topic: 'Download',
+      text: 'With href the name downloads the file; the browser decides where it goes.',
+    },
+    {
+      topic: 'Removing',
+      text: 'onRemove is called when the close button is pressed; remove the item in your handler.',
+    },
+    {
+      topic: 'Long names',
+      text: 'Long names are cut with an ellipsis; the full name stays in the link.',
+    },
   ],
   content: [
     'Show the file name as it is saved, e.g. "Q3-report.pdf".',
@@ -71,12 +111,23 @@ export default defineMeta({
       { keys: 'Tab', action: 'Moves to the name link and then the actions and remove button.' },
       { keys: 'Enter', action: 'Downloads the file from the link.' },
     ],
-    aria: [{ attribute: 'aria-label', when: 'On the remove button, from removeLabel or "Remove {name}".' }],
+    aria: [
+      {
+        attribute: 'aria-label',
+        when: 'On the remove button, from removeLabel or "Remove {name}".',
+      },
+    ],
     focus: 'The link and each button show a focus ring.',
     wcag: [
-      { criterion: '2.4.4 Link Purpose', how: 'The link text is the file name, which says where it goes.' },
+      {
+        criterion: '2.4.4 Link Purpose',
+        how: 'The link text is the file name, which says where it goes.',
+      },
       { criterion: '2.1.1 Keyboard', how: 'Link, actions and remove are all keyboard reachable.' },
-      { criterion: '1.4.3 Contrast', how: 'Name and detail pass AA on every background in every theme.' },
+      {
+        criterion: '1.4.3 Contrast',
+        how: 'Name and detail pass AA on every background in every theme.',
+      },
     ],
     notes: ['The file icon is decorative; the name carries the meaning.'],
   },

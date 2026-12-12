@@ -21,9 +21,18 @@ export default defineMeta({
     { text: 'For a background loop with no controls.', alternative: 'Image' },
   ],
   anatomy: [
-    { name: 'Frame', description: 'The shape that holds the video at a set aspect ratio.' },
+    {
+      name: 'Frame',
+      selector: '.ds-video-player',
+      description: 'The shape that holds the video at a set aspect ratio.',
+    },
     { name: 'Video', description: 'The native player with its own controls.' },
-    { name: 'Placeholder', description: 'A frame with a play button, when there is no source yet.', optional: true },
+    {
+      name: 'Placeholder',
+      selector: '.ds-video-player__placeholder',
+      description: 'A frame with a play button, when there is no source yet.',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -43,7 +52,10 @@ export default defineMeta({
   behavior: [
     { topic: 'Controls', text: 'The browser provides play, pause, seek, volume and fullscreen.' },
     { topic: 'Poster', text: 'The poster image shows before the video plays.' },
-    { topic: 'Placeholder', text: 'The play button calls onPlay; play the real video once it has a source.' },
+    {
+      topic: 'Placeholder',
+      text: 'The play button calls onPlay; play the real video once it has a source.',
+    },
   ],
   content: [
     'Name the video by what it shows, e.g. "Product tour".',
@@ -73,13 +85,26 @@ export default defineMeta({
       { keys: 'Space / K', action: 'Plays or pauses the video.' },
       { keys: 'Left / Right', action: 'Seeks back or forward.' },
     ],
-    aria: [{ attribute: 'aria-label', when: 'On the video, from label; on the placeholder, "{label}, video placeholder".' }],
+    aria: [
+      {
+        attribute: 'aria-label',
+        when: 'On the video, from label; on the placeholder, "{label}, video placeholder".',
+      },
+    ],
     focus: 'The native controls and the play button show focus.',
     wcag: [
-      { criterion: '1.2.2 Captions (Prerecorded)', how: 'Provide captions when the video has speech.' },
-      { criterion: '2.2.2 Pause, Stop, Hide', how: 'Native controls let people pause; autoplay is not used.' },
+      {
+        criterion: '1.2.2 Captions (Prerecorded)',
+        how: 'Provide captions when the video has speech.',
+      },
+      {
+        criterion: '2.2.2 Pause, Stop, Hide',
+        how: 'Native controls let people pause; autoplay is not used.',
+      },
     ],
-    notes: ['Captions and audio description are the publisher’s responsibility; the component passes them through as tracks.'],
+    notes: [
+      'Captions and audio description are the publisher’s responsibility; the component passes them through as tracks.',
+    ],
   },
   examples: [
     {

@@ -20,8 +20,16 @@ export default defineMeta({
     { text: 'For a small inline status.', alternative: 'Badge with withDot' },
   ],
   anatomy: [
-    { name: 'Container', description: 'Circle or rounded square, tinted, filled or outlined.' },
-    { name: 'Icon', description: 'Any icon; sized by the size option.' },
+    {
+      name: 'Container',
+      selector: '.ds-featured-icon',
+      description: 'Circle or rounded square, tinted, filled or outlined.',
+    },
+    {
+      name: 'Icon',
+      selector: '.ds-featured-icon > svg',
+      description: 'Any icon; sized by the size option.',
+    },
     {
       name: 'Rings',
       description: 'Outline appearance only: two faint concentric rings.',

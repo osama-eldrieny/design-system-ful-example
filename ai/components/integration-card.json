@@ -28,28 +28,34 @@
   "anatomy": [
     {
       "name": "Icon",
-      "description": "The app’s logo or an icon."
+      "description": "The app’s logo or an icon.",
+      "selector": ".ds-integration-card__icon"
     },
     {
       "name": "Name",
-      "description": "The app name."
+      "description": "The app name.",
+      "selector": ".ds-card__title"
     },
     {
       "name": "Status",
-      "description": "Connected or not connected."
+      "description": "Connected or not connected.",
+      "selector": ".ds-integration-card__state"
     },
     {
       "name": "Switch",
-      "description": "Connects or disconnects the app."
+      "description": "Connects or disconnects the app.",
+      "selector": ".ds-switch__track"
     },
     {
       "name": "Description",
-      "description": "What connecting it does."
+      "description": "What connecting it does.",
+      "selector": ".ds-card__description"
     },
     {
       "name": "Actions",
       "description": "Further actions, e.g. Configure.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-card__footer"
     }
   ],
   "options": [

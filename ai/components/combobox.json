@@ -29,20 +29,24 @@
   "anatomy": [
     {
       "name": "Label",
-      "description": "From FormField."
+      "description": "From FormField.",
+      "selector": ".ds-form-field__label"
     },
     {
       "name": "Chips",
       "description": "Selected options in multiple mode, each removable.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-combobox__chip"
     },
     {
       "name": "Input",
-      "description": "Type to filter."
+      "description": "Type to filter.",
+      "selector": ".ds-combobox__input"
     },
     {
       "name": "Toggle",
-      "description": "Opens the full list."
+      "description": "Opens the full list.",
+      "selector": ".ds-combobox__toggle"
     },
     {
       "name": "List",

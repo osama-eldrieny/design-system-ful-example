@@ -33,11 +33,13 @@
   "anatomy": [
     {
       "name": "Container",
-      "description": "Circle or rounded square, tinted, filled or outlined."
+      "description": "Circle or rounded square, tinted, filled or outlined.",
+      "selector": ".ds-featured-icon"
     },
     {
       "name": "Icon",
-      "description": "Any icon; sized by the size option."
+      "description": "Any icon; sized by the size option.",
+      "selector": ".ds-featured-icon > svg"
     },
     {
       "name": "Rings",

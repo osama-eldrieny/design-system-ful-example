@@ -1,6 +1,6 @@
 import { Meta } from '@storybook/addon-docs/blocks';
-import { MetricCard } from '@ds/react';
-import { DollarSign } from 'lucide-react';
+import { IconButton, Link, MetricCard, Sparkline } from '@ds/react';
+import { DollarSign, MoreVertical } from 'lucide-react';
 import * as Stories from '../../../../packages/react/src/MetricCard/MetricCard.stories';
 import meta from '../../../../packages/react/src/MetricCard/MetricCard.meta';
 import { ComponentPage } from '../blocks';
@@ -14,22 +14,22 @@ import { ComponentPage } from '../blocks';
   stories={Stories}
   components={[MetricCard]}
   anatomy={{
-    targets: [
-      '.ds-featured-icon',
-      '.ds-metric-card__label',
-      '.ds-metric-card__value',
-      '.ds-badge',
-      '.ds-metric-card__comparison',
-    ],
     example: (
-      <MetricCard
-        icon={<DollarSign />}
-        label="Total revenue"
-        value="$124,567"
-        change="12%"
-        trend="up"
-        comparison="vs last month"
-      />
+      <div style={{ inlineSize: 340 }}>
+        <MetricCard
+          icon={<DollarSign />}
+          label="Total revenue"
+          value="$124,567"
+          change="12%"
+          trend="up"
+          comparison="vs last month"
+          actions={
+            <IconButton icon={<MoreVertical />} label="Options" appearance="ghost" size="small" />
+          }
+          chart={<Sparkline data={[3, 5, 4, 7, 6, 9, 8]} label="Revenue, last 7 days" />}
+          footer={<Link href="#">View report</Link>}
+        />
+      </div>
     ),
   }}
   optionStories={{

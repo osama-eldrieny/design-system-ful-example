@@ -24,14 +24,25 @@ export default defineMeta({
   anatomy: [
     {
       name: 'Track',
+      selector: '.ds-switch__track',
       description: 'The pill-shaped control; its color shows on (brand) or off (neutral).',
     },
-    { name: 'Thumb', description: 'Slides to the end when on, to the start when off.' },
+    {
+      name: 'Thumb',
+      selector: '.ds-switch__thumb',
+      description: 'Slides to the end when on, to the start when off.',
+    },
     {
       name: 'Label',
+      selector: '.ds-switch__label',
       description: 'Says what the switch controls; clicking it toggles the switch.',
     },
-    { name: 'Description', description: 'Optional detail under the label.', optional: true },
+    {
+      name: 'Description',
+      selector: '.ds-switch__description',
+      description: 'Optional detail under the label.',
+      optional: true,
+    },
   ],
   options: [
     {

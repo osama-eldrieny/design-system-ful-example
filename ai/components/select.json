@@ -48,11 +48,13 @@
   "anatomy": [
     {
       "name": "Label",
-      "description": "From FormField; names the field."
+      "description": "From FormField; names the field.",
+      "selector": ".ds-form-field__label"
     },
     {
       "name": "Trigger",
-      "description": "Shows the chosen option or the placeholder, and a chevron."
+      "description": "Shows the chosen option or the placeholder, and a chevron.",
+      "selector": ".ds-select__trigger"
     },
     {
       "name": "List",

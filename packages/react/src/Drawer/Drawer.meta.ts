@@ -26,10 +26,14 @@ export default defineMeta({
   ],
   anatomy: [
     { name: 'Scrim', description: 'Dims the page.' },
-    { name: 'Panel', description: 'Slides from its side; the inner corners are rounded.' },
-    { name: 'Header', description: 'Title and close button.' },
-    { name: 'Body', description: 'Scrolls when long.' },
-    { name: 'Footer', description: 'Actions.', optional: true },
+    {
+      name: 'Panel',
+      selector: '.ds-drawer',
+      description: 'Slides from its side; the inner corners are rounded.',
+    },
+    { name: 'Header', selector: '.ds-drawer__header', description: 'Title and close button.' },
+    { name: 'Body', selector: '.ds-drawer__body', description: 'Scrolls when long.' },
+    { name: 'Footer', selector: '.ds-drawer__footer', description: 'Actions.', optional: true },
   ],
   options: [
     {

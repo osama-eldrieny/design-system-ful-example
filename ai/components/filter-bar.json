@@ -41,11 +41,13 @@
     {
       "name": "Search",
       "description": "A SearchField at the start of the bar.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-filter-bar__search"
     },
     {
       "name": "Trigger",
-      "description": "Opens a filter’s menu; shows how many values are chosen."
+      "description": "Opens a filter’s menu; shows how many values are chosen.",
+      "selector": ".ds-filter-bar__trigger"
     },
     {
       "name": "Menu",
@@ -54,12 +56,14 @@
     {
       "name": "End",
       "description": "A result count or sort menu at the end.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-filter-bar__end"
     },
     {
       "name": "Chips",
       "description": "One removable Tag per chosen value, then Clear all.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-filter-bar__chips"
     }
   ],
   "options": [

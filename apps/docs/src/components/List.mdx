@@ -1,6 +1,6 @@
 import { Meta } from '@storybook/addon-docs/blocks';
 import { FileText } from 'lucide-react';
-import { List, ListItem } from '@ds/react';
+import { Avatar, List, ListItem } from '@ds/react';
 import * as Stories from '../../../../packages/react/src/List/List.stories';
 import meta from '../../../../packages/react/src/List/List.meta';
 import { ComponentPage } from '../blocks';
@@ -14,10 +14,15 @@ import { ComponentPage } from '../blocks';
   stories={Stories}
   components={[List, ListItem]}
   anatomy={{
-    targets: ['.ds-list__icon', '.ds-list__title', '.ds-list__description', '.ds-list__meta'],
     example: (
       <List style={{ inlineSize: 320 }}>
-        <ListItem icon={<FileText />} title="Report.pdf" description="2.4 MB" meta="Today" />
+        <ListItem
+          start={<Avatar name="Olivia Rhye" size="small" />}
+          icon={<FileText />}
+          title="Report.pdf"
+          description="2.4 MB"
+          meta="Today"
+        />
       </List>
     ),
   }}

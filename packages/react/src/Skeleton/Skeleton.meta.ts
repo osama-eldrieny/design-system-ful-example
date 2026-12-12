@@ -15,9 +15,13 @@ export default defineMeta({
     { text: 'For measurable tasks.', alternative: 'Progress' },
   ],
   anatomy: [
-    { name: 'Text lines', description: 'The last line is shorter.' },
-    { name: 'Rect', description: 'Images and media.' },
-    { name: 'Circle', description: 'Avatars.' },
+    {
+      name: 'Text lines',
+      selector: '.ds-skeleton__line',
+      description: 'The last line is shorter.',
+    },
+    { name: 'Rect', selector: '.ds-skeleton--rect', description: 'Images and media.' },
+    { name: 'Circle', selector: '.ds-skeleton--circle', description: 'Avatars.' },
   ],
   options: [
     {

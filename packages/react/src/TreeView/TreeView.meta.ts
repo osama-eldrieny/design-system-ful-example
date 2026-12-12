@@ -8,7 +8,10 @@ export default defineMeta({
   since: '1.2.0',
   description:
     'A hierarchy of items, such as files in folders or pages in sections, that people expand, collapse and select. Follows the WAI-ARIA tree pattern.',
-  imports: [{ name: 'TreeView', from: '@ds/react' }, { name: 'TreeItem', from: '@ds/react' }],
+  imports: [
+    { name: 'TreeView', from: '@ds/react' },
+    { name: 'TreeItem', from: '@ds/react' },
+  ],
   whenToUse: [
     'To browse nested content more than two levels deep, e.g. a file explorer.',
     'To pick one item from a hierarchy, e.g. a folder to move a file into.',
@@ -19,10 +22,28 @@ export default defineMeta({
     { text: 'For a flat list of items.', alternative: 'List' },
   ],
   anatomy: [
-    { name: 'Row', description: 'One item: chevron, optional icon and label, indented by level.' },
-    { name: 'Chevron', description: 'Shows whether a branch is open; only on items with children.' },
-    { name: 'Icon', description: 'Identifies the kind of item, e.g. folder or file.', optional: true },
-    { name: 'Guide', description: 'Lines connecting children to their parent.', optional: true },
+    {
+      name: 'Row',
+      selector: '.ds-tree-view__row',
+      description: 'One item: chevron, optional icon and label, indented by level.',
+    },
+    {
+      name: 'Chevron',
+      selector: '.ds-tree-view__chevron',
+      description: 'Shows whether a branch is open; only on items with children.',
+    },
+    {
+      name: 'Icon',
+      selector: '.ds-tree-view__icon',
+      description: 'Identifies the kind of item, e.g. folder or file.',
+      optional: true,
+    },
+    {
+      name: 'Guide',
+      selector: '.ds-tree-view__group',
+      description: 'Lines connecting children to their parent.',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -43,7 +64,11 @@ export default defineMeta({
     },
   ],
   states: [
-    { name: 'Collapsed', meaning: 'A branch whose children are hidden.', trigger: 'Id not in expanded.' },
+    {
+      name: 'Collapsed',
+      meaning: 'A branch whose children are hidden.',
+      trigger: 'Id not in expanded.',
+    },
     { name: 'Expanded', meaning: 'A branch whose children show.', trigger: 'Id in expanded.' },
     { name: 'Hover', meaning: 'Highlights the row under the pointer.', trigger: ':hover.' },
     { name: 'Focus', meaning: 'Shows which row the keyboard is on.', trigger: ':focus-visible.' },
@@ -51,13 +76,19 @@ export default defineMeta({
     { name: 'Disabled', meaning: 'Cannot be selected.', trigger: 'disabled on the item.' },
   ],
   behavior: [
-    { topic: 'Clicking', text: 'Clicking a row selects it; clicking a branch also opens or closes it.' },
+    {
+      topic: 'Clicking',
+      text: 'Clicking a row selects it; clicking a branch also opens or closes it.',
+    },
     {
       topic: 'Controlled or not',
       text: 'Pass expanded / selected with their change handlers to control them, or the default props to let the tree manage them.',
     },
     { topic: 'One tab stop', text: 'The tree is a single tab stop; arrow keys move between rows.' },
-    { topic: 'Right-to-left', text: 'Indentation and chevrons flip, and Left / Right arrows swap meaning.' },
+    {
+      topic: 'Right-to-left',
+      text: 'Indentation and chevrons flip, and Left / Right arrows swap meaning.',
+    },
   ],
   content: [
     'Keep labels short; long labels are truncated with an ellipsis.',
@@ -99,9 +130,18 @@ export default defineMeta({
     ],
     focus: 'One row is focusable at a time (roving tabindex); a ring outlines the focused row.',
     wcag: [
-      { criterion: '1.3.1 Info and Relationships', how: 'Levels and nesting are exposed with tree roles and aria-level.' },
-      { criterion: '2.1.1 Keyboard', how: 'Every action works with the arrow keys, Enter and Space.' },
-      { criterion: '4.1.2 Name, Role, Value', how: 'Expanded and selected states are exposed on each row.' },
+      {
+        criterion: '1.3.1 Info and Relationships',
+        how: 'Levels and nesting are exposed with tree roles and aria-level.',
+      },
+      {
+        criterion: '2.1.1 Keyboard',
+        how: 'Every action works with the arrow keys, Enter and Space.',
+      },
+      {
+        criterion: '4.1.2 Name, Role, Value',
+        how: 'Expanded and selected states are exposed on each row.',
+      },
     ],
     notes: ['Selection is shown by background and weight, not color alone.'],
   },

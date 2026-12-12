@@ -25,11 +25,25 @@ export default defineMeta({
   anatomy: [
     {
       name: 'Group label',
+      selector: '.ds-radio-group__label',
       description: 'Names the choice, e.g. "Time period"; announced with the group.',
     },
-    { name: 'Control', description: 'Circle that fills with the brand accent when selected.' },
-    { name: 'Option label', description: 'Names the option; clicking it selects the option.' },
-    { name: 'Description', description: 'Optional detail under an option.', optional: true },
+    {
+      name: 'Control',
+      selector: '.ds-radio__control',
+      description: 'Circle that fills with the brand accent when selected.',
+    },
+    {
+      name: 'Option label',
+      selector: '.ds-radio__label',
+      description: 'Names the option; clicking it selects the option.',
+    },
+    {
+      name: 'Description',
+      selector: '.ds-radio__description',
+      description: 'Optional detail under an option.',
+      optional: true,
+    },
   ],
   options: [
     {

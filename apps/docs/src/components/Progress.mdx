@@ -13,12 +13,6 @@ import { ComponentPage } from '../blocks';
   stories={Stories}
   components={[Progress, ProgressCircle]}
   anatomy={{
-    targets: [
-      '.ds-progress__label',
-      '.ds-progress__value',
-      { selector: '.ds-progress__track', at: 'end' },
-      '.ds-progress__bar',
-    ],
     example: (
       <div style={{ inlineSize: 300 }}>
         <Progress label="Uploading report.pdf" value={45} showValue />

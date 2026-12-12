@@ -21,11 +21,34 @@ export default defineMeta({
     { text: 'For a one-off notice.', alternative: 'Toast' },
   ],
   anatomy: [
-    { name: 'Avatar', description: 'Who wrote the messages; once per group.', optional: true },
-    { name: 'Author', description: 'The name above someone else’s group of messages.' },
-    { name: 'Bubble', description: 'One message; the last in a group has a smaller corner pointing at the author.' },
-    { name: 'Meta', description: 'Time and delivery status under a message.', optional: true },
-    { name: 'Typing indicator', description: 'Three pulsing dots while someone writes.', optional: true },
+    {
+      name: 'Avatar',
+      selector: '.ds-message-thread__avatar',
+      description: 'Who wrote the messages; once per group.',
+      optional: true,
+    },
+    {
+      name: 'Author',
+      selector: '.ds-message-thread__author',
+      description: 'The name above someone else’s group of messages.',
+    },
+    {
+      name: 'Bubble',
+      selector: '.ds-message-thread__bubble',
+      description: 'One message; the last in a group has a smaller corner pointing at the author.',
+    },
+    {
+      name: 'Meta',
+      selector: '.ds-message-thread__meta',
+      description: 'Time and delivery status under a message.',
+      optional: true,
+    },
+    {
+      name: 'Typing indicator',
+      selector: '.ds-message-thread__typing',
+      description: 'Three pulsing dots while someone writes.',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -43,10 +66,19 @@ export default defineMeta({
     { name: 'Typing', meaning: 'Someone is writing a reply.', trigger: 'typing prop.' },
   ],
   behavior: [
-    { topic: 'Grouping', text: 'Consecutive messages from the same person share one avatar and name.' },
-    { topic: 'Live updates', text: 'The thread is a log region, so screen readers announce new messages politely.' },
+    {
+      topic: 'Grouping',
+      text: 'Consecutive messages from the same person share one avatar and name.',
+    },
+    {
+      topic: 'Live updates',
+      text: 'The thread is a log region, so screen readers announce new messages politely.',
+    },
     { topic: 'Long words', text: 'Long links and words wrap inside the bubble.' },
-    { topic: 'Right-to-left', text: 'Incoming messages sit on the right and outgoing on the left in Arabic.' },
+    {
+      topic: 'Right-to-left',
+      text: 'Incoming messages sit on the right and outgoing on the left in Arabic.',
+    },
   ],
   content: [
     'Show times in the reader’s own format, e.g. "9:41" or "Yesterday".',
@@ -79,9 +111,18 @@ export default defineMeta({
     ],
     focus: 'The thread itself takes no focus; interactive content inside messages does.',
     wcag: [
-      { criterion: '1.3.1 Info and Relationships', how: 'Authors are named in text, not shown only by side or color.' },
-      { criterion: '1.4.3 Contrast', how: 'Bubble text meets AA on both bubble colors in every theme.' },
-      { criterion: '4.1.3 Status Messages', how: 'New messages and typing are announced without moving focus.' },
+      {
+        criterion: '1.3.1 Info and Relationships',
+        how: 'Authors are named in text, not shown only by side or color.',
+      },
+      {
+        criterion: '1.4.3 Contrast',
+        how: 'Bubble text meets AA on both bubble colors in every theme.',
+      },
+      {
+        criterion: '4.1.3 Status Messages',
+        how: 'New messages and typing are announced without moving focus.',
+      },
     ],
     notes: ['Avatars are decorative because the author name is in the text.'],
   },

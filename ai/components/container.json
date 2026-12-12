@@ -27,7 +27,8 @@
   "anatomy": [
     {
       "name": "Content",
-      "description": "Centered with side padding."
+      "description": "Centered with side padding.",
+      "selector": ".ds-container > :first-child"
     }
   ],
   "options": [

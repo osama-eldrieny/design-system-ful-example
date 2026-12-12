@@ -28,25 +28,30 @@
     {
       "name": "Section title",
       "description": "Names a group of links.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-side-nav__group-label"
     },
     {
       "name": "Item",
-      "description": "A link; icon optional."
+      "description": "A link; icon optional.",
+      "selector": ".ds-side-nav__item"
     },
     {
       "name": "Item actions",
       "description": "Small controls, e.g. a ••• menu, shown on hover or focus.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-side-nav__actions"
     },
     {
       "name": "Group",
       "description": "A button that shows its nested items.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-side-nav__item--group"
     },
     {
       "name": "Current item",
-      "description": "Tinted with an edge bar."
+      "description": "Tinted with an edge bar.",
+      "selector": ".ds-side-nav__item[aria-current]"
     }
   ],
   "options": [

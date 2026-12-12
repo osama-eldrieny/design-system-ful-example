@@ -32,12 +32,14 @@
   "anatomy": [
     {
       "name": "Inline code",
-      "description": "Tinted and outlined."
+      "description": "Tinted and outlined.",
+      "selector": ".ds-code"
     },
     {
       "name": "Block",
       "description": "With header, language and copy button.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-code-block"
     }
   ],
   "options": [

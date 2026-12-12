@@ -11,9 +11,16 @@ import { ComponentPage } from '../blocks';
 <ComponentPage
   meta={meta}
   stories={Stories}
+  anatomy={{ story: 'Playground' }}
   components={[EventCalendar]}
   optionStories={{ view: 'Views', weekStartsOn: 'WeekStart' }}
   extras={[{ title: 'Multi-day events', story: 'MultiDay' }]}
   behaviorStory="RightToLeft"
-  matrix={<EventCalendar label="Calendar" month={new Date(2026, 9, 1)} events={[{ id: '1', title: 'Launch', date: new Date(2026, 9, 14), tone: 'success' }]} />}
+  matrix={
+    <EventCalendar
+      label="Calendar"
+      month={new Date(2026, 9, 1)}
+      events={[{ id: '1', title: 'Launch', date: new Date(2026, 9, 14), tone: 'success' }]}
+    />
+  }
 />

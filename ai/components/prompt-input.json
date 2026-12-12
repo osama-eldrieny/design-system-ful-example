@@ -28,21 +28,25 @@
   "anatomy": [
     {
       "name": "Field",
-      "description": "The text area where people type."
+      "description": "The text area where people type.",
+      "selector": ".ds-prompt-input__field"
     },
     {
       "name": "Tools",
       "description": "Controls at the start of the bottom row, e.g. Attach.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-prompt-input__tools"
     },
     {
       "name": "Actions",
       "description": "Controls at the end, e.g. a model picker.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-prompt-input__end"
     },
     {
       "name": "Send",
-      "description": "Submits the prompt; disabled while the field is empty."
+      "description": "Submits the prompt; disabled while the field is empty.",
+      "selector": ".ds-prompt-input__end .ds-button--primary"
     }
   ],
   "options": [

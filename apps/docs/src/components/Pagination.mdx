@@ -13,13 +13,6 @@ import { ComponentPage } from '../blocks';
   stories={PaginationStories}
   components={[Pagination]}
   anatomy={{
-    targets: [
-      'li:first-child .ds-pagination__item',
-      'li:nth-child(2) .ds-pagination__item',
-      '[aria-current="page"]',
-      '.ds-pagination__ellipsis',
-      'li:last-child .ds-pagination__item',
-    ],
     example: <Pagination currentPage={3} totalPages={12} />,
   }}
   optionStories={{ appearance: 'Appearances', layout: 'Layouts' }}

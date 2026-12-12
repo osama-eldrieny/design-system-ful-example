@@ -27,17 +27,20 @@
   "anatomy": [
     {
       "name": "Drop zone",
-      "description": "Label for the hidden file input; click or drop files."
+      "description": "Label for the hidden file input; click or drop files.",
+      "selector": ".ds-file-upload__zone"
     },
     {
       "name": "Hint",
       "description": "Accepted types and size.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-file-upload__zone > span:nth-of-type(2)"
     },
     {
       "name": "File rows",
       "description": "Name, size, progress or status, delete.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-file-upload-item"
     }
   ],
   "options": [

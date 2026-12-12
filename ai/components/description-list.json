@@ -32,16 +32,19 @@
   "anatomy": [
     {
       "name": "Term",
-      "description": "The label, e.g. \"Subtotal\"."
+      "description": "The label, e.g. \"Subtotal\".",
+      "selector": ".ds-description-list__term"
     },
     {
       "name": "Description",
-      "description": "The value, e.g. \"$120.00\"."
+      "description": "The value, e.g. \"$120.00\".",
+      "selector": ".ds-description-list__description"
     },
     {
       "name": "Divider",
       "description": "A line between rows, when divided.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-description-list__row:first-child"
     }
   ],
   "options": [

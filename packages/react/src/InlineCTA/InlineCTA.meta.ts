@@ -19,10 +19,28 @@ export default defineMeta({
     { text: 'When there is nothing yet on the page.', alternative: 'EmptyState' },
   ],
   anatomy: [
-    { name: 'Icon', description: 'A tile with an icon that hints at the offer.', optional: true },
-    { name: 'Title', description: 'The offer in a few words; a real heading.' },
-    { name: 'Description', description: 'One or two sentences on the benefit.', optional: true },
-    { name: 'Actions', description: 'One primary and at most one secondary action.' },
+    {
+      name: 'Icon',
+      selector: '.ds-inline-cta__icon',
+      description: 'A tile with an icon that hints at the offer.',
+      optional: true,
+    },
+    {
+      name: 'Title',
+      selector: '.ds-inline-cta__title',
+      description: 'The offer in a few words; a real heading.',
+    },
+    {
+      name: 'Description',
+      selector: '.ds-inline-cta__description',
+      description: 'One or two sentences on the benefit.',
+      optional: true,
+    },
+    {
+      name: 'Actions',
+      selector: '.ds-inline-cta__actions',
+      description: 'One primary and at most one secondary action.',
+    },
   ],
   options: [
     {
@@ -30,24 +48,48 @@ export default defineMeta({
       title: 'Appearance',
       values: [
         { value: 'subtle', meaning: 'Default. A grey panel that sits quietly in content.' },
-        { value: 'brand', meaning: 'A brand-colored border and icon tile, for upgrades and new features.' },
-        { value: 'outline', meaning: 'Bordered, on the page background, for cards and dense layouts.' },
+        {
+          value: 'brand',
+          meaning: 'A brand-colored border and icon tile, for upgrades and new features.',
+        },
+        {
+          value: 'outline',
+          meaning: 'Bordered, on the page background, for cards and dense layouts.',
+        },
       ],
     },
     {
       prop: 'layout',
       title: 'Layout',
       values: [
-        { value: 'horizontal', meaning: 'Default. Actions at the end; they wrap below on narrow screens.' },
+        {
+          value: 'horizontal',
+          meaning: 'Default. Actions at the end; they wrap below on narrow screens.',
+        },
         { value: 'stacked', meaning: 'Actions under the text, for sidebars and narrow columns.' },
       ],
     },
   ],
-  states: [{ name: 'Default', meaning: 'A static panel; its buttons have their own states.', trigger: '—' }],
+  states: [
+    {
+      name: 'Default',
+      meaning: 'A static panel; its buttons have their own states.',
+      trigger: '—',
+    },
+  ],
   behavior: [
-    { topic: 'Responsive', text: 'In horizontal layout, actions wrap under the text when there is no room beside it.' },
-    { topic: 'Headings', text: 'The title is an h3 by default; set headingLevel to fit the page outline.' },
-    { topic: 'Right-to-left', text: 'The icon sits on the right and actions on the left in Arabic.' },
+    {
+      topic: 'Responsive',
+      text: 'In horizontal layout, actions wrap under the text when there is no room beside it.',
+    },
+    {
+      topic: 'Headings',
+      text: 'The title is an h3 by default; set headingLevel to fit the page outline.',
+    },
+    {
+      topic: 'Right-to-left',
+      text: 'The icon sits on the right and actions on the left in Arabic.',
+    },
   ],
   content: [
     'Write the title as the benefit or the action: "Invite your team".',
@@ -77,7 +119,10 @@ export default defineMeta({
     aria: [{ attribute: 'aria-hidden', when: 'On the icon, which is decorative.' }],
     focus: 'Only the actions take focus.',
     wcag: [
-      { criterion: '1.3.1 Info and Relationships', how: 'The title is a heading at a configurable level.' },
+      {
+        criterion: '1.3.1 Info and Relationships',
+        how: 'The title is a heading at a configurable level.',
+      },
       { criterion: '1.4.3 Contrast', how: 'Text passes AA on every appearance in every theme.' },
       { criterion: '1.4.10 Reflow', how: 'Actions wrap under the text at narrow widths.' },
     ],

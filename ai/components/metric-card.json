@@ -29,40 +29,48 @@
     {
       "name": "Featured icon",
       "description": "What the metric is about.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-featured-icon"
     },
     {
       "name": "Actions",
       "description": "A menu, e.g. export or hide.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-metric-card__actions"
     },
     {
       "name": "Label",
-      "description": "What is measured."
+      "description": "What is measured.",
+      "selector": ".ds-metric-card__label"
     },
     {
       "name": "Value",
-      "description": "The figure, formatted."
+      "description": "The figure, formatted.",
+      "selector": ".ds-metric-card__value"
     },
     {
       "name": "Trend",
       "description": "Change, colored by whether it is good news.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-metric-card__change .ds-badge"
     },
     {
       "name": "Comparison",
       "description": "The period compared against.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-metric-card__comparison"
     },
     {
       "name": "Chart",
       "description": "A small decorative chart, e.g. a Sparkline.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-metric-card__chart"
     },
     {
       "name": "Footer",
       "description": "A link to more detail.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-metric-card__footer"
     }
   ],
   "options": [

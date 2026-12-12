@@ -38,3 +38,38 @@ describe('component metadata', () => {
     });
   }
 });
+
+describe('anatomy selectors', () => {
+  const allCss = Object.values(
+    import.meta.glob<string>(['./**/*.tsx', '!./**/*.stories.tsx', '!./**/*.test.tsx'], {
+      eager: true,
+      query: '?raw',
+      import: 'default',
+    }),
+  ).join('\n');
+
+  for (const [file, mod] of Object.entries(metas)) {
+    const meta = mod.default as ComponentMeta;
+
+    it(`${file}: selectors are valid CSS and unique per part`, () => {
+      const seen = new Map<string, string>();
+      for (const part of meta.anatomy) {
+        if (!part.selector) continue;
+        // Throws a SyntaxError on an invalid selector.
+        expect(() => document.createElement('div').querySelector(part.selector!)).not.toThrow();
+        // Two parts may point at one element (container + focus ring) but never share a
+        // name, which would make the table ambiguous.
+        expect(seen.has(part.name), `duplicate part name ${part.name}`).toBe(false);
+        seen.set(part.name, part.selector);
+      }
+    });
+
+    it(`${file}: selectors name classes the components really render`, () => {
+      for (const part of meta.anatomy) {
+        for (const cls of part.selector?.match(/\.ds-[a-z0-9_-]+/g) ?? []) {
+          expect(allCss, `${part.name}: ${cls} is not used by any component`).toContain(cls.slice(1).split('--')[0]);
+        }
+      }
+    });
+  }
+});

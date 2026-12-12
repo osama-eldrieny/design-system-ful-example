@@ -18,11 +18,25 @@ export default defineMeta({
     { text: 'For codes whose length varies.', alternative: 'InputField' },
   ],
   anatomy: [
-    { name: 'Label', description: 'Names the group, e.g. "Verification code".' },
-    { name: 'Boxes', description: 'One input per character.' },
-    { name: 'Separator', description: 'Optional dash splitting the boxes.', optional: true },
+    {
+      name: 'Label',
+      selector: '.ds-verification-code-input__label',
+      description: 'Names the group, e.g. "Verification code".',
+    },
+    {
+      name: 'Boxes',
+      selector: '.ds-verification-code-input__digit',
+      description: 'One input per character.',
+    },
+    {
+      name: 'Separator',
+      selector: '.ds-verification-code-input__separator',
+      description: 'Optional dash splitting the boxes.',
+      optional: true,
+    },
     {
       name: 'Description or error',
+      selector: '.ds-verification-code-input__description',
       description: 'Where the code was sent, or what went wrong.',
       optional: true,
     },

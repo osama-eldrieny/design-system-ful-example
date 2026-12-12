@@ -54,11 +54,13 @@
   "anatomy": [
     {
       "name": "Title and description",
-      "description": "Name the chart and say what it shows."
+      "description": "Name the chart and say what it shows.",
+      "selector": ".ds-chart__caption"
     },
     {
       "name": "Plot",
-      "description": "Gridlines, axes and marks (lines, areas, bars, slices)."
+      "description": "Gridlines, axes and marks (lines, areas, bars, slices).",
+      "selector": ".ds-chart__plot"
     },
     {
       "name": "Tooltip",
@@ -68,7 +70,8 @@
     {
       "name": "Legend",
       "description": "Series colors and names.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-chart__legend"
     },
     {
       "name": "Data table",

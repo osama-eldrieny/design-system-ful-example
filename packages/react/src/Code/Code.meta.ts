@@ -21,8 +21,13 @@ export default defineMeta({
     { text: 'For editable code.', alternative: 'A code editor' },
   ],
   anatomy: [
-    { name: 'Inline code', description: 'Tinted and outlined.' },
-    { name: 'Block', description: 'With header, language and copy button.', optional: true },
+    { name: 'Inline code', selector: '.ds-code', description: 'Tinted and outlined.' },
+    {
+      name: 'Block',
+      selector: '.ds-code-block',
+      description: 'With header, language and copy button.',
+      optional: true,
+    },
   ],
   options: [
     {

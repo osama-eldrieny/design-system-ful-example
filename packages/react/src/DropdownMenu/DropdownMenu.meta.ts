@@ -32,11 +32,29 @@ export default defineMeta({
     { text: 'When there are only one or two actions.', alternative: 'Buttons' },
   ],
   anatomy: [
-    { name: 'Trigger', description: 'The button that opens the menu.' },
-    { name: 'Menu', description: 'The panel with the items; it stays inside the viewport.' },
-    { name: 'Group label', description: 'Optional heading for a group of items.', optional: true },
-    { name: 'Item', description: 'An action or option, with optional icon and shortcut hint.' },
-    { name: 'Separator', description: 'Optional line between groups.', optional: true },
+    { name: 'Trigger', selector: '.ds-button', description: 'The button that opens the menu.' },
+    {
+      name: 'Menu',
+      selector: '.ds-menu',
+      description: 'The panel with the items; it stays inside the viewport.',
+    },
+    {
+      name: 'Group label',
+      selector: '.ds-menu__group-label',
+      description: 'Optional heading for a group of items.',
+      optional: true,
+    },
+    {
+      name: 'Item',
+      selector: '.ds-menu__item',
+      description: 'An action or option, with optional icon and shortcut hint.',
+    },
+    {
+      name: 'Separator',
+      selector: '.ds-menu__separator',
+      description: 'Optional line between groups.',
+      optional: true,
+    },
   ],
   options: [
     {

@@ -15,14 +15,33 @@ export default defineMeta({
     { text: 'For formatted text with bold, links or lists.', alternative: 'A rich-text editor' },
   ],
   anatomy: [
-    { name: 'Label', description: 'From FormField; names the field.' },
+    {
+      name: 'Label',
+      selector: '.ds-form-field__label',
+      description: 'From FormField; names the field.',
+    },
     {
       name: 'Field',
+      selector: '.ds-textarea__input',
       description: 'The text area; corners follow the radius theme but never become pills.',
     },
-    { name: 'Description', description: 'Help text.', optional: true },
-    { name: 'Counter', description: '“12 / 200”; announced after typing pauses.', optional: true },
-    { name: 'Message', description: 'Error or success text.', optional: true },
+    {
+      name: 'Description',
+      selector: '.ds-form-field__description',
+      description: 'Help text.',
+      optional: true,
+    },
+    {
+      name: 'Counter',
+      selector: '.ds-textarea__counter',
+      description: '“12 / 200”; announced after typing pauses.',
+      optional: true,
+    },
+    {
+      name: 'Message',
+      description: 'Error or success text.',
+      optional: true,
+    },
   ],
   options: [
     {

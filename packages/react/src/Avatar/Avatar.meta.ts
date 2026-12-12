@@ -26,13 +26,19 @@ export default defineMeta({
     },
   ],
   anatomy: [
-    { name: 'Frame', description: 'Holds the image; corners follow the radius theme.' },
+    {
+      name: 'Frame',
+      selector: '.ds-avatar__frame',
+      description: 'Holds the image; corners follow the radius theme.',
+    },
     {
       name: 'Image or initials',
+      selector: '.ds-avatar__image',
       description: 'The photo, or up to two initials when there is none or it fails to load.',
     },
     {
       name: 'Status dot',
+      selector: '.ds-avatar__status',
       description: 'Optional presence indicator with a ring separating it from the photo.',
       optional: true,
     },

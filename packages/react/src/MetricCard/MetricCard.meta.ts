@@ -18,14 +18,44 @@ export default defineMeta({
     { text: 'For many values to compare.', alternative: 'Table or a chart' },
   ],
   anatomy: [
-    { name: 'Featured icon', description: 'What the metric is about.', optional: true },
-    { name: 'Actions', description: 'A menu, e.g. export or hide.', optional: true },
-    { name: 'Label', description: 'What is measured.' },
-    { name: 'Value', description: 'The figure, formatted.' },
-    { name: 'Trend', description: 'Change, colored by whether it is good news.', optional: true },
-    { name: 'Comparison', description: 'The period compared against.', optional: true },
-    { name: 'Chart', description: 'A small decorative chart, e.g. a Sparkline.', optional: true },
-    { name: 'Footer', description: 'A link to more detail.', optional: true },
+    {
+      name: 'Featured icon',
+      selector: '.ds-featured-icon',
+      description: 'What the metric is about.',
+      optional: true,
+    },
+    {
+      name: 'Actions',
+      selector: '.ds-metric-card__actions',
+      description: 'A menu, e.g. export or hide.',
+      optional: true,
+    },
+    { name: 'Label', selector: '.ds-metric-card__label', description: 'What is measured.' },
+    { name: 'Value', selector: '.ds-metric-card__value', description: 'The figure, formatted.' },
+    {
+      name: 'Trend',
+      selector: '.ds-metric-card__change .ds-badge',
+      description: 'Change, colored by whether it is good news.',
+      optional: true,
+    },
+    {
+      name: 'Comparison',
+      selector: '.ds-metric-card__comparison',
+      description: 'The period compared against.',
+      optional: true,
+    },
+    {
+      name: 'Chart',
+      selector: '.ds-metric-card__chart',
+      description: 'A small decorative chart, e.g. a Sparkline.',
+      optional: true,
+    },
+    {
+      name: 'Footer',
+      selector: '.ds-metric-card__footer',
+      description: 'A link to more detail.',
+      optional: true,
+    },
   ],
   options: [
     {

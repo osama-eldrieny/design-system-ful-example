@@ -52,12 +52,14 @@
     },
     {
       "name": "Title",
-      "description": "Names the dialog."
+      "description": "Names the dialog.",
+      "selector": ".ds-modal__title"
     },
     {
       "name": "Description",
       "description": "Describes it.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-modal__description"
     },
     {
       "name": "Close button",
@@ -67,7 +69,8 @@
     {
       "name": "Footer",
       "description": "Actions; the primary one last.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-modal__footer"
     }
   ],
   "options": [

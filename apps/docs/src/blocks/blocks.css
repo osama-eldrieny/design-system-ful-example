@@ -283,50 +283,149 @@
 }
 
 /* Anatomy */
-.docs-anatomy {
-  display: grid;
-  gap: 16px;
+.docs-sr-only {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
-.docs-anatomy__stage {
-  max-width: 100%;
-  overflow-x: auto;
-  position: relative;
-  padding: 56px 24px;
+/* The themed stage and the parts table read as one bordered figure. */
+.docs-anatomy {
+  display: block;
+  border: 1px solid var(--docs-line);
   border-radius: 10px;
+  overflow: hidden;
+  background: var(--docs-panel);
+}
+
+.docs-anatomy__stage.ds-canvas {
+  padding: 0;
+  border-radius: 0;
+  min-height: 0;
+  overflow-x: auto;
+}
+
+/* The example sits in the middle; numbered markers live in the margins around it. */
+.docs-anatomy__canvas {
+  position: relative;
   display: grid;
   place-items: center;
+  box-sizing: border-box;
+  min-inline-size: max-content;
+  padding: 64px 72px;
 }
 
-.docs-anatomy__marker {
+.docs-anatomy__subject {
+  position: relative;
+  max-inline-size: 100%;
+}
+
+.docs-anatomy__overlay {
   position: absolute;
-  inline-size: 22px;
-  block-size: 22px;
-  border-radius: 999px;
-  background: var(--docs-accent);
-  color: var(--docs-panel);
-  font: 600 12px/22px var(--docs-sans);
-  text-align: center;
-  transform: translate(-50%, -50%);
+  inset: 0;
+  overflow: visible;
   pointer-events: none;
 }
 
-.docs-anatomy__marker::after {
-  content: '';
-  position: absolute;
-  inset-inline-start: 50%;
-  inline-size: 1px;
-  background: var(--docs-accent);
+/* A light halo under each line and marker keeps them legible on any theme background. */
+.docs-anatomy__halo {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 4;
+  stroke-opacity: 0.85;
+  stroke-linejoin: round;
 }
 
-.docs-anatomy__marker[data-side='top']::after {
-  inset-block-start: 22px;
-  block-size: var(--leader);
+.docs-anatomy__leader {
+  fill: none;
+  stroke: #3b38a6;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
 }
 
-.docs-anatomy__marker[data-side='bottom']::after {
-  inset-block-end: 22px;
-  block-size: var(--leader);
+.docs-anatomy__dot {
+  fill: #3b38a6;
+  stroke: #fff;
+  stroke-width: 1.5;
+}
+
+.docs-anatomy__badge {
+  fill: #3b38a6;
+  stroke: #fff;
+  stroke-width: 2;
+}
+
+.docs-anatomy__number {
+  fill: #fff;
+  font: 600 12px var(--docs-sans);
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.docs-anatomy .docs-anatomy__table {
+  display: table;
+  margin: 0;
+  inline-size: 100%;
+}
+
+.docs-anatomy .docs-anatomy__table tr:last-child > * {
+  border-block-end: 0;
+}
+
+.docs-anatomy__parts {
+  border: 0;
+  border-block-start: 1px solid var(--docs-line);
+  border-radius: 0;
+}
+
+.docs-anatomy__table th.docs-anatomy__name {
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--docs-ink);
+  background: transparent;
+  white-space: nowrap;
+}
+
+.docs-anatomy__table td {
+  color: var(--docs-ink);
+}
+
+.docs-anatomy__num-cell {
+  inline-size: 1%;
+  white-space: nowrap;
+  padding-inline-end: 0;
+}
+
+.docs-anatomy .docs-anatomy__tag {
+  display: inline-block;
+  line-height: 1.5;
+  margin-inline-start: 8px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--docs-sunken);
+  border: 1px solid var(--docs-line);
+  color: var(--docs-muted);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  vertical-align: 1px;
+}
+
+.docs-anatomy .docs-anatomy__tag--quiet {
+  background: transparent;
+  border-style: dashed;
+}
+
+.docs-num[data-hollow] {
+  background: transparent;
+  color: var(--docs-accent);
+  border: 1px dashed var(--docs-accent);
 }
 
 .docs-num {

@@ -24,16 +24,27 @@ export default defineMeta({
     { text: 'For a heading over a whole form section.', alternative: 'A heading element' },
   ],
   anatomy: [
-    { name: 'Label', description: 'Names the control (a legend for groups).' },
+    {
+      name: 'Label',
+      selector: '.ds-form-field__label',
+      description: 'Names the control (a legend for groups).',
+    },
     {
       name: 'Required / optional marker',
+      selector: '.ds-form-field__required',
       description: 'Asterisk or “(optional)” after the label.',
       optional: true,
     },
-    { name: 'Control', description: 'Any input, or several for groups.' },
-    { name: 'Description', description: 'Help text, announced with the control.', optional: true },
+    { name: 'Control', selector: '.ds-switch', description: 'Any input, or several for groups.' },
+    {
+      name: 'Description',
+      selector: '.ds-form-field__description',
+      description: 'Help text, announced with the control.',
+      optional: true,
+    },
     {
       name: 'Message',
+      selector: '.ds-form-field__message',
       description: 'Error or success text, announced with the control.',
       optional: true,
     },

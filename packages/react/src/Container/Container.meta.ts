@@ -14,7 +14,13 @@ export default defineMeta({
     { text: 'For spacing between items.', alternative: 'Stack or Inline' },
     { text: 'For boxed content.', alternative: 'Card' },
   ],
-  anatomy: [{ name: 'Content', description: 'Centered with side padding.' }],
+  anatomy: [
+    {
+      name: 'Content',
+      selector: '.ds-container > :first-child',
+      description: 'Centered with side padding.',
+    },
+  ],
   options: [
     {
       prop: 'size',

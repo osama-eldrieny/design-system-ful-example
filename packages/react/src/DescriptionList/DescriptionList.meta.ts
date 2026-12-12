@@ -19,9 +19,22 @@ export default defineMeta({
     { text: 'For editable settings.', alternative: 'SettingsList' },
   ],
   anatomy: [
-    { name: 'Term', description: 'The label, e.g. "Subtotal".' },
-    { name: 'Description', description: 'The value, e.g. "$120.00".' },
-    { name: 'Divider', description: 'A line between rows, when divided.', optional: true },
+    {
+      name: 'Term',
+      selector: '.ds-description-list__term',
+      description: 'The label, e.g. "Subtotal".',
+    },
+    {
+      name: 'Description',
+      selector: '.ds-description-list__description',
+      description: 'The value, e.g. "$120.00".',
+    },
+    {
+      name: 'Divider',
+      selector: '.ds-description-list__row:first-child',
+      description: 'A line between rows, when divided.',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -82,8 +95,14 @@ export default defineMeta({
     aria: [],
     focus: 'Static content; no focus stops.',
     wcag: [
-      { criterion: '1.3.1 Info and Relationships', how: 'Terms and descriptions are real dt and dd elements.' },
-      { criterion: '1.4.3 Contrast', how: 'Secondary terms pass AA on every surface in every theme.' },
+      {
+        criterion: '1.3.1 Info and Relationships',
+        how: 'Terms and descriptions are real dt and dd elements.',
+      },
+      {
+        criterion: '1.4.3 Contrast',
+        how: 'Secondary terms pass AA on every surface in every theme.',
+      },
     ],
     notes: ['Emphasis is shown by weight and a line, not color alone.'],
   },

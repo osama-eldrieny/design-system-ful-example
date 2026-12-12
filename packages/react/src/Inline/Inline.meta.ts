@@ -14,7 +14,13 @@ export default defineMeta({
     { text: 'For vertical layouts.', alternative: 'Stack' },
     { text: 'For equal-width cards.', alternative: 'Grid' },
   ],
-  anatomy: [{ name: 'Children', description: 'In a row; wrap when needed.' }],
+  anatomy: [
+    {
+      name: 'Children',
+      selector: '.ds-inline > :first-child',
+      description: 'In a row; wrap when needed.',
+    },
+  ],
   options: [
     {
       prop: 'gap',

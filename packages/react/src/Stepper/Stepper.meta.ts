@@ -16,9 +16,18 @@ export default defineMeta({
     { text: 'For site location.', alternative: 'Breadcrumb' },
   ],
   anatomy: [
-    { name: 'Indicator', description: 'Number, tick (complete) or cross (error).' },
-    { name: 'Label', description: 'Step name; bold when current.' },
-    { name: 'Description', description: 'Short detail.', optional: true },
+    {
+      name: 'Indicator',
+      selector: '.ds-stepper__indicator',
+      description: 'Number, tick (complete) or cross (error).',
+    },
+    { name: 'Label', selector: '.ds-stepper__label', description: 'Step name; bold when current.' },
+    {
+      name: 'Description',
+      selector: '.ds-stepper__description',
+      description: 'Short detail.',
+      optional: true,
+    },
     { name: 'Connector', description: 'Line to the next step; filled when complete.' },
   ],
   options: [

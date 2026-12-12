@@ -32,20 +32,24 @@
   "anatomy": [
     {
       "name": "Label",
-      "description": "Names the bar."
+      "description": "Names the bar.",
+      "selector": ".ds-progress__label"
     },
     {
       "name": "Value",
       "description": "“45%”.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-progress__value"
     },
     {
       "name": "Track",
-      "description": "The full length."
+      "description": "The full length.",
+      "selector": ".ds-progress__track"
     },
     {
       "name": "Bar",
-      "description": "The completed part in the tone color."
+      "description": "The completed part in the tone color.",
+      "selector": ".ds-progress__bar"
     }
   ],
   "options": [

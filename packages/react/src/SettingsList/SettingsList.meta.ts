@@ -19,9 +19,22 @@ export default defineMeta({
     { text: 'For connecting apps.', alternative: 'IntegrationCard' },
   ],
   anatomy: [
-    { name: 'Title', description: 'The setting, e.g. "Two-factor authentication".' },
-    { name: 'Description', description: 'Current state or detail.', optional: true },
-    { name: 'Control', description: 'A Switch, Button or Select at the end of the row.' },
+    {
+      name: 'Title',
+      selector: '.ds-settings-list__title',
+      description: 'The setting, e.g. "Two-factor authentication".',
+    },
+    {
+      name: 'Description',
+      selector: '.ds-settings-list__description',
+      description: 'Current state or detail.',
+      optional: true,
+    },
+    {
+      name: 'Control',
+      selector: '.ds-settings-list__control',
+      description: 'A Switch, Button or Select at the end of the row.',
+    },
   ],
   options: [
     {
@@ -33,9 +46,18 @@ export default defineMeta({
       ],
     },
   ],
-  states: [{ name: 'Static', meaning: 'Rows with their controls; each control has its own states.', trigger: '—' }],
+  states: [
+    {
+      name: 'Static',
+      meaning: 'Rows with their controls; each control has its own states.',
+      trigger: '—',
+    },
+  ],
   behavior: [
-    { topic: 'Controls', text: 'Each control keeps its own behaviour: a Switch saves on change, a Button runs its action.' },
+    {
+      topic: 'Controls',
+      text: 'Each control keeps its own behaviour: a Switch saves on change, a Button runs its action.',
+    },
     { topic: 'Right-to-left', text: 'Text sits on the right and controls on the left in Arabic.' },
   ],
   content: [
@@ -65,7 +87,10 @@ export default defineMeta({
     aria: [{ attribute: 'aria-label', when: 'On switches without a visible name in the row.' }],
     focus: 'Each control shows its own focus ring.',
     wcag: [
-      { criterion: '1.3.1 Info and Relationships', how: 'Rows are list items; the title is read before its control.' },
+      {
+        criterion: '1.3.1 Info and Relationships',
+        how: 'Rows are list items; the title is read before its control.',
+      },
       { criterion: '2.4.6 Headings and Labels', how: 'Titles name each setting clearly.' },
     ],
     notes: ['Give each switch a name that matches its row title.'],

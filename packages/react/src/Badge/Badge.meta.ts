@@ -22,7 +22,7 @@ export default defineMeta({
     { text: 'For something clickable.', alternative: 'Button or Link' },
   ],
   anatomy: [
-    { name: 'Container', description: 'Pill in the tone color.' },
+    { name: 'Container', selector: '.ds-badge', description: 'Pill in the tone color.' },
     { name: 'Text or count', description: 'Short status or a number (max+ above max).' },
   ],
   options: [

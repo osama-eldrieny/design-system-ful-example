@@ -19,12 +19,40 @@ export default defineMeta({
     { text: 'For a warning that stays on the page.', alternative: 'Alert' },
   ],
   anatomy: [
-    { name: 'Avatar or icon', description: 'Who the notice is from, or the system icon.' },
-    { name: 'Title', description: 'What happened, in a few words.' },
-    { name: 'Time', description: 'When it happened.', optional: true },
-    { name: 'Description', description: 'Optional detail.', optional: true },
-    { name: 'Actions', description: 'Buttons such as Reply.', optional: true },
-    { name: 'Dismiss', description: 'Closes the notice.', optional: true },
+    {
+      name: 'Avatar or icon',
+      selector: '.ds-notification-card__media',
+      description: 'Who the notice is from, or the system icon.',
+    },
+    {
+      name: 'Title',
+      selector: '.ds-notification-card__title',
+      description: 'What happened, in a few words.',
+    },
+    {
+      name: 'Time',
+      selector: '.ds-notification-card__time',
+      description: 'When it happened.',
+      optional: true,
+    },
+    {
+      name: 'Description',
+      selector: '.ds-notification-card__description',
+      description: 'Optional detail.',
+      optional: true,
+    },
+    {
+      name: 'Actions',
+      selector: '.ds-notification-card__actions',
+      description: 'Buttons such as Reply.',
+      optional: true,
+    },
+    {
+      name: 'Dismiss',
+      selector: '.ds-notification-card__dismiss',
+      description: 'Closes the notice.',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -39,10 +67,17 @@ export default defineMeta({
   states: [
     { name: 'Read', meaning: 'Seen; plain background.', trigger: 'unread is false.' },
     { name: 'Unread', meaning: 'New; tinted with a dot.', trigger: 'unread is true.' },
-    { name: 'Focus', meaning: 'Focus rings on its actions.', trigger: ':focus-visible on a control.' },
+    {
+      name: 'Focus',
+      meaning: 'Focus rings on its actions.',
+      trigger: ':focus-visible on a control.',
+    },
   ],
   behavior: [
-    { topic: 'Dismissing', text: 'Pressing the close button calls onDismiss; remove the card from the list in your handler.' },
+    {
+      topic: 'Dismissing',
+      text: 'Pressing the close button calls onDismiss; remove the card from the list in your handler.',
+    },
     { topic: 'Right-to-left', text: 'The avatar and dismiss button swap sides in Arabic.' },
   ],
   content: [
@@ -75,9 +110,18 @@ export default defineMeta({
     ],
     focus: 'Actions and the close button show their own focus rings.',
     wcag: [
-      { criterion: '1.1.1 Non-text Content', how: 'Avatars are decorative beside a named title; icons are decorative.' },
-      { criterion: '1.4.3 Contrast', how: 'Text passes AA on both the read and unread backgrounds.' },
-      { criterion: '1.4.1 Use of Color', how: 'Unread state is also shown by the dot, not only by tint.' },
+      {
+        criterion: '1.1.1 Non-text Content',
+        how: 'Avatars are decorative beside a named title; icons are decorative.',
+      },
+      {
+        criterion: '1.4.3 Contrast',
+        how: 'Text passes AA on both the read and unread backgrounds.',
+      },
+      {
+        criterion: '1.4.1 Use of Color',
+        how: 'Unread state is also shown by the dot, not only by tint.',
+      },
     ],
     notes: ['The unread dot is decorative; screen readers hear the title and time.'],
   },

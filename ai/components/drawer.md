@@ -57,6 +57,7 @@ import { DrawerClose } from '@ds/react';
 | `side` | `"start" \| "end" \| "top" \| "bottom"` | end | Edge it slides from: `end` (default; right in LTR, left in RTL), `start`, `top` or `bottom` (common on phones). |
 | `size` | `"small" \| "medium" \| "large"` | medium | Width of side drawers: `small`, `medium` (default) or `large`, e.g. for a detail panel. |
 | `closeLabel` | `string` | Close | Accessible name of the close button. Default "Close". |
+| `inline` | `boolean` | false | Draws the drawer in place instead of sliding over the page, with no scrim or focus trap. Use it for previews, docs and static mockups; real drawers should open as a modal. |
 | `asChild` | `boolean` |  |  |
 
 ### DrawerFooter

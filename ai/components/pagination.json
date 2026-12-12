@@ -28,24 +28,29 @@
   "anatomy": [
     {
       "name": "Previous button",
-      "description": "Goes back one page; disabled on the first page."
+      "description": "Goes back one page; disabled on the first page.",
+      "selector": "li:first-child .ds-pagination__item"
     },
     {
       "name": "Page number",
-      "description": "Jumps to that page."
+      "description": "Jumps to that page.",
+      "selector": "li:nth-child(2) .ds-pagination__item"
     },
     {
       "name": "Current page",
-      "description": "Filled, and announced as the current page."
+      "description": "Filled, and announced as the current page.",
+      "selector": "[aria-current=\"page\"]"
     },
     {
       "name": "Ellipsis",
       "description": "Stands in for skipped pages in long ranges.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-pagination__ellipsis"
     },
     {
       "name": "Next button",
-      "description": "Goes forward one page; disabled on the last page."
+      "description": "Goes forward one page; disabled on the last page.",
+      "selector": "li:last-child .ds-pagination__item"
     }
   ],
   "options": [

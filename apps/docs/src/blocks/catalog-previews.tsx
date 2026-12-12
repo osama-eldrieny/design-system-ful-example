@@ -705,10 +705,22 @@ export const previews: Record<string, ReactNode> = {
     />
   ),
   'prompt-input': (
-    <PromptInput label="Message" placeholder="Ask me anything…" size="small" rows={2} defaultValue="Summarise this report" />
+    <PromptInput
+      label="Message"
+      placeholder="Ask me anything…"
+      size="small"
+      rows={2}
+      defaultValue="Summarise this report"
+    />
   ),
   'notification-card': (
-    <NotificationCard title="Lana replied" description="Ready for review?" time="2m" avatar={{ name: 'Lana Steiner' }} unread />
+    <NotificationCard
+      title="Lana replied"
+      description="Ready for review?"
+      time="2m"
+      avatar={{ name: 'Lana Steiner' }}
+      unread
+    />
   ),
   attachment: <Attachment name="Guidelines.pdf" detail="2.4 MB" icon={<FileText />} size="small" />,
   'description-list': (
@@ -720,7 +732,9 @@ export const previews: Record<string, ReactNode> = {
       ]}
     />
   ),
-  'payment-card': <PaymentCard holder="Maya Okafor" last4="1234" expiry="06/28" brand="Orbit" size="small" />,
+  'payment-card': (
+    <PaymentCard holder="Maya Okafor" last4="1234" expiry="06/28" brand="Orbit" size="small" />
+  ),
   'pricing-card': (
     <PricingCard
       name="Pro"
@@ -731,12 +745,25 @@ export const previews: Record<string, ReactNode> = {
       action={<Button size="small">Start</Button>}
     />
   ),
-  'integration-card': <IntegrationCard name="Slack" description="Post updates." icon={<Zap />} connected />,
+  'integration-card': (
+    <IntegrationCard name="Slack" description="Post updates." icon={<Zap />} connected />
+  ),
   'settings-list': (
-    <SettingsList items={[{ id: '2fa', title: 'Two-factor', control: <Switch aria-label="Two-factor" defaultChecked /> }]} />
+    <SettingsList
+      items={[
+        {
+          id: '2fa',
+          title: 'Two-factor',
+          control: <Switch aria-label="Two-factor" defaultChecked />,
+        },
+      ]}
+    />
   ),
   'kanban-board': (
-    <KanbanBoard label="Board" columns={[{ id: 'todo', title: 'To do', items: [{ id: '1', title: 'Write brief' }] }]} />
+    <KanbanBoard
+      label="Board"
+      columns={[{ id: 'todo', title: 'To do', items: [{ id: '1', title: 'Write brief' }] }]}
+    />
   ),
   'event-calendar': (
     <EventCalendar

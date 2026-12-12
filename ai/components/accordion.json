@@ -32,15 +32,18 @@
   "anatomy": [
     {
       "name": "Heading button",
-      "description": "A real heading containing the toggle button."
+      "description": "A real heading containing the toggle button.",
+      "selector": ".ds-accordion__trigger"
     },
     {
       "name": "Chevron",
-      "description": "Flips when open."
+      "description": "Flips when open.",
+      "selector": ".ds-accordion__icon"
     },
     {
       "name": "Content",
-      "description": "Shown when open."
+      "description": "Shown when open.",
+      "selector": ".ds-accordion__body"
     }
   ],
   "options": [

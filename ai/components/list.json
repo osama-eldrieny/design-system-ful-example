@@ -33,26 +33,31 @@
     {
       "name": "Start",
       "description": "Controls before the row, e.g. a Checkbox or a star button (ListItem start).",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-list__start"
     },
     {
       "name": "Icon",
       "description": "Or an Avatar.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-list__icon"
     },
     {
       "name": "Title",
-      "description": "Main text."
+      "description": "Main text.",
+      "selector": ".ds-list__title"
     },
     {
       "name": "Description",
       "description": "Second line.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-list__description"
     },
     {
       "name": "Meta",
       "description": "Trailing detail.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-list__meta"
     }
   ],
   "options": [

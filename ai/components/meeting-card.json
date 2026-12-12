@@ -32,20 +32,24 @@
   "anatomy": [
     {
       "name": "Accent edge",
-      "description": "Status color on the inline start (left in LTR, right in RTL)."
+      "description": "Status color on the inline start (left in LTR, right in RTL).",
+      "selector": ".ds-meeting-card"
     },
     {
       "name": "Title",
-      "description": "Meeting name, a heading."
+      "description": "Meeting name, a heading.",
+      "selector": ".ds-meeting-card__title"
     },
     {
       "name": "Time",
-      "description": "When it happens; a <time> element when dateTime is set."
+      "description": "When it happens; a <time> element when dateTime is set.",
+      "selector": ".ds-meeting-card__time"
     },
     {
       "name": "Attendees",
       "description": "AvatarGroup with a “+N” count.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-avatar-group"
     }
   ],
   "options": [

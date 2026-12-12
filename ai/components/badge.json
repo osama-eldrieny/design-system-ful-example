@@ -36,7 +36,8 @@
   "anatomy": [
     {
       "name": "Container",
-      "description": "Pill in the tone color."
+      "description": "Pill in the tone color.",
+      "selector": ".ds-badge"
     },
     {
       "name": "Text or count",

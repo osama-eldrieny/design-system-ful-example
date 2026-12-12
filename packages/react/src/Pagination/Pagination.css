@@ -13,6 +13,11 @@
   list-style: none;
 }
 
+/* Hosts that style bare `li` (such as docs pages) must not bring bullets back. */
+.ds-pagination__list > li {
+  list-style: none;
+}
+
 .ds-pagination__item {
   display: inline-grid;
   place-items: center;

@@ -19,8 +19,8 @@ export default defineMeta({
     { text: 'For a short hint.', alternative: 'Tooltip' },
   ],
   anatomy: [
-    { name: 'Trigger', description: 'A link.' },
-    { name: 'Card', description: 'The preview.' },
+    { name: 'Trigger', selector: '.ds-link', description: 'A link.' },
+    { name: 'Card', selector: '.ds-hover-card', description: 'The preview.' },
   ],
   options: [
     {

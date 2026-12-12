@@ -33,25 +33,30 @@
   "anatomy": [
     {
       "name": "Container",
-      "description": "Background and border in the variant’s color; warning uses a dashed border."
+      "description": "Background and border in the variant’s color; warning uses a dashed border.",
+      "selector": ".ds-alert"
     },
     {
       "name": "Icon",
-      "description": "Reinforces the variant; hidden from screen readers."
+      "description": "Reinforces the variant; hidden from screen readers.",
+      "selector": ".ds-alert__icon"
     },
     {
       "name": "Title",
-      "description": "The message in one short sentence."
+      "description": "The message in one short sentence.",
+      "selector": ".ds-alert__title"
     },
     {
       "name": "Description",
       "description": "Optional detail or next step.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-alert__description"
     },
     {
       "name": "Dismiss button",
       "description": "Optional; removes the alert.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-alert__dismiss"
     }
   ],
   "options": [

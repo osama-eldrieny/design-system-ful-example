@@ -23,10 +23,24 @@ export default defineMeta({
     { text: 'For tasks that need full attention.', alternative: 'Modal' },
   ],
   anatomy: [
-    { name: 'Trigger', description: 'A button (aria-expanded).' },
-    { name: 'Panel', description: 'Positioned next to the trigger, kept on screen.' },
-    { name: 'Title', description: 'Optional heading.', optional: true },
-    { name: 'Close button', description: 'Shown by default.', optional: true },
+    { name: 'Trigger', selector: '.ds-button', description: 'A button (aria-expanded).' },
+    {
+      name: 'Panel',
+      selector: '.ds-popover',
+      description: 'Positioned next to the trigger, kept on screen.',
+    },
+    {
+      name: 'Title',
+      selector: '.ds-popover__title',
+      description: 'Optional heading.',
+      optional: true,
+    },
+    {
+      name: 'Close button',
+      selector: '.ds-popover__close',
+      description: 'Shown by default.',
+      optional: true,
+    },
   ],
   options: [
     {

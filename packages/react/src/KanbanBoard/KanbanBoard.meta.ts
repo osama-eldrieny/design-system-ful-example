@@ -23,10 +23,28 @@ export default defineMeta({
     { text: 'For many records with columns of data.', alternative: 'Table' },
   ],
   anatomy: [
-    { name: 'Column', description: 'One stage, with its title and count.' },
-    { name: 'Card', description: 'One task: title, detail, metadata and actions.' },
-    { name: 'Metadata', description: 'Tags, dates and counts under the detail.', optional: true },
-    { name: 'Actions', description: 'Controls on the card, e.g. a move menu.', optional: true },
+    {
+      name: 'Column',
+      selector: '.ds-kanban-board__column',
+      description: 'One stage, with its title and count.',
+    },
+    {
+      name: 'Card',
+      selector: '.ds-kanban-board__card',
+      description: 'One task: title, detail, metadata and actions.',
+    },
+    {
+      name: 'Metadata',
+      selector: '.ds-kanban-board__card-meta',
+      description: 'Tags, dates and counts under the detail.',
+      optional: true,
+    },
+    {
+      name: 'Actions',
+      selector: '.ds-kanban-board__column:last-child .ds-kanban-board__card-head .ds-button',
+      description: 'Controls on the card, e.g. a move menu.',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -40,11 +58,21 @@ export default defineMeta({
   ],
   states: [
     { name: 'Default', meaning: 'Columns and their cards at rest.', trigger: '—' },
-    { name: 'Empty column', meaning: 'A stage with no tasks shows a count of zero.', trigger: 'No items in the column.' },
+    {
+      name: 'Empty column',
+      meaning: 'A stage with no tasks shows a count of zero.',
+      trigger: 'No items in the column.',
+    },
   ],
   behavior: [
-    { topic: 'Scrolling', text: 'On narrow screens the columns scroll sideways; each column keeps its width.' },
-    { topic: 'Moving', text: 'The board shows stages; moving a card is done through its actions, which update your data.' },
+    {
+      topic: 'Scrolling',
+      text: 'On narrow screens the columns scroll sideways; each column keeps its width.',
+    },
+    {
+      topic: 'Moving',
+      text: 'The board shows stages; moving a card is done through its actions, which update your data.',
+    },
     { topic: 'Right-to-left', text: 'Columns run from the right in Arabic.' },
   ],
   content: [
@@ -74,10 +102,15 @@ export default defineMeta({
     aria: [{ attribute: 'aria-labelledby', when: 'Each column is named by its title.' }],
     focus: 'Card actions show their own focus rings.',
     wcag: [
-      { criterion: '1.3.1 Info and Relationships', how: 'Columns are sections with headings; cards are headings within them.' },
+      {
+        criterion: '1.3.1 Info and Relationships',
+        how: 'Columns are sections with headings; cards are headings within them.',
+      },
       { criterion: '2.1.1 Keyboard', how: 'Every card action is reachable with the keyboard.' },
     ],
-    notes: ['Each column reads as a heading followed by its cards, so the stages are easy to navigate.'],
+    notes: [
+      'Each column reads as a heading followed by its cards, so the stages are easy to navigate.',
+    ],
   },
   examples: [
     {

@@ -27,7 +27,8 @@
   "anatomy": [
     {
       "name": "Cells",
-      "description": "Equal-width columns."
+      "description": "Equal-width columns.",
+      "selector": ".ds-grid > :first-child"
     }
   ],
   "options": [

@@ -29,12 +29,14 @@
   "anatomy": [
     {
       "name": "Container",
-      "description": "Rounded by the radius theme."
+      "description": "Rounded by the radius theme.",
+      "selector": ".ds-tag"
     },
     {
       "name": "Icon",
       "description": "Decorative.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-tag__icon"
     },
     {
       "name": "Text",
@@ -43,7 +45,8 @@
     {
       "name": "Remove button",
       "description": "“Remove {text}”.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-tag__remove"
     }
   ],
   "options": [

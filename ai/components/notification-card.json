@@ -32,31 +32,37 @@
   "anatomy": [
     {
       "name": "Avatar or icon",
-      "description": "Who the notice is from, or the system icon."
+      "description": "Who the notice is from, or the system icon.",
+      "selector": ".ds-notification-card__media"
     },
     {
       "name": "Title",
-      "description": "What happened, in a few words."
+      "description": "What happened, in a few words.",
+      "selector": ".ds-notification-card__title"
     },
     {
       "name": "Time",
       "description": "When it happened.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-notification-card__time"
     },
     {
       "name": "Description",
       "description": "Optional detail.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-notification-card__description"
     },
     {
       "name": "Actions",
       "description": "Buttons such as Reply.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-notification-card__actions"
     },
     {
       "name": "Dismiss",
       "description": "Closes the notice.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-notification-card__dismiss"
     }
   ],
   "options": [

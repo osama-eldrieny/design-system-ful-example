@@ -49,20 +49,24 @@
     },
     {
       "name": "Panel",
-      "description": "Slides from its side; the inner corners are rounded."
+      "description": "Slides from its side; the inner corners are rounded.",
+      "selector": ".ds-drawer"
     },
     {
       "name": "Header",
-      "description": "Title and close button."
+      "description": "Title and close button.",
+      "selector": ".ds-drawer__header"
     },
     {
       "name": "Body",
-      "description": "Scrolls when long."
+      "description": "Scrolls when long.",
+      "selector": ".ds-drawer__body"
     },
     {
       "name": "Footer",
       "description": "Actions.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-drawer__footer"
     }
   ],
   "options": [
@@ -306,6 +310,12 @@
           "required": false,
           "default": "Close",
           "description": "Accessible name of the close button. Default \"Close\"."
+        },
+        "inline": {
+          "type": "boolean",
+          "required": false,
+          "default": false,
+          "description": "Draws the drawer in place instead of sliding over the page, with no scrim or focus trap.\nUse it for previews, docs and static mockups; real drawers should open as a modal."
         },
         "asChild": {
           "type": "boolean",

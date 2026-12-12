@@ -18,11 +18,28 @@ export default defineMeta({
     { text: 'For a few named choices.', alternative: 'RadioGroup or segmented Tabs' },
   ],
   anatomy: [
-    { name: 'Label and value', description: 'From FormField; the value shows with showValue.' },
-    { name: 'Track', description: 'The full range.' },
-    { name: 'Range', description: 'The filled part up to (or between) the thumbs.' },
-    { name: 'Thumb', description: 'Drag or focus and use arrow keys; two for a range.' },
-    { name: 'Marks', description: 'Labelled positions under the track.', optional: true },
+    {
+      name: 'Label and value',
+      selector: '.ds-slider__value',
+      description: 'From FormField; the value shows with showValue.',
+    },
+    { name: 'Track', selector: '.ds-slider__track', description: 'The full range.' },
+    {
+      name: 'Range',
+      selector: '.ds-slider__range',
+      description: 'The filled part up to (or between) the thumbs.',
+    },
+    {
+      name: 'Thumb',
+      selector: '.ds-slider__thumb',
+      description: 'Drag or focus and use arrow keys; two for a range.',
+    },
+    {
+      name: 'Marks',
+      selector: '.ds-slider__mark',
+      description: 'Labelled positions under the track.',
+      optional: true,
+    },
   ],
   options: [
     {

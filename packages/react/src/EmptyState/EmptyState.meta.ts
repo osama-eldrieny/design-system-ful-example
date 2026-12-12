@@ -18,10 +18,20 @@ export default defineMeta({
     { text: 'While loading.', alternative: 'Skeleton or Spinner' },
   ],
   anatomy: [
-    { name: 'Icon', description: 'Decorative.' },
-    { name: 'Title', description: 'What’s empty; a heading.' },
-    { name: 'Description', description: 'Why, and what to do.', optional: true },
-    { name: 'Actions', description: 'Next steps.', optional: true },
+    { name: 'Icon', selector: '.ds-empty-state__icon', description: 'Decorative.' },
+    { name: 'Title', selector: '.ds-empty-state__title', description: 'What’s empty; a heading.' },
+    {
+      name: 'Description',
+      selector: '.ds-empty-state__description',
+      description: 'Why, and what to do.',
+      optional: true,
+    },
+    {
+      name: 'Actions',
+      selector: '.ds-empty-state__actions',
+      description: 'Next steps.',
+      optional: true,
+    },
   ],
   options: [
     {

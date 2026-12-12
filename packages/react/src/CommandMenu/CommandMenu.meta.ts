@@ -18,11 +18,28 @@ export default defineMeta({
     { text: 'For choosing a form value.', alternative: 'Combobox' },
   ],
   anatomy: [
-    { name: 'Search field', description: 'Filters the results as you type.' },
-    { name: 'Group label', description: 'E.g. "Pages", "Actions".' },
-    { name: 'Item', description: 'Icon, label, description and shortcut hint.' },
+    {
+      name: 'Search field',
+      selector: '.ds-command-menu__search',
+      description: 'Filters the results as you type.',
+    },
+    {
+      name: 'Group label',
+      selector: '.ds-command-menu__group-label',
+      description: 'E.g. "Pages", "Actions".',
+    },
+    {
+      name: 'Item',
+      selector: '.ds-command-menu__item',
+      description: 'Icon, label, description and shortcut hint.',
+    },
     { name: 'Empty state', description: 'When nothing matches.', optional: true },
-    { name: 'Footer', description: 'Key hints.', optional: true },
+    {
+      name: 'Footer',
+      selector: '.ds-command-menu__footer',
+      description: 'Key hints.',
+      optional: true,
+    },
   ],
   options: [
     {

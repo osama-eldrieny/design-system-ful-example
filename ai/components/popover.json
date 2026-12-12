@@ -43,21 +43,25 @@
   "anatomy": [
     {
       "name": "Trigger",
-      "description": "A button (aria-expanded)."
+      "description": "A button (aria-expanded).",
+      "selector": ".ds-button"
     },
     {
       "name": "Panel",
-      "description": "Positioned next to the trigger, kept on screen."
+      "description": "Positioned next to the trigger, kept on screen.",
+      "selector": ".ds-popover"
     },
     {
       "name": "Title",
       "description": "Optional heading.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-popover__title"
     },
     {
       "name": "Close button",
       "description": "Shown by default.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-popover__close"
     }
   ],
   "options": [

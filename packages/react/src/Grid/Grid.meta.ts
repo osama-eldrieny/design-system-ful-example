@@ -14,7 +14,9 @@ export default defineMeta({
     { text: 'For tabular data.', alternative: 'Table' },
     { text: 'For a single row.', alternative: 'Inline' },
   ],
-  anatomy: [{ name: 'Cells', description: 'Equal-width columns.' }],
+  anatomy: [
+    { name: 'Cells', selector: '.ds-grid > :first-child', description: 'Equal-width columns.' },
+  ],
   options: [
     {
       prop: 'stretch',

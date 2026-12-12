@@ -32,7 +32,8 @@
   "anatomy": [
     {
       "name": "Text",
-      "description": "Says where the link goes."
+      "description": "Says where the link goes.",
+      "selector": ".ds-link"
     },
     {
       "name": "Underline",
@@ -41,7 +42,8 @@
     {
       "name": "Icon",
       "description": "Standalone links; external links get the external icon.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-link__icon"
     }
   ],
   "options": [

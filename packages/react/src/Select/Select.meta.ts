@@ -25,11 +25,29 @@ export default defineMeta({
     { text: 'For actions such as Edit or Delete.', alternative: 'DropdownMenu' },
   ],
   anatomy: [
-    { name: 'Label', description: 'From FormField; names the field.' },
-    { name: 'Trigger', description: 'Shows the chosen option or the placeholder, and a chevron.' },
-    { name: 'List', description: 'Opens below (or above if there’s no room); scrolls when long.' },
-    { name: 'Option', description: 'The chosen option shows a tick.' },
-    { name: 'Group label', description: 'Heads a set of options.', optional: true },
+    {
+      name: 'Label',
+      selector: '.ds-form-field__label',
+      description: 'From FormField; names the field.',
+    },
+    {
+      name: 'Trigger',
+      selector: '.ds-select__trigger',
+      description: 'Shows the chosen option or the placeholder, and a chevron.',
+    },
+    {
+      name: 'List',
+      description: 'Opens below (or above if there’s no room); scrolls when long.',
+    },
+    {
+      name: 'Option',
+      description: 'The chosen option shows a tick.',
+    },
+    {
+      name: 'Group label',
+      description: 'Heads a set of options.',
+      optional: true,
+    },
   ],
   options: [
     {

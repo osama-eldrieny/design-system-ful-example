@@ -19,15 +19,19 @@ export default defineMeta({
     { text: 'For free-text search without picking a value.', alternative: 'SearchField' },
   ],
   anatomy: [
-    { name: 'Label', description: 'From FormField.' },
+    { name: 'Label', selector: '.ds-form-field__label', description: 'From FormField.' },
     {
       name: 'Chips',
+      selector: '.ds-combobox__chip',
       description: 'Selected options in multiple mode, each removable.',
       optional: true,
     },
-    { name: 'Input', description: 'Type to filter.' },
-    { name: 'Toggle', description: 'Opens the full list.' },
-    { name: 'List', description: 'Matching options, “No results” or “Loading…”.' },
+    { name: 'Input', selector: '.ds-combobox__input', description: 'Type to filter.' },
+    { name: 'Toggle', selector: '.ds-combobox__toggle', description: 'Opens the full list.' },
+    {
+      name: 'List',
+      description: 'Matching options, “No results” or “Loading…”.',
+    },
   ],
   options: [
     {

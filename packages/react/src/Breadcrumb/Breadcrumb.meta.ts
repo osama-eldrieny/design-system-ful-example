@@ -18,10 +18,27 @@ export default defineMeta({
     { text: 'For browsing history.', alternative: 'A back link' },
   ],
   anatomy: [
-    { name: 'Links', description: 'Each level above the current page.' },
-    { name: 'Separator', description: 'Chevron; flips in RTL; hidden from screen readers.' },
-    { name: '“…” button', description: 'Expands collapsed levels.', optional: true },
-    { name: 'Current page', description: 'Last; not a link; aria-current="page".' },
+    {
+      name: 'Links',
+      selector: '.ds-breadcrumb__link',
+      description: 'Each level above the current page.',
+    },
+    {
+      name: 'Separator',
+      selector: '.ds-breadcrumb__separator',
+      description: 'Chevron; flips in RTL; hidden from screen readers.',
+    },
+    {
+      name: '“…” button',
+      selector: '.ds-breadcrumb__more',
+      description: 'Expands collapsed levels.',
+      optional: true,
+    },
+    {
+      name: 'Current page',
+      selector: '.ds-breadcrumb__current',
+      description: 'Last; not a link; aria-current="page".',
+    },
   ],
   options: [
     {

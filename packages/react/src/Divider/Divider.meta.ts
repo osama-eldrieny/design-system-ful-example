@@ -18,8 +18,13 @@ export default defineMeta({
     { text: 'Between every list item.', alternative: 'List divided' },
   ],
   anatomy: [
-    { name: 'Line', description: 'A hairline in the border color.' },
-    { name: 'Label', description: 'Short centered text.', optional: true },
+    { name: 'Line', selector: '.ds-divider', description: 'A hairline in the border color.' },
+    {
+      name: 'Label',
+      selector: '.ds-divider--label',
+      description: 'Short centered text.',
+      optional: true,
+    },
   ],
   options: [
     {

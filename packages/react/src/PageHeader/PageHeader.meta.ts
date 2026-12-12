@@ -18,12 +18,37 @@ export default defineMeta({
     { text: 'For the site’s top navigation.', alternative: 'Navbar' },
   ],
   anatomy: [
-    { name: 'Breadcrumbs', description: 'Where the page sits.', optional: true },
-    { name: 'Leading', description: 'An avatar or icon before the title.', optional: true },
-    { name: 'Title', description: 'h1 by default.' },
-    { name: 'Description', description: 'One line of supporting text.', optional: true },
-    { name: 'Actions', description: 'The page’s main buttons.', optional: true },
-    { name: 'Content row', description: 'Tabs, search or filters (children).', optional: true },
+    {
+      name: 'Breadcrumbs',
+      selector: '.ds-breadcrumb',
+      description: 'Where the page sits.',
+      optional: true,
+    },
+    {
+      name: 'Leading',
+      selector: '.ds-page-header__lead',
+      description: 'An avatar or icon before the title.',
+      optional: true,
+    },
+    { name: 'Title', selector: '.ds-page-header__title', description: 'h1 by default.' },
+    {
+      name: 'Description',
+      selector: '.ds-page-header__description',
+      description: 'One line of supporting text.',
+      optional: true,
+    },
+    {
+      name: 'Actions',
+      selector: '.ds-page-header__actions',
+      description: 'The page’s main buttons.',
+      optional: true,
+    },
+    {
+      name: 'Content row',
+      selector: '.ds-page-header .ds-search-field, .ds-page-header .ds-input-field',
+      description: 'Tabs, search or filters (children).',
+      optional: true,
+    },
   ],
   options: [
     {

@@ -29,26 +29,31 @@
     {
       "name": "Marker",
       "description": "Avatar or featured icon.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-activity-feed__marker"
     },
     {
       "name": "Title",
-      "description": "What happened, names in bold."
+      "description": "What happened, names in bold.",
+      "selector": ".ds-activity-feed__title"
     },
     {
       "name": "Time",
       "description": "When.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-activity-feed__time"
     },
     {
       "name": "Content",
       "description": "A comment, file or link in a box.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-activity-feed__content"
     },
     {
       "name": "Unread dot",
       "description": "Marks new items.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-activity-feed__unread"
     },
     {
       "name": "Connector",

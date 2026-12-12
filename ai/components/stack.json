@@ -27,7 +27,8 @@
   "anatomy": [
     {
       "name": "Children",
-      "description": "Stacked top to bottom."
+      "description": "Stacked top to bottom.",
+      "selector": ".ds-stack > :first-child"
     }
   ],
   "options": [

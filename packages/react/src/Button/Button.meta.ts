@@ -29,22 +29,30 @@ export default defineMeta({
   anatomy: [
     {
       name: 'Container',
+      selector: '.ds-button',
       description:
         'The clickable area. Its fill, outline and corner radius come from the variant, appearance and radius theme.',
     },
     {
       name: 'Start icon',
+      selector: '.ds-button__icon:first-child',
       description: 'Optional icon before the label; replaced by the spinner while loading.',
       optional: true,
     },
-    { name: 'Label', description: 'Short verb or verb phrase that says what happens.' },
+    {
+      name: 'Label',
+      selector: '.ds-button__label',
+      description: 'Short verb or verb phrase that says what happens.',
+    },
     {
       name: 'End icon',
+      selector: '.ds-button__icon:last-child',
       description: 'Optional icon after the label, often a chevron or external-link arrow.',
       optional: true,
     },
     {
       name: 'Focus ring',
+      selector: '.ds-button',
       description: 'Outline shown when the button is reached with the keyboard.',
     },
   ],

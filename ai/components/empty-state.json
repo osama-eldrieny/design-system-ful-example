@@ -28,21 +28,25 @@
   "anatomy": [
     {
       "name": "Icon",
-      "description": "Decorative."
+      "description": "Decorative.",
+      "selector": ".ds-empty-state__icon"
     },
     {
       "name": "Title",
-      "description": "What’s empty; a heading."
+      "description": "What’s empty; a heading.",
+      "selector": ".ds-empty-state__title"
     },
     {
       "name": "Description",
       "description": "Why, and what to do.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-empty-state__description"
     },
     {
       "name": "Actions",
       "description": "Next steps.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-empty-state__actions"
     }
   ],
   "options": [

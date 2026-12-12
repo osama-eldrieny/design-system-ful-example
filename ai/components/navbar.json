@@ -32,21 +32,25 @@
   "anatomy": [
     {
       "name": "Bar",
-      "description": "The navigation landmark; surface follows the section tokens."
+      "description": "The navigation landmark; surface follows the section tokens.",
+      "selector": ".ds-navbar"
     },
     {
       "name": "Logo",
       "description": "Usually a Logo linking home.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-navbar__logo"
     },
     {
       "name": "Items",
-      "description": "Links to the main sections; the current one is highlighted and underlined."
+      "description": "Links to the main sections; the current one is highlighted and underlined.",
+      "selector": ".ds-navbar__item[aria-current]"
     },
     {
       "name": "Actions",
       "description": "Search, buttons or an avatar at the end.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-navbar__actions"
     }
   ],
   "options": [

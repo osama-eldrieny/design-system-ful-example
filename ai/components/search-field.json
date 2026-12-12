@@ -28,16 +28,19 @@
   "anatomy": [
     {
       "name": "Search icon",
-      "description": "Decorative; signals the field’s purpose."
+      "description": "Decorative; signals the field’s purpose.",
+      "selector": ".ds-input-field__icon"
     },
     {
       "name": "Field",
-      "description": "An InputField of type search."
+      "description": "An InputField of type search.",
+      "selector": ".ds-input-field__input"
     },
     {
       "name": "Shortcut hint",
       "description": "Shown while empty.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-search-field__shortcut"
     },
     {
       "name": "Clear button",

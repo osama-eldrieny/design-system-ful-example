@@ -23,13 +23,19 @@ export default defineMeta({
   anatomy: [
     {
       name: 'Start',
+      selector: '.ds-list__start',
       description: 'Controls before the row, e.g. a Checkbox or a star button (ListItem start).',
       optional: true,
     },
-    { name: 'Icon', description: 'Or an Avatar.', optional: true },
-    { name: 'Title', description: 'Main text.' },
-    { name: 'Description', description: 'Second line.', optional: true },
-    { name: 'Meta', description: 'Trailing detail.', optional: true },
+    { name: 'Icon', selector: '.ds-list__icon', description: 'Or an Avatar.', optional: true },
+    { name: 'Title', selector: '.ds-list__title', description: 'Main text.' },
+    {
+      name: 'Description',
+      selector: '.ds-list__description',
+      description: 'Second line.',
+      optional: true,
+    },
+    { name: 'Meta', selector: '.ds-list__meta', description: 'Trailing detail.', optional: true },
   ],
   options: [
     {
@@ -52,10 +58,26 @@ export default defineMeta({
   states: [
     { name: 'Hover', meaning: 'Interactive rows are tinted.', trigger: ':hover' },
     { name: 'Focus', meaning: 'Focus ring on the row.', trigger: ':focus-visible' },
-    { name: 'Unread', meaning: 'Bold title on a tinted row, e.g. a new message.', trigger: 'ListItem unread.' },
-    { name: 'Selected', meaning: 'Tinted row, e.g. while its checkbox is checked.', trigger: 'ListItem selected.' },
-    { name: 'Current', meaning: 'The open item, e.g. the active chat; tinted and announced.', trigger: 'ListItem current (aria-current).' },
-    { name: 'Done', meaning: 'Title struck through, e.g. a completed task.', trigger: 'ListItem done.' },
+    {
+      name: 'Unread',
+      meaning: 'Bold title on a tinted row, e.g. a new message.',
+      trigger: 'ListItem unread.',
+    },
+    {
+      name: 'Selected',
+      meaning: 'Tinted row, e.g. while its checkbox is checked.',
+      trigger: 'ListItem selected.',
+    },
+    {
+      name: 'Current',
+      meaning: 'The open item, e.g. the active chat; tinted and announced.',
+      trigger: 'ListItem current (aria-current).',
+    },
+    {
+      name: 'Done',
+      meaning: 'Title struck through, e.g. a completed task.',
+      trigger: 'ListItem done.',
+    },
   ],
   behavior: [
     {
@@ -124,7 +146,9 @@ export default defineMeta({
     {
       version: '1.3.0',
       date: '2026-10-15',
-      changes: ['ListItem start slot (checkbox, star), unread, selected, current and done states; meta lays out as a row.'],
+      changes: [
+        'ListItem start slot (checkbox, star), unread, selected, current and done states; meta lays out as a row.',
+      ],
     },
     { version: '0.4.0', date: '2026-09-29', changes: ['New component.'] },
     {

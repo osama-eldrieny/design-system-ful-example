@@ -18,9 +18,22 @@ export default defineMeta({
     { text: 'For other single-line text.', alternative: 'InputField' },
   ],
   anatomy: [
-    { name: 'Search icon', description: 'Decorative; signals the field’s purpose.' },
-    { name: 'Field', description: 'An InputField of type search.' },
-    { name: 'Shortcut hint', description: 'Shown while empty.', optional: true },
+    {
+      name: 'Search icon',
+      selector: '.ds-input-field__icon',
+      description: 'Decorative; signals the field’s purpose.',
+    },
+    {
+      name: 'Field',
+      selector: '.ds-input-field__input',
+      description: 'An InputField of type search.',
+    },
+    {
+      name: 'Shortcut hint',
+      selector: '.ds-search-field__shortcut',
+      description: 'Shown while empty.',
+      optional: true,
+    },
     { name: 'Clear button', description: 'Shown once there is text.' },
   ],
   options: [

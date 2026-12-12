@@ -26,12 +26,26 @@ export default defineMeta({
     { text: 'For a time of day.', alternative: 'InputField with type="time"' },
   ],
   anatomy: [
-    { name: 'Trigger', description: 'Button showing the date or range.' },
-    { name: 'Month header', description: 'Month name and previous/next buttons.' },
-    { name: 'Day grid', description: 'Weekday headings and days.' },
-    { name: 'Presets', description: 'Quick ranges (range picker).', optional: true },
+    {
+      name: 'Trigger',
+      selector: '.ds-button',
+      description: 'Button showing the date or range.',
+    },
+    {
+      name: 'Month header',
+      selector: '.ds-calendar__header',
+      description: 'Month name and previous/next buttons.',
+    },
+    { name: 'Day grid', selector: '.ds-calendar__grid', description: 'Weekday headings and days.' },
+    {
+      name: 'Presets',
+      selector: '.ds-date-picker__presets',
+      description: 'Quick ranges (range picker).',
+      optional: true,
+    },
     {
       name: 'Footer',
+      selector: '.ds-date-picker__footer',
       description: 'Selected range, Cancel and Apply (range picker).',
       optional: true,
     },

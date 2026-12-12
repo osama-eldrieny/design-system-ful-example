@@ -15,11 +15,33 @@ export default defineMeta({
     { text: 'For non-product content.', alternative: 'Card' },
   ],
   anatomy: [
-    { name: 'Photo', description: 'Product image; the theme’s placeholder shows without one.' },
-    { name: 'Name', description: 'The product name; the link in a clickable card.' },
-    { name: 'Rating', description: 'Stars plus review count, announced in words.', optional: true },
-    { name: 'Price', description: 'Current price in the brand color.' },
-    { name: 'Old price', description: 'Crossed out and announced as “was”.', optional: true },
+    {
+      name: 'Photo',
+      selector: '.ds-card__media',
+      description: 'Product image; the theme’s placeholder shows without one.',
+    },
+    {
+      name: 'Name',
+      selector: '.ds-card__title',
+      description: 'The product name; the link in a clickable card.',
+    },
+    {
+      name: 'Rating',
+      selector: '.ds-product-card__stars',
+      description: 'Stars plus review count, announced in words.',
+      optional: true,
+    },
+    {
+      name: 'Price',
+      selector: '.ds-product-card__price',
+      description: 'Current price in the brand color.',
+    },
+    {
+      name: 'Old price',
+      selector: '.ds-product-card__old-price',
+      description: 'Crossed out and announced as “was”.',
+      optional: true,
+    },
   ],
   options: [
     {

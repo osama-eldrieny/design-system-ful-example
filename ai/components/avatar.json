@@ -37,16 +37,19 @@
   "anatomy": [
     {
       "name": "Frame",
-      "description": "Holds the image; corners follow the radius theme."
+      "description": "Holds the image; corners follow the radius theme.",
+      "selector": ".ds-avatar__frame"
     },
     {
       "name": "Image or initials",
-      "description": "The photo, or up to two initials when there is none or it fails to load."
+      "description": "The photo, or up to two initials when there is none or it fails to load.",
+      "selector": ".ds-avatar__image"
     },
     {
       "name": "Status dot",
       "description": "Optional presence indicator with a ring separating it from the photo.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-avatar__status"
     }
   ],
   "options": [

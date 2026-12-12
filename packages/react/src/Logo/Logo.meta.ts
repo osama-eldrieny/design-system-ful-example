@@ -18,8 +18,17 @@ export default defineMeta({
     { text: 'For decorative icons in content.', alternative: 'An icon from lucide-react' },
   ],
   anatomy: [
-    { name: 'Mark', description: 'Icon on a brand-colored tile; corners follow the radius theme.' },
-    { name: 'Name', description: 'The wordmark; also the accessible name.', optional: true },
+    {
+      name: 'Mark',
+      selector: '.ds-logo__icon',
+      description: 'Icon on a brand-colored tile; corners follow the radius theme.',
+    },
+    {
+      name: 'Name',
+      selector: '.ds-logo__name',
+      description: 'The wordmark; also the accessible name.',
+      optional: true,
+    },
   ],
   options: [
     {

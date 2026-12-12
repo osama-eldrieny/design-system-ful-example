@@ -36,39 +36,47 @@
   "anatomy": [
     {
       "name": "Accent",
-      "description": "Tone color on the leading edge."
+      "description": "Tone color on the leading edge.",
+      "selector": ".ds-toast"
     },
     {
       "name": "Icon",
-      "description": "Matches the tone."
+      "description": "Matches the tone.",
+      "selector": ".ds-toast__icon"
     },
     {
       "name": "Title",
-      "description": "The message."
+      "description": "The message.",
+      "selector": ".ds-toast__title"
     },
     {
       "name": "Description",
       "description": "Extra detail.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-toast__description"
     },
     {
       "name": "Action",
       "description": "One action, e.g. Undo.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-toast__action"
     },
     {
       "name": "Avatar",
       "description": "A person in place of the icon, for messages from someone.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-toast__avatar"
     },
     {
       "name": "Image",
       "description": "A thumbnail after the text, e.g. an upload.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-toast__image"
     },
     {
       "name": "Close",
-      "description": "Dismisses it."
+      "description": "Dismisses it.",
+      "selector": ".ds-toast__close"
     }
   ],
   "options": [

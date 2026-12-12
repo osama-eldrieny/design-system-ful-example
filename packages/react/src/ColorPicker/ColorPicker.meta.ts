@@ -8,19 +8,38 @@ export default defineMeta({
   since: '1.2.0',
   description:
     'A row of color swatches to choose one from, such as a label or calendar color, with an optional custom color from the system picker.',
-  imports: [{ name: 'ColorPicker', from: '@ds/react' }, { name: 'ColorSwatch', from: '@ds/react' }],
+  imports: [
+    { name: 'ColorPicker', from: '@ds/react' },
+    { name: 'ColorSwatch', from: '@ds/react' },
+  ],
   whenToUse: [
     'To pick a color for something people own, e.g. a tag, project or calendar.',
     'When a short, curated set of colors covers most needs.',
   ],
   whenNotToUse: [
-    { text: 'To choose between options that only happen to have colors.', alternative: 'RadioGroup' },
+    {
+      text: 'To choose between options that only happen to have colors.',
+      alternative: 'RadioGroup',
+    },
     { text: 'To change the product’s theme.', alternative: 'ThemeProvider' },
   ],
   anatomy: [
-    { name: 'Legend', description: 'Names what the color is for.' },
-    { name: 'Swatch', description: 'One color; the chosen one gets a ring and a check mark.' },
-    { name: 'Custom swatch', description: 'Opens the system color picker.', optional: true },
+    {
+      name: 'Legend',
+      selector: '.ds-color-picker__legend',
+      description: 'Names what the color is for.',
+    },
+    {
+      name: 'Swatch',
+      selector: '.ds-color-picker__swatch',
+      description: 'One color; the chosen one gets a ring and a check mark.',
+    },
+    {
+      name: 'Custom swatch',
+      selector: '.ds-color-picker__swatch--custom',
+      description: 'Opens the system color picker.',
+      optional: true,
+    },
   ],
   options: [
     {
@@ -43,8 +62,16 @@ export default defineMeta({
   states: [
     { name: 'Default', meaning: 'A color that can be chosen.', trigger: '—' },
     { name: 'Hover', meaning: 'The swatch grows slightly.', trigger: ':hover.' },
-    { name: 'Focus', meaning: 'Shows which swatch the keyboard is on.', trigger: ':focus-visible.' },
-    { name: 'Selected', meaning: 'The chosen color, with a ring and check.', trigger: 'value matches.' },
+    {
+      name: 'Focus',
+      meaning: 'Shows which swatch the keyboard is on.',
+      trigger: ':focus-visible.',
+    },
+    {
+      name: 'Selected',
+      meaning: 'The chosen color, with a ring and check.',
+      trigger: 'value matches.',
+    },
     { name: 'Disabled', meaning: 'The color cannot be changed.', trigger: 'disabled prop.' },
   ],
   behavior: [
@@ -53,7 +80,10 @@ export default defineMeta({
       topic: 'Custom colors',
       text: 'With allowCustom, the last swatch opens the system picker; a custom color shows in it once chosen.',
     },
-    { topic: 'Forms', text: 'Swatches are native radio inputs inside a fieldset, so disabled works like any field.' },
+    {
+      topic: 'Forms',
+      text: 'Swatches are native radio inputs inside a fieldset, so disabled works like any field.',
+    },
   ],
   content: [
     'Name every swatch in plain words: "Blue", not "#2563eb".',
@@ -87,9 +117,15 @@ export default defineMeta({
     aria: [{ attribute: 'aria-label', when: 'On each swatch, from its name.' }],
     focus: 'A focus ring appears outside the selection ring.',
     wcag: [
-      { criterion: '1.4.1 Use of Color', how: 'Every swatch has a name; the chosen one has a ring and check, not just color.' },
+      {
+        criterion: '1.4.1 Use of Color',
+        how: 'Every swatch has a name; the chosen one has a ring and check, not just color.',
+      },
       { criterion: '2.1.1 Keyboard', how: 'Native radio keyboard behavior.' },
-      { criterion: '4.1.2 Name, Role, Value', how: 'Radios named by color, grouped by the legend.' },
+      {
+        criterion: '4.1.2 Name, Role, Value',
+        how: 'Radios named by color, grouped by the legend.',
+      },
     ],
     notes: ['The check has an outline so it reads on light and dark swatches.'],
   },

@@ -15,7 +15,7 @@ export default defineMeta({
     { text: 'When the page layout is known.', alternative: 'Skeleton' },
   ],
   anatomy: [
-    { name: 'Circle', description: 'Track with a turning arc.' },
+    { name: 'Circle', selector: '.ds-spinner__circle', description: 'Track with a turning arc.' },
     { name: 'Label', description: 'Hidden text announced as a status.' },
   ],
   options: [

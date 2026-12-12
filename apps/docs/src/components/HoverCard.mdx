@@ -1,5 +1,5 @@
 import { Meta } from '@storybook/addon-docs/blocks';
-import { HoverCard, HoverCardContent } from '@ds/react';
+import { HoverCard, HoverCardContent, Link } from '@ds/react';
 import * as Stories from '../../../../packages/react/src/HoverCard/HoverCard.stories';
 import meta from '../../../../packages/react/src/HoverCard/HoverCard.meta';
 import { ComponentPage } from '../blocks';
@@ -11,6 +11,18 @@ import { ComponentPage } from '../blocks';
 <ComponentPage
   meta={meta}
   stories={Stories}
+  anatomy={{
+    example: (
+      // A static copy: the live card renders in a portal, away from this diagram.
+      <div style={{ display: 'grid', gap: 8, justifyItems: 'start' }} inert>
+        <Link href="#">@lana</Link>
+        <div className="ds-hover-card" style={{ inlineSize: 240 }}>
+          <strong>Lana Steiner</strong>
+          <p style={{ margin: 0 }}>Design systems lead. Joined in 2024.</p>
+        </div>
+      </div>
+    ),
+  }}
   components={[HoverCard, HoverCardContent]}
   optionStories={{ side: 'Open' }}
   behaviorStory="RightToLeft"

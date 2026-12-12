@@ -17,9 +17,23 @@ export default defineMeta({
     { text: 'For a single profile picture with a preview.', alternative: 'Avatar with a Button' },
   ],
   anatomy: [
-    { name: 'Drop zone', description: 'Label for the hidden file input; click or drop files.' },
-    { name: 'Hint', description: 'Accepted types and size.', optional: true },
-    { name: 'File rows', description: 'Name, size, progress or status, delete.', optional: true },
+    {
+      name: 'Drop zone',
+      selector: '.ds-file-upload__zone',
+      description: 'Label for the hidden file input; click or drop files.',
+    },
+    {
+      name: 'Hint',
+      selector: '.ds-file-upload__zone > span:nth-of-type(2)',
+      description: 'Accepted types and size.',
+      optional: true,
+    },
+    {
+      name: 'File rows',
+      selector: '.ds-file-upload-item',
+      description: 'Name, size, progress or status, delete.',
+      optional: true,
+    },
   ],
   options: [
     {

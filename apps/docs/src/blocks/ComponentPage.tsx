@@ -1,8 +1,9 @@
-import type { ComponentType, ReactNode } from 'react';
+import { createElement, type ComponentType, type ReactNode } from 'react';
+import { composeStory } from '@storybook/react-vite';
 import { ArgTypes, Canvas, Controls, Heading, Subheading } from '@storybook/addon-docs/blocks';
 import type { ComponentMeta } from '../../../../packages/react/src/meta';
 import { Accessibility } from './Accessibility';
-import { Anatomy, type AnatomyTarget } from './Anatomy';
+import { Anatomy } from './Anatomy';
 import {
   Behavior,
   Changelog,
@@ -29,7 +30,12 @@ export interface ComponentPageProps {
   /** Components whose props are documented in the API reference. */
   components: ComponentType<never>[];
   /** Numbered live example. Leave out for overlays that can't render inline: parts table only. */
-  anatomy?: { targets: AnatomyTarget[]; example: ReactNode };
+  anatomy?: {
+    /** The example, as JSX. */
+    example?: ReactNode;
+    /** Or the name of a story to render as the example (it must show every part). */
+    story?: string;
+  };
   /** For each option in meta.options, the story that shows its values. */
   optionStories?: Record<string, string>;
   /** Extra examples shown after the options, e.g. "With icons". */
@@ -45,6 +51,28 @@ export interface ComponentPageProps {
    */
   matrix?: ReactNode;
   statesText?: string;
+}
+
+const composed = new WeakMap<object, Map<string, ComponentType>>();
+
+/** One composed component per story, made once outside render so it keeps a stable identity. */
+function composedStory(stories: Record<string, unknown>, name: string): ComponentType {
+  let byName = composed.get(stories);
+  if (!byName) composed.set(stories, (byName = new Map()));
+  let Story = byName.get(name);
+  if (!Story) {
+    Story = composeStory(
+      stories[name] as Parameters<typeof composeStory>[0],
+      stories.default as Parameters<typeof composeStory>[1],
+    ) as unknown as ComponentType;
+    byName.set(name, Story);
+  }
+  return Story;
+}
+
+/** Renders one of the page's own stories (with its args, decorators and render function). */
+function AnatomyStory({ stories, name }: { stories: Record<string, unknown>; name: string }) {
+  return createElement(composedStory(stories, name));
 }
 
 const story = (stories: Record<string, unknown>, name?: string) =>
@@ -87,8 +115,9 @@ export function ComponentPage({
       <WhenToUse meta={meta} />
 
       <Heading>Anatomy</Heading>
-      <Anatomy meta={meta} targets={anatomy?.targets ?? []}>
-        {anatomy?.example}
+      <Anatomy meta={meta}>
+        {anatomy?.example ??
+          (anatomy?.story ? <AnatomyStory stories={stories} name={anatomy.story} /> : null)}
       </Anatomy>
 
       {meta.options.map((option) => {

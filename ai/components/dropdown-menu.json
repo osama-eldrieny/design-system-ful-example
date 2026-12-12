@@ -76,25 +76,30 @@
   "anatomy": [
     {
       "name": "Trigger",
-      "description": "The button that opens the menu."
+      "description": "The button that opens the menu.",
+      "selector": ".ds-button"
     },
     {
       "name": "Menu",
-      "description": "The panel with the items; it stays inside the viewport."
+      "description": "The panel with the items; it stays inside the viewport.",
+      "selector": ".ds-menu"
     },
     {
       "name": "Group label",
       "description": "Optional heading for a group of items.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-menu__group-label"
     },
     {
       "name": "Item",
-      "description": "An action or option, with optional icon and shortcut hint."
+      "description": "An action or option, with optional icon and shortcut hint.",
+      "selector": ".ds-menu__item"
     },
     {
       "name": "Separator",
       "description": "Optional line between groups.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-menu__separator"
     }
   ],
   "options": [

@@ -13,14 +13,16 @@ import { ComponentPage } from '../blocks';
   stories={Stories}
   components={[Breadcrumb]}
   anatomy={{
-    targets: ['.ds-breadcrumb__link', '.ds-breadcrumb__separator', '.ds-breadcrumb__current'],
     example: (
       <Breadcrumb
         aria-label="Anatomy"
+        maxItems={4}
         items={[
           { label: 'Home', href: '#h' },
           { label: 'Audio', href: '#a' },
-          { label: 'Headphones' },
+          { label: 'Headphones', href: '#p' },
+          { label: 'Wireless', href: '#w' },
+          { label: 'Studio Max' },
         ]}
       />
     ),

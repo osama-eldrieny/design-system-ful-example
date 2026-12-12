@@ -27,25 +27,30 @@
   "anatomy": [
     {
       "name": "Photo",
-      "description": "Product image; the theme’s placeholder shows without one."
+      "description": "Product image; the theme’s placeholder shows without one.",
+      "selector": ".ds-card__media"
     },
     {
       "name": "Name",
-      "description": "The product name; the link in a clickable card."
+      "description": "The product name; the link in a clickable card.",
+      "selector": ".ds-card__title"
     },
     {
       "name": "Rating",
       "description": "Stars plus review count, announced in words.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-product-card__stars"
     },
     {
       "name": "Price",
-      "description": "Current price in the brand color."
+      "description": "Current price in the brand color.",
+      "selector": ".ds-product-card__price"
     },
     {
       "name": "Old price",
       "description": "Crossed out and announced as “was”.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-product-card__old-price"
     }
   ],
   "options": [

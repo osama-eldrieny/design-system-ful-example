@@ -25,12 +25,31 @@ export default defineMeta({
   anatomy: [
     {
       name: 'Card',
+      selector: '.ds-choose-card',
       description: 'The whole card is the radio button; its border shows the state.',
     },
-    { name: 'Indicator', description: 'Radio circle, filled when selected.' },
-    { name: 'Title', description: 'Option name; names the radio.' },
-    { name: 'Description', description: 'What the option includes.', optional: true },
-    { name: 'Price', description: 'Price or other key figure, at the end.', optional: true },
+    {
+      name: 'Indicator',
+      selector: '.ds-choose-card__indicator',
+      description: 'Radio circle, filled when selected.',
+    },
+    {
+      name: 'Title',
+      selector: '.ds-choose-card__title',
+      description: 'Option name; names the radio.',
+    },
+    {
+      name: 'Description',
+      selector: '.ds-choose-card__description',
+      description: 'What the option includes.',
+      optional: true,
+    },
+    {
+      name: 'Price',
+      selector: '.ds-choose-card__price',
+      description: 'Price or other key figure, at the end.',
+      optional: true,
+    },
   ],
   options: [
     {

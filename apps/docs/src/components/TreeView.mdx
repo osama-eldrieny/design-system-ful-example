@@ -11,6 +11,7 @@ import { ComponentPage } from '../blocks';
 <ComponentPage
   meta={meta}
   stories={Stories}
+  anatomy={{ story: 'Guides' }}
   components={[TreeView]}
   optionStories={{ size: 'Sizes', guides: 'Guides' }}
   behaviorStory="RightToLeft"
@@ -21,7 +22,14 @@ import { ComponentPage } from '../blocks';
         defaultExpanded={['src']}
         defaultSelected="app"
         items={[
-          { id: 'src', label: 'src', children: [{ id: 'app', label: 'App.tsx' }, { id: 'main', label: 'main.tsx' }] },
+          {
+            id: 'src',
+            label: 'src',
+            children: [
+              { id: 'app', label: 'App.tsx' },
+              { id: 'main', label: 'main.tsx' },
+            ],
+          },
           { id: 'readme', label: 'README.md' },
         ]}
       />

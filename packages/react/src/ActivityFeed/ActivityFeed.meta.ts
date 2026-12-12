@@ -18,11 +18,30 @@ export default defineMeta({
     { text: 'For data people sort and filter.', alternative: 'Table' },
   ],
   anatomy: [
-    { name: 'Marker', description: 'Avatar or featured icon.', optional: true },
-    { name: 'Title', description: 'What happened, names in bold.' },
-    { name: 'Time', description: 'When.', optional: true },
-    { name: 'Content', description: 'A comment, file or link in a box.', optional: true },
-    { name: 'Unread dot', description: 'Marks new items.', optional: true },
+    {
+      name: 'Marker',
+      selector: '.ds-activity-feed__marker',
+      description: 'Avatar or featured icon.',
+      optional: true,
+    },
+    {
+      name: 'Title',
+      selector: '.ds-activity-feed__title',
+      description: 'What happened, names in bold.',
+    },
+    { name: 'Time', selector: '.ds-activity-feed__time', description: 'When.', optional: true },
+    {
+      name: 'Content',
+      selector: '.ds-activity-feed__content',
+      description: 'A comment, file or link in a box.',
+      optional: true,
+    },
+    {
+      name: 'Unread dot',
+      selector: '.ds-activity-feed__unread',
+      description: 'Marks new items.',
+      optional: true,
+    },
     { name: 'Connector', description: 'Line joining markers (connected).', optional: true },
   ],
   options: [

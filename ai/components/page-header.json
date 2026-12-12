@@ -29,31 +29,37 @@
     {
       "name": "Breadcrumbs",
       "description": "Where the page sits.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-breadcrumb"
     },
     {
       "name": "Leading",
       "description": "An avatar or icon before the title.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-page-header__lead"
     },
     {
       "name": "Title",
-      "description": "h1 by default."
+      "description": "h1 by default.",
+      "selector": ".ds-page-header__title"
     },
     {
       "name": "Description",
       "description": "One line of supporting text.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-page-header__description"
     },
     {
       "name": "Actions",
       "description": "The page’s main buttons.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-page-header__actions"
     },
     {
       "name": "Content row",
       "description": "Tabs, search or filters (children).",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-page-header .ds-search-field, .ds-page-header .ds-input-field"
     }
   ],
   "options": [

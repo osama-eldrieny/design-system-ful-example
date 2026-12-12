@@ -27,21 +27,25 @@
   "anatomy": [
     {
       "name": "Label",
-      "description": "From FormField; names the field."
+      "description": "From FormField; names the field.",
+      "selector": ".ds-form-field__label"
     },
     {
       "name": "Field",
-      "description": "The text area; corners follow the radius theme but never become pills."
+      "description": "The text area; corners follow the radius theme but never become pills.",
+      "selector": ".ds-textarea__input"
     },
     {
       "name": "Description",
       "description": "Help text.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-form-field__description"
     },
     {
       "name": "Counter",
       "description": "“12 / 200”; announced after typing pauses.",
-      "optional": true
+      "optional": true,
+      "selector": ".ds-textarea__counter"
     },
     {
       "name": "Message",
